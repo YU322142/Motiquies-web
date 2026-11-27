@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN" data-site-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f8f8">
+  <meta name="description" content="动静交映 Motiquies 客户端安装、旧数据转移、远处地形设置与入服帮助。">
+  <title>动静交映 · 帮助</title>
+  <script>
+    try {
+      document.documentElement.dataset.siteLang = localStorage.getItem("motiquies-language") === "en" ? "en" : "zh";
+    } catch {
+      document.documentElement.dataset.siteLang = "zh";
+    }
+  </script>
+  <link rel="stylesheet" href="assets/site-tokens.css?v=20261123j">
+  <link rel="stylesheet" href="assets/content-system.css?v=20261123c">
+  <link rel="stylesheet" href="assets/site-shell.css?v=20261127c">
+  <link rel="stylesheet" href="assets/site-unified.css?v=20261127a">
+  <link rel="stylesheet" href="assets/hero-effects.css?v=20261122a">
+  <link rel="stylesheet" href="assets/scroll-cue.css?v=20261122b">
+</head>
+<body class="resource-page help-page" data-site-page="help" data-title-zh="动静交映 · 帮助" data-title-en="Motiquies · Help">
+  <header data-site-header></header>
+
+  <main id="main-content">
+    <section class="resource-hero" id="top" aria-label="帮助 / Help">
+      <div class="resource-scene" aria-hidden="true">
+        <div class="bands-reveal scene-bands">
+          <div class="lower-band"><div class="lower-band-surface"></div></div>
+          <div class="diagonal-position"><div class="diagonal-band"></div></div>
+          <div class="pointer-light"></div>
+          <div class="click-effects"></div>
+        </div>
+      </div>
+      <div class="resource-hero-content">
+        <section class="copy-stage" aria-live="polite" aria-atomic="true">
+          <div class="copy is-active" lang="zh-CN">
+            <h1 class="title">帮助</h1>
+            <p class="subtitle">安装、转移数据与设置</p>
+          </div>
+          <div class="copy" lang="en">
+            <h1 class="title">Help</h1>
+            <p class="subtitle">Installation, moving data and settings</p>
+          </div>
+        </section>
+      </div>
+      <div class="resource-hero-note">
+        <strong><span class="text-zh">你遇到了什么</span><span class="text-en" lang="en">What are you trying to fix?</span></strong>
+        <span class="hero-note-copy"><span class="text-zh">按问题选择安装、旧数据迁移或地图与远景教程；启动失败时，先导出错误报告。</span><span class="text-en" lang="en">Choose a guide for installation, data migration or maps and distant terrain. For launch failures, export an error report first.</span></span>
+        <span class="hero-join-hint"><span class="text-zh">当前客户端内置数据迁移向导，可从游戏标题页右上角打开。</span><span class="text-en" lang="en">The current client includes the data migration wizard, available at the top right of the title screen.</span></span>
+        <div class="resource-hero-actions">
+          <a class="action-link primary" href="help/launcher-import.html"><span class="text-zh">导入客户端</span><span class="text-en" lang="en">Import the client</span></a>
+          <a class="action-link" href="help/migrator.html"><span class="text-zh">转移旧数据</span><span class="text-en" lang="en">Bring older data over</span></a>
+          <a class="action-link" href="help/distant-horizons.html"><span class="text-zh">远处地形设置</span><span class="text-en" lang="en">Distant terrain</span></a>
+        </div>
+      </div>
+      <a class="scroll-cue resource-scroll-cue" href="#topics" aria-label="查看全部帮助 / View all help topics">
+        <span class="scroll-cue-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></span>
+        <span class="scroll-cue-label"><span class="text-zh">查看全部帮助</span><span class="text-en" lang="en">View all help</span></span>
+      </a>
+    </section>
+
+    <section class="content-section section-tone-light" id="topics" aria-labelledby="topics-title">
+      <div class="content-inner">
+        <div class="content-header">
+          <div>
+            <span class="content-kicker"><span class="text-zh">帮助索引</span><span class="text-en" lang="en">Help index</span></span>
+            <h2 class="content-title" id="topics-title"><span class="text-zh">按问题查找</span><span class="text-en" lang="en">Find your problem</span></h2>
+          </div>
+          
+        </div>
+
+        <div class="help-search catalog-tools" role="search">
+          <label class="sr-only" for="help-search-input"><span class="text-zh">搜索帮助</span><span class="text-en" lang="en">Search help</span></label>
+          <div class="catalog-search-wrap">
+            <input class="catalog-search" id="help-search-input" type="search" data-placeholder-zh="搜索安装、旧数据、远处地形或入服名单" data-placeholder-en="Search installation, old data, distant terrain or access" data-aria-label-zh="搜索帮助、现象或工具" data-aria-label-en="Search help, symptoms or tools" placeholder="搜索安装、旧数据、远处地形或入服名单" autocomplete="off" spellcheck="false" aria-label="搜索帮助、现象或工具">
+            <span class="catalog-search-icon" aria-hidden="true">⌕</span>
+          </div>
+          
+        </div>
+
+        <div class="help-topic-grid" aria-label="帮助条目 / Help topics" data-help-list>
+          <article class="help-topic-card" data-help-card data-search="安装 首次 3.3.0 正式版 HMCL PCL CurseForge 安卓 手机 Android Zalith Pojav Java Internal-21 渲染器 正式版 证书 DNS 超时 installation"><h3><span class="text-zh">第一次安装</span><span class="text-en" lang="en">First installation</span></h3><p><span class="text-zh">电脑与安卓均导入 3.3.0 标准 ZIP；按 HMCL、PCL2 或 Zalith 2 的图文步骤安装。</span><span class="text-en" lang="en">Import the same 3.3.0 standard ZIP on desktop or Android, following the HMCL, PCL2 or Zalith 2 illustrated steps.</span></p><a class="action-link" href="help/launcher-import.html"><span class="text-zh">查看图文步骤</span><span class="text-en" lang="en">Read the illustrated guide</span></a></article>
+
+          <article class="help-topic-card" data-help-card data-search="迁移 数据 路标 JEI 键位 安卓 手机 Android 下载目录 软键盘 migration data import"><h3><span class="text-zh">保留旧客户端数据</span><span class="text-en" lang="en">Keep old client data</span></h3><p><span class="text-zh">在游戏内选择旧实例，分别导入键位、Xaero 路标、JEI 历史与收藏。</span><span class="text-en" lang="en">Select the old instance in-game and import keybinds, Xaero waypoints, JEI history and bookmarks.</span></p><a class="action-link" href="help/migrator.html"><span class="text-zh">查看图文步骤</span><span class="text-en" lang="en">Read the illustrated guide</span></a></article>
+
+          <article class="help-topic-card" data-help-card data-search="地图 远景 DH Xaero 洞穴 下载 续传 maps distant horizons"><h3><span class="text-zh">地图与远景</span><span class="text-en" lang="en">Maps and distant terrain</span></h3><p><span class="text-zh">查看 Xaero 在线地图、个人路标迁移与 DH 原生按需同步。</span><span class="text-en" lang="en">Use Xaero online maps, migrate personal waypoints and configure native DH synchronization.</span></p><a class="action-link" href="help/distant-horizons.html"><span class="text-zh">查看图文步骤</span><span class="text-en" lang="en">Read the illustrated guide</span></a></article>
+
+          <article class="help-topic-card" data-help-card data-search="提问 怎样把问题说清楚 怎么反馈 怎样反馈 报错 安装 崩溃 日志 截图 版本 环境 电脑 已尝试 复现 Pojav Zalith 安卓 手机 Android 渲染器 分享日志 fatal signal how to ask question support group community error crash log screenshot version feedback report"><h3><span class="text-zh">怎样反馈问题</span><span class="text-en" lang="en">Report a problem</span></h3><p><span class="text-zh">不要只发截图；先导出错误报告，再补版本、复现步骤与已尝试的方法，解决后补充结果。</span><span class="text-en" lang="en">Send more than a screenshot. Export an error report, then add the version, reproduction steps, attempted fixes and the outcome.</span></p><a class="action-link" href="help/asking-for-help.html"><span class="text-zh">查看反馈指南</span><span class="text-en" lang="en">Read the reporting guide</span></a></article>
+
+          <article class="help-topic-card" data-help-card data-search="下载 校验 sha256 sha-256 文件损坏 重新下载 client download checksum corrupt archive">
+            <p class="help-topic-kicker"><span class="text-zh">文件</span><span class="text-en" lang="en">Files</span></p>
+            <h3><span class="text-zh">下载或检查客户端</span><span class="text-en" lang="en">Download or check the client</span></h3>
+            <p><span class="text-zh">下载整合包，用 SHA-256 确认文件完整。</span><span class="text-en" lang="en">Download the pack and verify the file with its SHA-256 checksum.</span></p>
+            <div class="help-topic-tags"><span>SHA-256</span><span>ZIP</span><span><span class="text-zh">下载</span><span class="text-en" lang="en">Download</span></span></div>
+            <a class="action-link primary" href="server-download.html"><span class="text-zh">打开下载页</span><span class="text-en" lang="en">Open the download page</span></a>
+          </article>
+
+          
+        </div>
+
+        <p class="help-search-empty" data-help-empty hidden aria-live="polite"><span class="text-zh">没有匹配的条目。可以换一个关键词，或直接到群组说明情况。</span><span class="text-en" lang="en">No topic matches that search. Try another term or describe the problem in the group.</span></p>
+      </div>
+    </section>
+
+    <section class="content-section section-tone-muted" id="support" aria-labelledby="support-title">
+      <div class="content-inner">
+        <div class="content-header">
+          <div>
+            <span class="content-kicker"><span class="text-zh">群组排查</span><span class="text-en" lang="en">Group support</span></span>
+            <h2 class="content-title" id="support-title"><span class="text-zh">到社区继续排查</span><span class="text-en" lang="en">Get help in the community</span></h2>
+          </div>
+          <p class="content-lede"><span class="text-zh">准备好反馈指南中需要的资料后，到 QQ 或 Discord 群组提交问题。</span><span class="text-en" lang="en">Prepare the information from the reporting guide, then post the issue in the QQ or Discord group.</span></p>
+        </div>
+        <div class="release-actions">
+          <a class="action-link primary" href="server-join.html"><span class="text-zh">前往群组</span><span class="text-en" lang="en">Go to the group</span></a>
+          <a class="action-link" href="server-rules.html"><span class="text-zh">阅读规则</span><span class="text-en" lang="en">Read the rules</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="assets/site-shell.js?v=20261127c"></script>
+  <script src="assets/site-language.js?v=20261123a"></script>
+  <script src="assets/resource-page.js?v=20261123j"></script>
+  <script src="assets/help-index.js?v=20260828a"></script>
+</body>
+</html>

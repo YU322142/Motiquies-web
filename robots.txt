@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://motiquies.yuchan.moe/sitemap.xml
+Sitemap: https://mc.yzstu.top/sitemap-mc-yzstu.xml
+Sitemap: https://motiquies.com/sitemap-motiquies-com.xml

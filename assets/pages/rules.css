@@ -1,0 +1,227 @@
+/* Rules share the site hero and typography;
+only the reading layout lives here. */
+body.rules-page {
+  margin: 0;
+  background: var(--site-paper);
+}
+.rules-page .layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(28px, 5vw, 64px);
+  width: min(var(--site-content-max), calc(100% - var(--site-content-gutter) * 2));
+  margin: clamp(40px, 5vw, 72px) auto 0;
+}
+.rules-page .toc {
+  position: sticky;
+  top: calc(var(--site-nav-height) + 22px);
+  padding: 18px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-card-radius);
+  background: #fff;
+}
+.rules-page .toc-label {
+  margin: 0 0 10px;
+  color: var(--site-muted);
+  font-size: 12px;
+}
+.rules-page .toc a {
+  display: block;
+  padding: 7px 8px;
+  color: var(--site-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+.rules-page .toc a.is-current {
+  color: var(--site-cyan-dark);
+  background: var(--site-paper-alt);
+}
+.rules-page .toc a:focus-visible {
+  outline: 2px solid var(--site-cyan);
+  outline-offset: 2px;
+}
+.rules-page .rules-stack {
+  display: grid;
+  min-width: 0;
+  gap: 0;
+}
+.rules-page .warning, .rules-page .enforcement {
+  min-width: 0;
+  margin: 0 0 28px;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-card-radius);
+  background: #fff;
+}
+.rules-page .warning {
+  border-color: rgba(194,96,68,.28);
+  background: #fff8f4;
+}
+.rules-page .warning-tag {
+  display: block;
+  margin-bottom: 10px;
+  color: #a14f37;
+  font-size: 12px;
+}
+.rules-page .warning h2, .rules-page .enforcement h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.rules-page .warning p, .rules-page .enforcement-intro, .rules-page .enforcement-note,
+.rules-page .rule-card p, .rules-page .rule-card li {
+  margin: 0;
+  color: var(--site-muted);
+  font-size: var(--site-body-size);
+  line-height: var(--site-body-leading);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+.rules-page .enforcement-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.rules-page .enforcement-icon {
+  color: var(--site-cyan-dark);
+  font-size: 18px;
+}
+.rules-page .enforcement-intro {
+  margin-bottom: 20px;
+}
+.rules-page .penalty-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+.rules-page .penalty-step {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-card-radius);
+  background: var(--site-paper);
+}
+.rules-page .penalty-badge {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--site-cyan-dark);
+  font-size: 12px;
+}
+.rules-page .penalty-step h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.rules-page .penalty-step p {
+  margin: 0;
+  color: var(--site-muted);
+  font-size: 14px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.rules-page .enforcement-note {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-left: 2px solid var(--site-cyan);
+  background: var(--site-paper-alt);
+}
+.rules-page .rule-card {
+  min-width: 0;
+  margin: 0;
+  padding: 28px 0;
+  border: 0;
+  border-bottom: 1px solid var(--site-line);
+  background: transparent;
+}
+.rules-page .rule-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0 0 16px;
+}
+.rules-page .rule-number {
+  flex: 0 0 30px;
+  color: var(--site-cyan-dark);
+  font-size: 14px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.rules-page .rule-card h2 {
+  min-width: 0;
+  margin: 0;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+.rules-page .rule-card p + p {
+  margin-top: 16px;
+}
+.rules-page .rule-card strong {
+  color: var(--site-ink);
+  font-weight: 500;
+}
+.rules-page .rule-card ul {
+  margin: 16px 0 0;
+  padding-left: 1.3em;
+}
+.rules-page .rule-card li + li {
+  margin-top: 8px;
+}
+.rules-page .inline-note {
+  color: var(--site-cyan-dark);
+}
+@media (max-width: 1100px) {
+  .rules-page .penalty-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 860px) {
+  .rules-page .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .rules-page .toc {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 4px;
+    padding: 16px;
+  }
+  .rules-page .toc-label {
+    grid-column: 1 / -1;
+  }
+  .rules-page .toc a {
+    text-align: center;
+  }
+  .rules-page .toc a[href="#zero-tolerance"], .rules-page .toc a[href="#enforcement"] {
+    grid-column: span 3;
+  }
+  .rules-page .toc-rule-label {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  .rules-page .penalty-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rules-page .warning h2, .rules-page .enforcement h2, .rules-page .rule-card h2 {
+    font-size: 20px;
+  }
+}
+@media print {
+  .rules-page .toc, .rules-page .hero {
+    display: none;
+  }
+  .rules-page .layout {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+  .rules-page .warning, .rules-page .penalty-step, .rules-page .rule-heading {
+    break-inside: avoid;
+  }
+}

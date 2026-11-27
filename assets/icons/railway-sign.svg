@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none">
+  <!-- Direction-sign illustration drawn for this website; not an upstream logo. -->
+  <rect x="1" y="1" width="78" height="78" rx="4" fill="#F1F8F8" stroke="#2EBABC" stroke-opacity=".35"/>
+  <path d="M40 12v56" stroke="#27575C" stroke-width="4" stroke-linecap="round"/>
+  <rect x="12" y="19" width="56" height="19" rx="3" fill="#27575C"/>
+  <path d="M20 28.5h17m-5-5 5 5-5 5" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 26h13m-13 5h9" stroke="#8CE9E7" stroke-width="2" stroke-linecap="round"/>
+  <rect x="12" y="43" width="56" height="19" rx="3" fill="#238F93"/>
+  <path d="M60 52.5H43m5-5-5 5 5 5" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 50h13m-13 5h9" stroke="#FFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

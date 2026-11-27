@@ -1,0 +1,68 @@
+
+.thanks-page .thanks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+  margin-top: clamp(34px, 5vw, 64px);
+}
+.thanks-page .thanks-card {
+  min-width: 0;
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid var(--content-line);
+  border-radius: var(--site-card-radius);
+  background: rgba(255, 255, 255, .82);
+  box-shadow: var(--site-card-shadow);
+}
+.thanks-page .thanks-card-featured {
+  border-color: rgba(46, 186, 188, .3);
+  background: rgba(255, 255, 255, .9);
+}
+.thanks-page .thanks-card-kicker {
+  margin: 0 0 12px;
+  color: var(--content-cyan-dark);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.thanks-page .thanks-card h3 {
+  margin: 0;
+  color: var(--content-ink);
+  font-size: clamp(22px, 2.25vw, 32px);
+  font-weight: 500;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.thanks-page .thanks-card p {
+  margin: 13px 0 0;
+  color: var(--content-muted);
+  font-size: var(--site-body-size);
+  line-height: var(--site-body-leading);
+  text-wrap: pretty;
+}
+.thanks-page .thanks-note {
+  margin: clamp(24px, 3vw, 38px) 0 0;
+  color: var(--content-soft);
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.65;
+}
+.thanks-page .thanks-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: clamp(28px, 4vw, 46px);
+}
+
+@media (max-width: 920px) {
+.thanks-page .thanks-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 620px) {
+.thanks-page .thanks-grid {
+    gap: 14px;
+    margin-top: 30px;
+  }
+.thanks-page .thanks-card { padding: 20px; }
+}

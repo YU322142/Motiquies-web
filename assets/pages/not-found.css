@@ -1,0 +1,78 @@
+/* 404 follows the homepage hero: a right-aligned title and a left-hand
+   recovery note. Shared tokens, effects and shell own its visual language. */
+html { min-width: 320px; background: var(--site-paper); }
+body {
+  /* The status code is the same numeric heading in both languages. */
+  --site-hero-title-size: var(--site-hero-title-size-zh);
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+  color: var(--site-ink);
+  font-family: var(--site-font-family);
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+}
+main { display: flex; flex: 1 0 auto; }
+.lang-en,
+.text-en { display: none; }
+html[data-site-lang="en"] .lang-zh,
+html[data-site-lang="en"] .text-zh { display: none !important; }
+html[data-site-lang="en"] .lang-en { display: inline; }
+html[data-site-lang="en"] .text-en { display: block; }
+.error-hero { position: relative; flex: 1 0 auto; width: 100%; isolation: isolate; }
+.error-bands { position: absolute; z-index: 0; inset: 0; overflow: hidden; }
+
+.copy-stage {
+  position: absolute;
+  z-index: 4;
+
+  min-width: 0;
+  text-align: right;
+  transform: translate3d(calc((var(--mouse-x) * 18px - var(--click-lift) * 2px) * var(--layout-scale)), calc((var(--mouse-y) * 14px - var(--click-lift) * 10px) * var(--layout-scale)), 0);
+}
+.copy-stage .copy { display: grid; }
+.copy-stage .copy[lang="en"],
+html[data-site-lang="en"] .copy-stage .copy[lang="zh-CN"] { display: none; }
+html[data-site-lang="en"] .copy-stage .copy[lang="en"] { display: grid; }
+
+.error-actions {
+  position: absolute;
+  z-index: 5;
+
+  box-sizing: border-box;
+
+  min-width: 0;
+
+  border-left: 2px solid rgba(46, 186, 188, .5);
+  text-align: left;
+  transform: translate3d(calc(var(--mouse-x) * -7px * var(--layout-scale)), calc(var(--mouse-y) * 5px * var(--layout-scale)), 0);
+}
+.error-actions strong {
+  display: block;
+  color: var(--site-ink);
+  font-size: var(--site-body-size);
+  font-weight: 500;
+  line-height: var(--site-body-leading);
+}
+.error-actions p {
+  margin: 6px 0 0;
+  color: var(--site-muted);
+  font-size: var(--site-body-size);
+  line-height: var(--site-body-leading);
+  overflow-wrap: anywhere;
+}
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin: 20px 0 12px;
+}
+.error-actions p:last-of-type { color: var(--site-soft); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) {
+
+  .error-actions { transform: none; }
+
+  .copy-stage{ transform: none; }
+}

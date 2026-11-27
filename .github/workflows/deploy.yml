@@ -1,0 +1,76 @@
+name: Deploy official website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: motiquies-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate and pack the website
+        run: python3 deploy/site_release.py pack "$RUNNER_TEMP/motiquies-site.tar.gz"
+      - name: Send the release to the server
+        id: upload
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [[ "$main_sha" != "$GITHUB_SHA" ]]; then
+            echo "A newer main commit superseded this deployment."
+            echo "outdated=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [[ ! "$DEPLOY_HOST" =~ ^[A-Za-z0-9][A-Za-z0-9.-]*$ || ! "$DEPLOY_PORT" =~ ^[0-9]{1,5}$ || ! "$DEPLOY_USER" =~ ^[a-z_][a-z0-9_-]*$ ]]; then
+            echo "::error::Set valid DEPLOY_HOST and DEPLOY_USER secrets in the production environment. DEPLOY_PORT defaults to 22."
+            exit 1
+          fi
+          if [[ -z "$DEPLOY_SSH_KEY" || -z "$DEPLOY_KNOWN_HOSTS" ]]; then
+            echo "::error::Set DEPLOY_SSH_KEY and DEPLOY_KNOWN_HOSTS secrets in the production environment."
+            exit 1
+          fi
+          umask 077
+          ssh_dir=$(mktemp -d)
+          trap 'rm -f -- "$ssh_dir/key" "$ssh_dir/known_hosts"; rmdir -- "$ssh_dir"' EXIT
+          printf '%s\n' "$DEPLOY_SSH_KEY" > "$ssh_dir/key"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$ssh_dir/known_hosts"
+          ssh -T -p "$DEPLOY_PORT" -i "$ssh_dir/key" \
+            -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=15 \
+            -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$ssh_dir/known_hosts" \
+            -l "$DEPLOY_USER" "$DEPLOY_HOST" "deploy $GITHUB_SHA" \
+            < "$RUNNER_TEMP/motiquies-site.tar.gz"
+      - name: Verify the official site
+        if: steps.upload.outputs.outdated != 'true'
+        run: |
+          set -euo pipefail
+          for attempt in {1..5}; do
+            revision=$(curl --fail --silent --connect-timeout 6 --max-time 12 \
+              "https://motiquies.yuchan.moe/deploy-version.txt?commit=$GITHUB_SHA") || revision=
+            if [[ "$revision" == "$GITHUB_SHA" ]]; then
+              echo "Official site is serving $GITHUB_SHA"
+              exit 0
+            fi
+            if (( attempt < 5 )); then sleep 3; fi
+          done
+          echo "::error::The official domain did not serve the deployed commit."
+          exit 1

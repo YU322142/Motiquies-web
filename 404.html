@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN" data-site-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbfb">
+  <meta name="robots" content="noindex">
+  <base href="./">
+  <meta name="description" content="动静交映 Motiquies 服务器网站的页面未找到提示。">
+  <title>动静交映 · 页面未找到</title>
+  <link rel="stylesheet" data-href="assets/site-tokens.css?v=20261123j">
+  <link rel="stylesheet" data-href="assets/pages/not-found.css?v=20261123j">
+  <link rel="stylesheet" data-href="assets/content-system.css?v=20261123c">
+  <link rel="stylesheet" data-href="assets/site-shell.css?v=20261127c">
+  <link rel="stylesheet" data-href="assets/site-unified.css?v=20261127a">
+  <link rel="stylesheet" data-href="assets/hero-effects.css?v=20261122a">
+  <link rel="stylesheet" data-href="assets/scroll-cue.css?v=20261122b">
+  <script>
+    // Resolve the base before assigning resource URLs so local previews and
+    // deep HTTP error routes never preload assets from the wrong directory.
+    if (window.location.protocol !== "file:") {
+      document.querySelector("base").href = "/";
+    }
+    document.querySelectorAll("link[data-href]").forEach((link) => {
+      link.href = link.dataset.href;
+    });
+  </script>
+</head>
+<body class="not-found-page" data-site-page="404" data-title-zh="动静交映 · 页面未找到" data-title-en="Motiquies · Page not found">
+  <header data-site-header></header>
+
+  <main id="main-content">
+    <section class="error-hero" id="top" aria-label="页面未找到 / Page not found">
+      <div class="error-bands" aria-hidden="true">
+        <div class="bands-reveal scene-bands">
+          <div class="lower-band"><div class="lower-band-surface"></div></div>
+          <div class="diagonal-position"><div class="diagonal-band"></div></div>
+          <div class="pointer-light"></div>
+          <div class="click-effects"></div>
+        </div>
+      </div>
+
+      <div class="copy-stage" aria-live="polite" aria-atomic="true">
+        <div class="copy" lang="zh-CN">
+          <h1 class="title hero-title-accent" aria-label="404，页面未找到">404</h1>
+          <p class="subtitle">页面未找到</p>
+        </div>
+        <div class="copy" lang="en">
+          <h1 class="title hero-title-accent" aria-label="404, page not found">404</h1>
+          <p class="subtitle">Page not found</p>
+        </div>
+      </div>
+
+      <div class="error-actions">
+        <p><span class="text-zh">请检查地址。若站内链接失效，欢迎到社区告诉我们它出现在哪一页。</span><span class="text-en" lang="en">Check the address. If a link on our site is broken, let us know in the community which page linked here.</span></p>
+        <div class="action-row">
+          <a class="action-link primary" href="server.html">
+            <span class="lang-zh">返回首页</span><span class="lang-en" lang="en">Return home</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="action-link" href="server-mods.html">
+            <span class="lang-zh">查看模组</span><span class="lang-en" lang="en">Browse mods</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <script data-src="assets/site-shell.js?v=20261127c"></script>
+  <script data-src="assets/site-language.js?v=20261123a"></script>
+  <script data-src="assets/resource-page.js?v=20261123j"></script>
+  <script>
+    // Preserve the shared shell → language → hero controller execution order.
+    document.querySelectorAll("script[data-src]").forEach((placeholder) => {
+      const script = document.createElement("script");
+      script.async = false;
+      script.src = placeholder.dataset.src;
+      placeholder.replaceWith(script);
+    });
+  </script>
+</body>
+</html>
+
