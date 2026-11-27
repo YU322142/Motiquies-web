@@ -217,6 +217,7 @@
       <span>${languageText("动静交映", "Motiquies")} · 3.3.0 · NeoForge 1.21.1</span>
       <span class="site-footer-links">
         ${linkMarkup}<span aria-hidden="true"> · </span>
+        <a href="https://github.com/YU322142/Motiquies-web" target="_blank" rel="noreferrer">${languageText("网站源码", "Website source")}</a><span aria-hidden="true"> · </span>
         <a href="#top">${languageText("回到顶部", "Top")} <span aria-hidden="true">↑</span></a>
       </span>`;
     const footerMeta = document.createElement("span");
