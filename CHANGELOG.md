@@ -6,6 +6,7 @@
 - 鸣谢页补充 Judge 的 GitHub 和个人博客链接。
 - 鸣谢页补充 Karuha_4B6172 和 Watercolor7499（萧）的 B 站主页。
 - 鸣谢页新增负责安卓实机测试的 Anye，补上两个 B 站主页和 Idad Wind 的公开联系邮箱，修正个人 QQ 群入口。
+- 鸣谢页补上 MoePus 的 B 站主页。
 
 ## 2026-11-27
 
