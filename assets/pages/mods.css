@@ -1274,7 +1274,11 @@ a.catalog-item:hover {
   transform: translateY(-1px);
 }
 .catalog-item-with-sources {
+  position: relative;
   grid-template-columns: 46px minmax(0, 1fr);
+}
+body.mods-page .catalog-item-with-sources:hover {
+  background: rgba(46, 186, 188, .045);
 }
 .catalog-project-link,
 .catalog-maintenance-link {
@@ -1288,12 +1292,19 @@ a.catalog-item:hover {
   gap: 5px;
   color: #27575c;
 }
+.catalog-project-link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
 .catalog-project-link:hover {
   color: var(--site-cyan-dark);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .catalog-maintenance-link {
+  position: relative;
+  z-index: 1;
   min-height: 28px;
   margin-top: 7px;
   padding: 3px 8px;
@@ -1309,10 +1320,13 @@ a.catalog-item:hover {
   border-color: var(--site-cyan);
   color: var(--site-cyan-dark);
 }
-.catalog-project-link:focus-visible,
+.catalog-project-link:focus-visible {
+  outline: none;
+}
+.catalog-project-link:focus-visible::after,
 .catalog-maintenance-link:focus-visible {
   outline: 2px solid var(--site-cyan-dark);
-  outline-offset: 2px;
+  outline-offset: -2px;
 }
 .catalog-icon,
 .catalog-icon-fallback {
