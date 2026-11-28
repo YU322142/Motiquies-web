@@ -7,8 +7,8 @@
   <meta name="description" content="动静交映 Motiquies 社区规则：双语规则、处罚等级与白名单说明。">
   <title>动静交映 · 社区规则</title>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261127d">
-  <link rel="stylesheet" href="assets/pages/rules.css?v=20261123j">
-  <link rel="stylesheet" href="assets/content-system.css?v=20261123c">
+  <link rel="stylesheet" href="assets/pages/rules.css?v=20261128a">
+  <link rel="stylesheet" href="assets/content-system.css?v=20261128a">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261127c">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261127a">
   <link rel="stylesheet" href="assets/hero-effects.css?v=20261122a">
@@ -391,14 +391,10 @@
 
   <script src="assets/site-shell.js?v=20261127d"></script>
   <script src="assets/site-language.js?v=20261123a"></script>
-  <script src="assets/resource-page.js?v=20261123j"></script>
+  <script src="assets/resource-page.js?v=20261128a"></script>
   <script>
     const pointerLight = document.querySelector(".rules-pointer");
     const clickLayer = document.querySelector(".rules-clicks");
-    const tocLinks = [...document.querySelectorAll(".toc a[href^='#']")];
-    const tocSections = tocLinks
-      .map((link) => document.querySelector(link.getAttribute("href")))
-      .filter(Boolean);
 
     if (pointerLight && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       window.addEventListener("pointermove", (event) => {
@@ -432,17 +428,6 @@
       }, { passive: true });
     }
 
-    if ("IntersectionObserver" in window && tocSections.length) {
-      const tocObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          tocLinks.forEach((link) => {
-            link.classList.toggle("is-current", link.getAttribute("href") === `#${entry.target.id}`);
-          });
-        });
-      }, { rootMargin: "-22% 0px -66% 0px", threshold: 0 });
-      tocSections.forEach((section) => tocObserver.observe(section));
-    }
   </script>
 </body>
 </html>

@@ -58,6 +58,20 @@
   gap: 10px 16px;
   margin-top: clamp(28px, 4vw, 46px);
 }
+.thanks-page .thanks-category-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: clamp(16px, 2.8vw, 28px);
+}
+.thanks-page .thanks-category-nav .toc-label {
+  grid-column: 1 / -1;
+}
+.thanks-page .thanks-category-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
 
 @media (min-width: 1200px) {
 .thanks-page .thanks-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -68,6 +82,10 @@
 }
 
 @media (max-width: 620px) {
+.thanks-page .thanks-category-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 16px;
+  }
 .thanks-page .thanks-grid {
     gap: 14px;
   }

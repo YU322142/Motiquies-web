@@ -1,4 +1,32 @@
 
+.toc {
+  padding: 18px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-card-radius);
+  background: #fff;
+}
+.toc-label {
+  margin: 0 0 10px;
+  color: var(--site-muted);
+  font-size: 12px;
+}
+.toc a {
+  display: block;
+  padding: 7px 8px;
+  color: var(--site-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+.toc a[aria-current="location"] {
+  color: var(--site-cyan-dark);
+  background: var(--site-paper-alt);
+}
+.toc a:focus-visible {
+  outline: 2px solid var(--site-cyan);
+  outline-offset: 2px;
+}
+
 .resource-page {
   min-width: 0;
   color: var(--content-ink);

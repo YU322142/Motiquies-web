@@ -152,3 +152,28 @@
       }
 
 })();
+
+document.querySelectorAll("nav.toc").forEach((nav) => {
+  const links = Array.from(nav.querySelectorAll("a[href^='#']"))
+    .filter((link) => document.getElementById(link.hash.slice(1)));
+
+  const setCurrent = (hash) => {
+    for (const link of links) {
+      if (link.hash === hash) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    }
+  };
+
+  const syncHash = () => setCurrent(window.location.hash);
+  syncHash();
+  window.addEventListener("hashchange", syncHash);
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) setCurrent(`#${entry.target.id}`);
+      }
+    }, { rootMargin: "-22% 0px -66% 0px" });
+    for (const link of links) observer.observe(document.getElementById(link.hash.slice(1)));
+  }
+});

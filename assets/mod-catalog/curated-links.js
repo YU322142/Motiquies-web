@@ -41,6 +41,28 @@
     yuushya: 'https://github.com/YU322142/Yuushya-2.3.0-Patchouli-Safety'
   };
 
+  const upstreamLinks = {
+    backport: 'https://modrinth.com/mod/content-backport',
+    barched: 'https://modrinth.com/mod/barched',
+    colorizer: 'https://modrinth.com/mod/chest-colorizer',
+    constructionwand: 'https://github.com/GLDYM/ConstructionWand-KOTS',
+    create_nerfad: 'https://modrinth.com/mod/create-nerfad',
+    hotbath: 'https://www.curseforge.com/minecraft/mc-mods/hotbath',
+    immersive_paintings: 'https://github.com/Luke100000/ImmersivePaintings',
+    kaleidoscope_cookery: 'https://modrinth.com/mod/kaleidoscope-cookery',
+    kaleidoscope_end: 'https://modrinth.com/mod/kaleidoscope-end',
+    kaleidoscope_nether_equivalence: 'https://modrinth.com/mod/kaleidoscope-nether',
+    kaleidoscope_tavern: 'https://modrinth.com/mod/kaleidoscopetavern',
+    mapsyncer: 'https://github.com/RuoChennn/MapSyncer-for-XaeroWorldmap',
+    mineastr: 'https://github.com/Hgit-1/MineAstr',
+    mishanguc_pale_oak_equivalence: 'https://github.com/SolidBlock-cn/mishanguc',
+    mr_potted_farms: 'https://modrinth.com/datapack/potted-farms',
+    toms_storage: 'https://github.com/tom5454/Toms-Storage',
+    worldedit: 'https://enginehub.org/worldedit/',
+    yuushya: 'https://modrinth.com/mod/yuushya-townscape',
+    zstdnet: 'https://www.curseforge.com/minecraft/mc-mods/zstdnet'
+  };
+
   const descriptions = {
     chatimage: {
       zh: '在聊天栏显示图片，可与 MineAstr 的社区和 Bot 图片消息配合使用。',
@@ -59,6 +81,8 @@
   for (const item of catalog) {
     const link = links[item.id];
     if (link) item.website = link;
+    const upstream = upstreamLinks[item.id];
+    if (upstream && upstream !== item.website) item.upstreamWebsite = upstream;
     const description = descriptions[item.id];
     if (description) {
       item.descriptionZh = description.zh;

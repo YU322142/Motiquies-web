@@ -15,31 +15,6 @@ body.rules-page {
 .rules-page .toc {
   position: sticky;
   top: calc(var(--site-nav-height) + 22px);
-  padding: 18px;
-  border: 1px solid var(--site-line);
-  border-radius: var(--site-card-radius);
-  background: #fff;
-}
-.rules-page .toc-label {
-  margin: 0 0 10px;
-  color: var(--site-muted);
-  font-size: 12px;
-}
-.rules-page .toc a {
-  display: block;
-  padding: 7px 8px;
-  color: var(--site-muted);
-  font-size: 13px;
-  line-height: 1.6;
-  text-decoration: none;
-}
-.rules-page .toc a.is-current {
-  color: var(--site-cyan-dark);
-  background: var(--site-paper-alt);
-}
-.rules-page .toc a:focus-visible {
-  outline: 2px solid var(--site-cyan);
-  outline-offset: 2px;
 }
 .rules-page .rules-stack {
   display: grid;
