@@ -60,7 +60,7 @@
 }
 .thanks-page .thanks-category-nav {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 4px;
   margin-top: clamp(16px, 2.8vw, 28px);
 }
@@ -71,6 +71,30 @@
   display: flex;
   align-items: center;
   min-height: 44px;
+}
+.thanks-page .thanks-groups {
+  min-width: 0;
+}
+
+@media (min-width: 861px) {
+  .thanks-page .thanks-list-inner {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: start;
+    column-gap: clamp(28px, 5vw, 64px);
+  }
+  .thanks-page .thanks-list-inner > .content-header {
+    grid-column: 1 / -1;
+  }
+  .thanks-page .thanks-category-nav {
+    position: sticky;
+    top: calc(var(--site-nav-height) + 22px);
+    display: block;
+    margin-top: 0;
+  }
+  .thanks-page .thanks-group:first-child {
+    margin-top: 0;
+  }
 }
 
 @media (min-width: 1200px) {
@@ -83,7 +107,6 @@
 
 @media (max-width: 620px) {
 .thanks-page .thanks-category-nav {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 16px;
   }
 .thanks-page .thanks-grid {

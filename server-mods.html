@@ -7,7 +7,7 @@
   <meta name="description" content="动静交映 Motiquies 模组与玩法：NeoForge 1.21.1 的工业、交通、冒险、生活、探索与客户端组件。">
   <title>动静交映 · 模组与玩法</title>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261127d">
-  <link rel="stylesheet" href="assets/pages/mods.css?v=20261128a">
+  <link rel="stylesheet" href="assets/pages/mods.css?v=20261128b">
   <link rel="stylesheet" href="assets/content-system.css?v=20261123c">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261127c">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261127a">
@@ -529,7 +529,7 @@
 
   <script src="assets/site-shell.js?v=20261127d"></script>
   <script src="assets/mod-catalog/catalog.js?v=20261128a"></script>
-  <script src="assets/mod-catalog/curated-links.js?v=20261128a"></script>
+  <script src="assets/mod-catalog/curated-links.js?v=20261128b"></script>
   <script src="assets/site-language.js?v=20261123a"></script>
   <script>
     (() => {
@@ -559,6 +559,16 @@
         'patch-source': ['迁移补丁源码', 'Migration patch source'],
         'compatibility-tool': ['兼容补丁工具源码', 'Compatibility patch tool source'],
         'upstream-for-local-build': ['上游项目 · 本地兼容构建', 'Upstream project · local compatibility build']
+      };
+
+      const createCatalogLink = (url, className, label) => {
+        const link = document.createElement('a');
+        link.className = className;
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noreferrer';
+        link.setAttribute('aria-label', label);
+        return link;
       };
 
       const createCatalogItem = (item) => {
@@ -608,24 +618,26 @@
         description.textContent = (english ? item.descriptionEn : item.descriptionZh)
           || item.description
           || (english ? 'Description unavailable.' : '暂无简介。');
-        copy.append(name, meta, description);
         if (paired) {
-          const sources = document.createElement('span');
-          sources.className = 'catalog-source-links';
-          const maintainedLabel = sourceLabels[item.websiteKind] || ['本服维护源码', 'Maintained source'];
-          for (const [url, labels] of [
-            [item.upstreamWebsite, ['原项目', 'Upstream project']],
-            [item.website, maintainedLabel]
-          ]) {
-            const link = document.createElement('a');
-            link.className = 'mod-card-link';
-            link.href = url;
-            link.target = '_blank';
-            link.rel = 'noreferrer';
-            link.textContent = labels[english ? 1 : 0];
-            sources.append(link);
-          }
-          copy.append(sources);
+          const projectLabel = english ? 'Upstream project' : '原项目';
+          const project = createCatalogLink(item.upstreamWebsite, 'catalog-project-link', `${name.textContent} · ${projectLabel}`);
+          const arrow = document.createElement('span');
+          arrow.className = 'catalog-link-icon';
+          arrow.setAttribute('aria-hidden', 'true');
+          arrow.textContent = '↗';
+          project.append(name, arrow);
+          copy.append(project);
+        } else {
+          copy.append(name);
+        }
+        copy.append(meta, description);
+
+        if (paired) {
+          const labels = item.maintenanceLabel || sourceLabels[item.websiteKind] || ['本服维护源码', 'Maintained source'];
+          const label = labels[english ? 1 : 0];
+          const maintenance = createCatalogLink(item.website, 'catalog-maintenance-link', `${name.textContent} · ${label}`);
+          maintenance.textContent = label;
+          copy.append(maintenance);
         } else if (!linked || sourceLabels[item.websiteKind]) {
           const sourceNote = document.createElement('small');
           sourceNote.className = 'catalog-source-note';

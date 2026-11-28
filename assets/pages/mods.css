@@ -1276,17 +1276,43 @@ a.catalog-item:hover {
 .catalog-item-with-sources {
   grid-template-columns: 46px minmax(0, 1fr);
 }
-.catalog-source-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 12px;
-  margin-top: 6px;
+.catalog-project-link,
+.catalog-maintenance-link {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  text-decoration: none;
 }
-.catalog-source-links .mod-card-link {
-  min-height: 32px;
-  margin-top: 0;
-  border-bottom: 1px solid currentColor;
+.catalog-project-link {
+  min-height: 24px;
+  gap: 5px;
   color: #27575c;
+}
+.catalog-project-link:hover {
+  color: var(--site-cyan-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.catalog-maintenance-link {
+  min-height: 28px;
+  margin-top: 7px;
+  padding: 3px 8px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-control-radius);
+  background: var(--site-paper-alt);
+  color: #27575c;
+  font-size: 11px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.catalog-maintenance-link:hover {
+  border-color: var(--site-cyan);
+  color: var(--site-cyan-dark);
+}
+.catalog-project-link:focus-visible,
+.catalog-maintenance-link:focus-visible {
+  outline: 2px solid var(--site-cyan-dark);
+  outline-offset: 2px;
 }
 .catalog-icon,
 .catalog-icon-fallback {

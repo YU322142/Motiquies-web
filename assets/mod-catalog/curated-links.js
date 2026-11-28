@@ -63,6 +63,10 @@
     zstdnet: 'https://www.curseforge.com/minecraft/mc-mods/zstdnet'
   };
 
+  const maintenanceLabels = {
+    yuushya: ['Patchouli 补丁', 'Patchouli patch']
+  };
+
   const descriptions = {
     chatimage: {
       zh: '在聊天栏显示图片，可与 MineAstr 的社区和 Bot 图片消息配合使用。',
@@ -83,6 +87,8 @@
     if (link) item.website = link;
     const upstream = upstreamLinks[item.id];
     if (upstream && upstream !== item.website) item.upstreamWebsite = upstream;
+    const label = maintenanceLabels[item.id];
+    if (label) item.maintenanceLabel = label;
     const description = descriptions[item.id];
     if (description) {
       item.descriptionZh = description.zh;
