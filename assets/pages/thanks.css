@@ -26,7 +26,8 @@
   line-height: 1.4;
   text-transform: uppercase;
 }
-.thanks-page .thanks-card h3 {
+.thanks-page .thanks-launchers > h3,
+.thanks-page .thanks-card :is(h3, h4) {
   margin: 0;
   color: var(--content-ink);
   font-size: clamp(22px, 2.25vw, 32px);
@@ -34,6 +35,14 @@
   line-height: 1.2;
   overflow-wrap: anywhere;
   text-wrap: balance;
+}
+.thanks-page .thanks-launchers {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin-block: clamp(12px, 2vw, 24px);
+}
+.thanks-page .thanks-launchers > .thanks-grid {
+  margin-top: clamp(16px, 2vw, 24px);
 }
 .thanks-page .thanks-card p {
   margin: 13px 0 0;
