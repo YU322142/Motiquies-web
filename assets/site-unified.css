@@ -1384,6 +1384,9 @@ body.help-article-page .article-main :where(p, ul, ol, dl, blockquote) {
 body.help-article-page .article-content > .article-inner > :where(p, ul, ol, dl, blockquote) {
   max-width: 760px;
 }
+body.help-article-page .article-content > .article-inner > .article-wide {
+  max-width: none;
+}
 body.help-article-page .article-main :where(p, ul, ol, dl, blockquote) + :where(p, ul, ol, dl, blockquote),
 body.help-article-page .article-content > .article-inner > :where(div, figure) + :where(p, ul, ol, dl, blockquote) {
   margin-top: 16px;
