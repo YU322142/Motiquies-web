@@ -1632,8 +1632,9 @@ html::before {
   }
 }
 
-/* Mobile navigation stays in flow, avoiding overlays during Safari toolbar changes. */
+/* Keep the sticky header outside the clipped content on mobile WebKit. */
 @media (max-width: 820px) {
-  html { scroll-padding-top: 20px; }
-  .site-nav { position: relative; top: auto; background: #fff; }
+  html,
+  body { overflow-x: visible; }
+  body > main { overflow-x: clip; }
 }
