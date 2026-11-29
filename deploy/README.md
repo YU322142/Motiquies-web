@@ -7,10 +7,10 @@
 用独立的低权限 Linux 用户接收发布，给它网站发布目录的写权限和现有下载目录的读权限。将 `site_release.py` 安装到用户不可修改的路径。部署公钥在 `authorized_keys` 中使用 `restrict` 和固定命令，例如：
 
 ```text
-restrict,command="/usr/bin/python3 /usr/local/lib/motiquies/site_release.py receive --root /path/to/site --downloads /path/to/downloads" ssh-ed25519 <部署公钥>
+restrict,command="/usr/bin/python3 /usr/local/lib/motiquies/site_release.py receive --root /path/to/releases --downloads /path/to/downloads --web-root /path/to/index" ssh-ed25519 <部署公钥>
 ```
 
-OpenResty 的网站根目录指向发布目录下的 `current`，并将 `/downloads/` 映射到现有的客户端下载目录。保留原有 HTTPS 配置和 `error_page 404 /404.html;`。对 `/deploy-version.txt` 禁用缓存，便于 Actions 验证部署结果。需要变更接收脚本的文件范围或协议时，先在服务器更新接收脚本，再合并网页改动。
+两个官网域名的 OpenResty 网站根目录共用原 1Panel 站点的 `index` 目录。接收命令通过 `--web-root` 指定该目录，校验完成后把网页和静态资源写入目录中的实际文件，再更新版本标记。正式目录的版本标记记录当前版本，发布目录的 `previous` 指向可回退的上一版。`/downloads/` 映射到独立的客户端下载目录。两个域名均保留 HTTPS、自定义 404 和不缓存的 `/deploy-version.txt`。
 
 ## GitHub 配置
 
@@ -28,4 +28,4 @@ OpenResty 的网站根目录指向发布目录下的 `current`，并将 `/downlo
 
 发新整合包时，先上传 ZIP 和 SHA-256 文件到服务器下载目录并核验，再提交网页上的文件名和下载链接。下载文件缺失时，本次部署会停在切换前。
 
-回退时，由服务器管理员用部署用户执行接收脚本的 `rollback` 子命令，传入与接收命令相同的 `--root` 和 `--downloads`。确认问题后也在 GitHub 上回退相应提交，后续推送仍以 `main` 为准。
+回退时，由服务器管理员用部署用户执行接收脚本的 `rollback` 子命令，传入与接收命令相同的 `--root`、`--downloads` 和 `--web-root`。确认问题后也在 GitHub 上回退相应提交，后续推送仍以 `main` 为准。

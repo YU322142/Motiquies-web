@@ -157,17 +157,42 @@ def replace_pointer(root, name, target):
         pointer.replace(root / name)
 
 
-def switch_release(root, target):
-    current = read_pointer(root, "current")
+def active_release(root, web_root=None):
+    if web_root is None:
+        return read_pointer(root, "current")
+    marker = web_root / "deploy-version.txt"
+    if not marker.exists():
+        return None
+    revision = marker.read_text(encoding="ascii").strip()
+    if not REVISION.fullmatch(revision) or not (root / "releases" / revision).is_dir():
+        raise ValueError("The document root does not identify an installed release")
+    return PurePosixPath("releases") / revision
+
+
+def switch_release(root, target, web_root=None):
+    current = active_release(root, web_root)
+    previous = read_pointer(root, "previous")
     if current != target:
         if current is not None:
             replace_pointer(root, "previous", current)
-        replace_pointer(root, "current", target)
+        try:
+            if web_root is None:
+                replace_pointer(root, "current", target)
+            else:
+                mirror_release(root, root / target, root / current if current is not None else None, web_root)
+        except (OSError, ValueError):
+            if previous is None:
+                (root / "previous").unlink(missing_ok=True)
+            else:
+                replace_pointer(root, "previous", previous)
+            raise
+    elif web_root is not None:
+        mirror_release(root, root / target, root / target, web_root)
     print(f"Active website release: {target.name}")
 
 
-def prune_releases(root):
-    retained = {read_pointer(root, name) for name in ("current", "previous")}
+def prune_releases(root, web_root=None):
+    retained = {active_release(root, web_root), read_pointer(root, "previous")}
     for release in (root / "releases").iterdir():
         relative = PurePosixPath("releases") / release.name
         if REVISION.fullmatch(release.name) and not release.is_symlink() and release.is_dir() and relative not in retained:
@@ -177,7 +202,68 @@ def prune_releases(root):
                 print(f"Could not remove old release {release.name}: {error}", file=sys.stderr)
 
 
-def publish(root, downloads, revision, stream):
+def release_files(release):
+    if release is None:
+        return set()
+    return {
+        path.relative_to(release)
+        for path in release.rglob("*")
+        if path.is_file() and (
+            path.name == "deploy-version.txt" and path.parent == release
+            or is_public_file(path.relative_to(release).as_posix())
+        )
+    }
+
+
+def mirror_release(root, release, previous, web_root):
+    """Copy public release files into a real document root, leaving other files alone."""
+    if root.stat().st_dev != web_root.stat().st_dev:
+        raise ValueError("The publication and document roots must share a filesystem")
+    files = release_files(release)
+    marker = Path("deploy-version.txt")
+    if marker not in files:
+        raise ValueError("The published release is missing its version marker")
+    obsolete = release_files(previous) - files
+    changed = []
+    with TemporaryDirectory(prefix=".mirror-", dir=root) as temp:
+        staging, backup = Path(temp) / "stage", Path(temp) / "original"
+        for relative in sorted(files | obsolete):
+            target = web_root / relative
+            if target.resolve() != target or (target.exists() and not target.is_file()):
+                raise ValueError(f"Expected a regular website target: {relative}")
+            if target.is_file():
+                saved = backup / relative
+                saved.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(target, saved)
+            if relative in files:
+                copy = staging / relative
+                copy.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(release / relative, copy)
+        try:
+            for relative in [
+                *sorted(files - {marker}, key=lambda path: (path.parts[0] != "assets", path)),
+                *sorted(obsolete),
+                marker,
+            ]:
+                target = web_root / relative
+                if relative in files:
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    (staging / relative).replace(target)
+                else:
+                    target.unlink(missing_ok=True)
+                changed.append(relative)
+        except OSError:
+            for relative in reversed(changed):
+                saved = backup / relative
+                target = web_root / relative
+                if saved.is_file():
+                    saved.replace(target)
+                else:
+                    target.unlink(missing_ok=True)
+            raise
+
+
+def publish(root, downloads, revision, stream, web_root=None):
     releases = root / "releases"
     releases.mkdir(exist_ok=True)
     target = PurePosixPath("releases") / revision
@@ -192,8 +278,8 @@ def publish(root, downloads, revision, stream):
             validate_site(release, downloads)
         else:
             staged.rename(release)
-    switch_release(root, target)
-    prune_releases(root)
+    switch_release(root, target, web_root)
+    prune_releases(root, web_root)
 
 
 def main():
@@ -205,6 +291,7 @@ def main():
         remote = rules.add_parser(action)
         remote.add_argument("--root", type=Path, required=True)
         remote.add_argument("--downloads", type=Path, required=True)
+        remote.add_argument("--web-root", type=Path)
     args = parser.parse_args()
     if args.action == "pack":
         pack(Path(__file__).resolve().parent.parent, args.archive)
@@ -214,6 +301,7 @@ def main():
 
     root = args.root.resolve(strict=True)
     downloads = args.downloads.resolve(strict=True)
+    web_root = args.web_root.resolve(strict=True) if args.web_root is not None else None
     os.umask(0o022)
     with (root / ".deploy.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
@@ -222,13 +310,13 @@ def main():
             match = re.fullmatch(r"deploy ([0-9a-f]{40})", command)
             if not match:
                 raise ValueError("Expected 'deploy <Git commit>' over SSH")
-            publish(root, downloads, match[1], sys.stdin.buffer)
+            publish(root, downloads, match[1], sys.stdin.buffer, web_root)
         else:
             previous = read_pointer(root, "previous")
             if previous is None:
                 raise ValueError("There is no previous release to restore")
             validate_site(root / previous, downloads)
-            switch_release(root, previous)
+            switch_release(root, previous, web_root)
 
 
 if __name__ == "__main__":
