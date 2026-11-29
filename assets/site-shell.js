@@ -368,29 +368,14 @@
       if (!pointerActive) {
         document.documentElement.style.setProperty("--title-shadow-x", "0px");
         document.documentElement.style.setProperty("--title-shadow-y", "0px");
-        document.documentElement.style.setProperty("--site-pointer-x", "50%");
-        document.documentElement.style.setProperty("--site-pointer-y", "50%");
-        document.documentElement.style.setProperty("--site-sheen-shift-x", "-120vw");
         titleTargets.forEach((title) => {
           title.style.setProperty("--title-x", "-1000px");
           title.style.setProperty("--title-y", "-1000px");
         });
         return;
       }
-      const ratioX = pointerClientX / window.innerWidth;
-      const ratioY = pointerClientY / window.innerHeight;
-      const bandProjection = Math.max(0, Math.min(1,
-        (pointerClientX + pointerClientY * .38) /
-        (window.innerWidth + window.innerHeight * .38)
-      ));
       document.documentElement.style.setProperty("--title-shadow-x", `${titleX.toFixed(2)}px`);
       document.documentElement.style.setProperty("--title-shadow-y", `${titleY.toFixed(2)}px`);
-      document.documentElement.style.setProperty("--site-pointer-x", `${(ratioX * 100).toFixed(2)}%`);
-      document.documentElement.style.setProperty("--site-pointer-y", `${(ratioY * 100).toFixed(2)}%`);
-      document.documentElement.style.setProperty(
-        "--site-sheen-shift-x",
-        `${((bandProjection - .5) * window.innerWidth * .9).toFixed(2)}px`
-      );
       titleTargets.forEach((title) => {
         const bounds = title.getBoundingClientRect();
         if (!bounds.width || !bounds.height) return;

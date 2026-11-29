@@ -852,9 +852,6 @@ body.mods-page .adaptation-item:nth-child(even) {
   }
 }
 :root {
-  --site-pointer-x: 50%;
-  --site-pointer-y: 50%;
-  --site-sheen-shift-x: -120vw;
   --title-shadow-x: 0px;
   --title-shadow-y: 0px;
 }

@@ -16,9 +16,9 @@
   </script>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261127d">
   <link rel="stylesheet" href="assets/content-system.css?v=20261123c">
-  <link rel="stylesheet" href="assets/site-shell.css?v=20261129a">
+  <link rel="stylesheet" href="assets/site-shell.css?v=20261130a">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261129c">
-  <link rel="stylesheet" href="assets/hero-effects.css?v=20261122a">
+  <link rel="stylesheet" href="assets/hero-effects.css?v=20261130a">
   <link rel="stylesheet" href="assets/scroll-cue.css?v=20261122b">
 </head>
 <body class="resource-page article-page help-article-page" data-site-page="help" data-title-zh="动静交映 · 安装 3.3.0 正式版" data-title-en="Motiquies · Install 3.3.0">
@@ -59,7 +59,7 @@
 <section class="content-section article-content section-tone-muted" aria-labelledby="install-errors-title"><div class="content-inner article-inner"><div class="content-header"><h2 class="content-title" id="install-errors-title"><span class="text-zh">下载失败时记录首个错误</span><span class="text-en" lang="en">Record the first download error</span></h2><p class="content-lede"><span class="text-zh">先区分 Mojang 游戏文件、NeoForge、模组文件与启动器公告；公告报错不必然表示整包安装失败。</span><span class="text-en" lang="en">Distinguish Minecraft, NeoForge, mod-file and launcher-notice requests. A notice failure alone does not establish pack installation failure.</span></p></div><p class="article-wide"><span class="text-zh">保留首个失败文件名或 URL、完整错误、启动器版本和发生时间。不要关闭仍在下载的任务，也不要把尚未生成版本 JSON 的半成品当成完整安装。安卓遇到以下情况时，也请保留对应实例日志。</span><span class="text-en" lang="en">Keep the first failed filename or URL, full error, launcher version and time. Do not close active downloads or treat an incomplete version without its JSON as installed. For the Android cases below, keep logs from the affected instance.</span></p><ul class="article-wide"><li><span class="text-zh"><strong>Pojav 提示无法下载 NeoForge 元数据：</strong>可用上面的 Zalith Launcher 2 重新导入同一份 ZIP；仍失败时记录完整 URL 与错误。</span><span class="text-en" lang="en"><strong>Pojav cannot download NeoForge metadata:</strong> try importing the same ZIP with Zalith Launcher 2 above. If it still fails, retain the full URL and error.</span></li><li><span class="text-zh"><strong>NeoForge 支持库下载超时：</strong>保留 ZIP 原样，先按上面的默认 DNS 重试与下载排查继续。</span><span class="text-en" lang="en"><strong>NeoForge library download times out:</strong> keep the ZIP unchanged and follow the default-DNS retry and download troubleshooting above.</span></li><li><span class="text-zh"><strong>单人世界生成时退出：</strong>正式版在电脑上的 MuMu 模拟器（x86_64）中已验证 Android Rapier 加载和单人保存；若仍失败，检查 <code>Rapier3D.loadLibrary</code>，附设备架构和完整日志。<a href="https://github.com/ryanhcode/sable/issues/1083" target="_blank" rel="noreferrer">Sable 上游有原生库加载的同类报告</a>，需结合自己的日志判断。</span><span class="text-en" lang="en"><strong>Single-player exits during world creation:</strong> the release passed Android Rapier loading and single-player saving in the MuMu emulator on a PC (x86_64). If it still fails, check <code>Rapier3D.loadLibrary</code> and include the device architecture and full log. <a href="https://github.com/ryanhcode/sable/issues/1083" target="_blank" rel="noreferrer">A related native-library report exists upstream</a>; check your own logs before drawing a conclusion.</span></li></ul><nav class="article-actions"><a class="action-link" href="help/asking-for-help.html"><span class="text-zh">怎样反馈安装问题</span><span class="text-en" lang="en">Report an installation issue</span></a></nav></div></section></article></main>
 
   <footer data-site-footer></footer>
-  <script src="assets/site-shell.js?v=20261127d"></script>
+  <script src="assets/site-shell.js?v=20261130a"></script>
   <script src="assets/site-language.js?v=20261123a"></script>
   <script src="assets/resource-page.js?v=20261123j"></script>
 </body>
