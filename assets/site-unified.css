@@ -289,6 +289,9 @@ body.resource-page .content-header {
 body.resource-page .content-kicker {
   display: none;
 }
+body.resource-page .content-header > :only-child {
+  grid-column: 1 / -1;
+}
 body.resource-page .content-title {
   margin: 0;
   color: var(--ux-ink);
@@ -1301,6 +1304,9 @@ body.help-page .help-topic-card:hover {
 body.help-page .help-topic-card.is-hidden {
   display: none;
 }
+body.help-page .help-topic-grid > :nth-child(odd of .help-topic-card:not(.is-hidden)):nth-last-child(1 of .help-topic-card:not(.is-hidden)) {
+  grid-column: 1 / -1;
+}
 body.help-page .help-topic-kicker {
   margin: 0;
   color: var(--ux-cyan-dark);
@@ -1386,9 +1392,6 @@ body.help-article-page .article-content > .article-inner > :where(p, ul, ol, dl,
 }
 body.help-article-page .article-content > .article-inner > .article-wide {
   max-width: none;
-}
-body.help-article-page .article-content > .article-inner > .content-header.article-wide {
-  grid-template-columns: minmax(0, 1fr);
 }
 body.help-article-page .article-main :where(p, ul, ol, dl, blockquote) + :where(p, ul, ol, dl, blockquote),
 body.help-article-page .article-content > .article-inner > :where(div, figure) + :where(p, ul, ol, dl, blockquote) {

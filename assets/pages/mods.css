@@ -1402,6 +1402,10 @@ body.mods-page .catalog-item-with-sources:hover {
   display: block;
 }
 
+@media (min-width: 901px) {
+.mod-grid.mod-grid-pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 900px) {
 .mods-summary { grid-template-columns: 1fr; }
 .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

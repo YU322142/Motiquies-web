@@ -81,6 +81,10 @@
   }
 }
 
+@media (min-width: 921px) and (max-width: 1199px) {
+.thanks-page .thanks-grid-three > .thanks-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
 @media (min-width: 1200px) {
 .thanks-page .thanks-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

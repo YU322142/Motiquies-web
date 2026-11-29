@@ -153,6 +153,9 @@ body.rules-page {
   .rules-page .penalty-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .rules-page .penalty-step:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 @media (max-width: 860px) {
   .rules-page .layout {
