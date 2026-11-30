@@ -1430,3 +1430,26 @@ body.mods-page .catalog-item-with-sources:hover {
 .catalog-count { align-self: flex-start; }
 .catalog-grid { grid-template-columns: 1fr; }
 }
+
+
+.gameplay-lede {
+  max-width: 72ch;
+  margin-bottom: clamp(20px, 3vw, 36px);
+}
+
+.mods-page .gameplay-story-text {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.gameplay-story-text .gameplay-copy {
+  max-width: 78ch;
+}
+
+.gameplay-balance-list {
+  margin: 0 0 24px;
+  padding-inline-start: 1.25em;
+}
+
+.gameplay-balance-list li + li {
+  margin-top: .75em;
+}

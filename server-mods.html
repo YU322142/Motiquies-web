@@ -7,7 +7,7 @@
   <meta name="description" content="动静交映 Motiquies 模组与玩法：NeoForge 1.21.1 的工业、交通、冒险、生活、探索与客户端组件。">
   <title>动静交映 · 模组与玩法</title>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261127d">
-  <link rel="stylesheet" href="assets/pages/mods.css?v=20261129a">
+  <link rel="stylesheet" href="assets/pages/mods.css?v=20261130g">
   <link rel="stylesheet" href="assets/content-system.css?v=20261123c">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261130a">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261130f">
@@ -39,7 +39,7 @@
 
       <div class="hero-note">
         <strong>3.4.0-Beta1 · NeoForge 1.21.1 · <span class="lang-zh">长期生存世界</span><span class="lang-en" lang="en">Long-running survival world</span></strong>
-        <span class="hero-note-copy"><span class="text-zh">Create 工业与铁路、航空载具、魔法与 Boss 战、农业料理、聚落建造和遗迹探索。</span><span class="text-en" lang="en">Create industry and railways, aircraft, magic and boss fights, farming and cooking, settlement building and exploration.</span></span>
+        <span class="hero-note-copy"><span class="text-zh">从机械动力工坊出发，把货运到街区。留一点时间逛站厅、做料理，再坐车去看风景。</span><span class="text-en" lang="en">Start at a Create workshop and send your cargo into town. Leave time to explore the station, cook a meal and take the scenic route.</span></span>
         
         <div class="hero-actions">
           <a class="action-link primary" href="server-join.html">加入服务器 / Join <span aria-hidden="true">↗</span></a>
@@ -68,103 +68,71 @@
     <section class="site-section section-tone-light" id="gameplay" aria-labelledby="gameplay-title">
       <div class="section-inner">
         <div class="gameplay-heading">
-          <h2 class="section-heading" id="gameplay-title"><span class="text-zh">服务器玩法</span><span class="text-en" lang="en">Server gameplay</span></h2>
+          <h2 class="section-heading" id="gameplay-title"><span class="text-zh">工厂全速转，风景慢慢看</span><span class="text-en" lang="en">Build fast, take in the view</span></h2>
           <nav class="release-actions" aria-label="页面内跳转 / On this page">
+            <a class="action-link" href="#workshop"><span class="text-zh">工厂</span><span class="text-en" lang="en">Factory</span></a>
+            <a class="action-link" href="#freight"><span class="text-zh">交通</span><span class="text-en" lang="en">Transport</span></a>
+            <a class="action-link" href="#town-life"><span class="text-zh">建筑</span><span class="text-en" lang="en">Building</span></a>
+            <a class="action-link" href="#scenic-route"><span class="text-zh">探索</span><span class="text-en" lang="en">Exploration</span></a>
+            <a class="action-link" href="#gameplay-integrations"><span class="text-zh">配方与平衡</span><span class="text-en" lang="en">Recipes and balance</span></a>
             <a class="action-link" href="#mods"><span class="text-zh">模组分类</span><span class="text-en" lang="en">Mod categories</span></a>
             <a class="action-link" href="#all-mods"><span class="text-zh">完整清单</span><span class="text-en" lang="en">Full mod list</span></a>
           </nav>
         </div>
-        <article class="gameplay-story">
+        <p class="section-lede gameplay-lede"><span class="text-zh">工坊把原料变成货物，铁路把货物送进聚落。产线备好的瓦片和木拱，最后成了你慢慢搭起来的站厅、屋檐和街道。沿着这条路，也能看懂配方和掉落怎样改变备料方式。</span><span class="text-en" lang="en">Workshops turn raw materials into cargo, and railways carry it into town. The tiles and brackets your factory makes end up in the halls, eaves and streets you build at your own pace. Follow that route to see how recipes and loot change where your supplies come from.</span></p>
+
+        <article class="gameplay-story gameplay-story-text" id="workshop">
           <div class="gameplay-copy">
-            <h3><span class="text-zh">工厂、铁路与物流</span><span class="text-en" lang="en">Factories, railways and freight</span></h3>
-            <p><span class="text-zh">从齿轮和传送带起步，把矿石、农产与燃料接进机械动力产线。铁路连接车站和仓库，纸板飞机和幻翼也能送货。工坊缺水或燃料时，可以用流体货箱补给。想自己跑一趟航线，也可以装上机翼开走。</span><span class="text-en" lang="en">Start with gears and belts, and feed ore, crops and fuel into a Create production line. Connect stations and warehouses by rail, or send goods by cardboard plane and Phantom. Fluid crates bring water and fuel to workshops. You can build a plane and fly the route yourself.</span></p>
-          </div>
-          <div class="media-grid">
-            <figure class="media-frame">
-              <img src="assets/gameplay/factory-and-fields.webp" width="1440" height="810" loading="lazy" decoding="async" alt="农田和厂区之间有铜制设备与高架线路。" data-alt-zh="农田和厂区之间有铜制设备与高架线路。" data-alt-en="Copper machinery and elevated tracks between the fields and factory.">
-              <figcaption class="media-caption"><span class="text-zh">厂区、农田与高架线路。</span><span class="text-en" lang="en">Fields, machinery and elevated lines.</span></figcaption>
-            </figure>
-            <figure class="media-frame">
-              <img src="assets/gameplay/factory-fluid-machinery.webp" width="1440" height="810" loading="lazy" decoding="async" alt="铜制流体设备旁架设了传动轴与传送设备。" data-alt-zh="铜制流体设备旁架设了传动轴与传送设备。" data-alt-en="Shafts and conveyors beside copper fluid machinery.">
-              <figcaption class="media-caption"><span class="text-zh">流体设备、传动轴和传送带。</span><span class="text-en" lang="en">Fluid machinery, shafts and conveyors.</span></figcaption>
-            </figure>
+            <h3><span class="text-zh">工厂：从矿脉到产线</span><span class="text-en" lang="en">Factory: From ore veins to assembly lines</span></h3>
+            <p><span class="text-zh">Mechanomania 让安山机械在切石机上直接做成磨石、冲压机或齿轮。做大以后，可以用钻机从铁矿脉取得粗铁。钻探金矿脉时，每次产出一份粗金要用 20 mB 天然冷却液，需要多接一条补给线。机械动力也能把金合欢原木锯成木拱，或加热搅拌出黑色瓦片，为下一座建筑备料。</span><span class="text-en" lang="en">Mechanomania lets a stonecutter turn an andesite machine into a millstone, a press or a cogwheel. Later, drills can bring up raw iron from a vein. Gold drilling consumes 20 mB of natural coolant per raw gold, adding a supply line. Create can also saw acacia logs into brackets or mix black roof tiles with heat, ready for your next build.</span></p>
           </div>
         </article>
-        <article class="gameplay-story">
+
+        <article class="gameplay-story gameplay-story-text" id="freight">
           <div class="gameplay-copy">
-            <h3><span class="text-zh">车站与城镇生活</span><span class="text-en" lang="en">Stations and town life</span></h3>
-            <p><span class="text-zh">车站可以发货，也可以是小镇入口。用 Dawn of Time 做屋檐，用迷上城建和方块小镇布置街道、店面与站厅。站外留块地种菜，或开间小店，让女仆餐厅帮忙做饭，给墙上挂一张自己拍的照片。</span><span class="text-en" lang="en">A station can handle freight and welcome people into town. Shape the eaves with Dawn of Time, then build streets, shopfronts and halls with Mishang Urban Construction and Yuushya. Grow crops by the station, open a café with Maid Restaurant, or hang a photo you took yourself.</span></p>
-          </div>
-          <div class="media-grid">
-            <figure class="media-frame">
-              <img src="assets/gameplay/station-facade-archive.webp" width="1440" height="821" loading="lazy" decoding="async" alt="车站外墙向两侧展开，旁边架有轨道。" data-alt-zh="车站外墙向两侧展开，旁边架有轨道。" data-alt-en="The station exterior extends along the raised tracks.">
-              <figcaption class="media-caption"><span class="text-zh">旧版存档中的车站外观。</span><span class="text-en" lang="en">The station exterior in an older server screenshot.</span></figcaption>
-            </figure>
-            <figure class="media-frame">
-              <img src="assets/gameplay/station-concourse-archive.webp" width="1440" height="821" loading="lazy" decoding="async" alt="车站入口旁有楼梯、分流标识与座椅。" data-alt-zh="车站入口旁有楼梯、分流标识与座椅。" data-alt-en="Stairs, seating and wayfinding signs at the station entrance.">
-              <figcaption class="media-caption"><span class="text-zh">旧版存档中的站厅和导向牌。</span><span class="text-en" lang="en">The concourse and signs in an older server screenshot.</span></figcaption>
-            </figure>
+            <h3><span class="text-zh">交通：铁路、航空与物流</span><span class="text-en" lang="en">Transport: Railways, aviation and freight</span></h3>
+            <p><span class="text-zh">用机械动力在车站组装列车，把工坊和仓库连上。货物也能交给旧纸壳飞机或运输幻翼。本服保留两套物流，并把流体订单接到新旧终端。选好水或燃料、填上收货港地址，就能给收货端的储罐补给。想自己飞，则可以用机械动力航空搭飞行器。</span><span class="text-en" lang="en">Assemble a Create train at a station and connect the workshop to your warehouses. You can also send goods by cardboard plane or Cargo Phantom. Motiquies keeps both delivery systems and lets either terminal place a fluid order. Pick water or fuel, enter the receiving port and send it to the destination tank. Use Create Aeronautics to build an aircraft you can fly yourself.</span></p>
           </div>
         </article>
-        <article class="gameplay-story">
+
+        <article class="gameplay-story gameplay-story-text" id="town-life">
           <div class="gameplay-copy">
-            <h3><span class="text-zh">地图、远景与探索</span><span class="text-en" lang="en">Maps, distant terrain and exploration</span></h3>
-            <p><span class="text-zh">用 Xaero 大地图看地表和洞穴，记下沿途的桥、车站与遗迹。打开 DH，从列车或飞行器上看远处的地形。旅途中可以找地方建下一座工坊，也可以去末地城找材料、练铁魔法或挑战灾变 Boss。</span><span class="text-en" lang="en">Use Xaero’s World Map to view the surface and caves, and mark bridges, stations and ruins. With DH enabled, take in distant terrain from a train or aircraft. Scout your next workshop, look for supplies in End Cities, practise Iron’s Spells or take on a Cataclysm boss.</span></p>
-          </div>
-          <div class="media-grid">
-            <figure class="media-frame">
-              <img src="assets/gameplay/dh-coastline.webp" width="854" height="480" loading="lazy" decoding="async" alt="水面远处是一条连绵的岸线。" data-alt-zh="水面远处是一条连绵的岸线。" data-alt-en="A long shoreline beyond the water.">
-              <figcaption class="media-caption"><span class="text-zh">开启 DH 后看到的水面与远处岸线。</span><span class="text-en" lang="en">Water and distant shore with Distant Horizons on.</span></figcaption>
-            </figure>
-            <figure class="media-frame">
-              <img src="assets/gameplay/dh-through-train-glass.webp" width="854" height="480" loading="lazy" decoding="async" alt="透过列车玻璃看到水面和远处岸线。" data-alt-zh="透过列车玻璃看到水面和远处岸线。" data-alt-en="Water and a distant shore seen through a train window.">
-              <figcaption class="media-caption"><span class="text-zh">透过列车伪装玻璃看远景。</span><span class="text-en" lang="en">Distant terrain through train copycat glass.</span></figcaption>
-            </figure>
+            <h3><span class="text-zh">建筑：从建材到街区</span><span class="text-en" lang="en">Building: From materials to neighbourhoods</span></h3>
+            <p><span class="text-zh">屋瓦运到了，就拿 Dawn of Time、迷上城建和方块小镇做站厅、街道和店面。也可以留一块地种菜，用女仆餐厅招待朋友，再给墙上挂一张游戏里拍的相片。仓库能先把材料备齐，站厅选什么颜色、街灯放在哪里，回到小镇再慢慢决定。</span><span class="text-en" lang="en">Once the tiles arrive, use Dawn of Time, Mishang Urban Construction and Yuushya for station halls, streets and shopfronts. Leave space for crops, serve friends at a Maid Restaurant or hang a photo you took in-game. The warehouse can stock the materials while you take your time choosing colours and placing streetlights.</span></p>
           </div>
         </article>
-        <details class="project-disclosure gameplay-recipes" id="gameplay-integrations">
-          <summary id="gameplay-integrations-title"><span class="text-zh">配方与本服联动</span><span class="text-en" lang="en">Recipes and Motiquies integrations</span></summary>
-          <div class="project-disclosure-content">
-            <div class="gameplay-feature gameplay-feature-with-detail">
-              <div class="gameplay-copy">
-                <h3><span class="text-zh">KubeJS 怎样改变玩法</span><span class="text-en" lang="en">How KubeJS changes the way you play</span></h3>
-                <p><span class="text-zh">Mechanomania 用 KubeJS 给机械动力加了一条按材料推进的路线。一块安山机械放上切石机，就能做齿轮、齿轮箱、磨石或冲压机。工坊做大了，可以用矿石钻探开采铁矿脉。去钻金矿脉，还得给钻机接上天然冷却液。</span><span class="text-en" lang="en">Mechanomania uses KubeJS to build Create progression around materials. Cut an andesite machine into gears, a gearbox, a millstone or a press. Once the workshop grows, use Create Ore Excavation to drill iron veins. A gold drill also needs a supply of natural coolant.</span></p>
-              </div>
-              <figure class="media-frame">
-                <img src="assets/gameplay/factory-conveyors-and-storage.webp" width="1440" height="810" loading="lazy" decoding="async" alt="从高处看连接厂区设备的传动与物流路线。" data-alt-zh="从高处看连接厂区设备的传动与物流路线。" data-alt-en="An overhead view of transmission and logistics lines between factory machines.">
-                <figcaption class="media-caption"><span class="text-zh">厂区的传动与仓储路线，取景自服务器存档。</span><span class="text-en" lang="en">Transmission and storage lines in the server world.</span></figcaption>
-              </figure>
-              <div class="gameplay-copy">
-                <p><span class="text-zh">把万花筒料理的油脂和乙醇搅成生物柴油，也可以加热蒸馏精炼油，分出柴油和汽油。往螺旋桨灌入 300 mB 汽油，就能做出纸板飞机和迷你幻翼都用得到的涡轮增压器。</span><span class="text-en" lang="en">Mix Kaleidoscope Cookery fat and ethanol into biodiesel, or heat and distil refined oil to separate diesel from gasoline. Fill a propeller with 300 mB of gasoline to make the turbocharger used in cardboard-plane parts and the mini Phantom.</span></p>
-                <p><span class="text-zh">建筑也能从产线备料。给 Ultramarine 锯金合欢木拱，或把未烧制的瓦片和黑色染料粉末加热搅拌成黑瓦。Dawn of Time 的黏土瓦也有自己的染色配方。出去冒险捡到的材料也有用，工具腰带就会用到铁魔法的魔法布、L2 材料和灾变掉落。具体配方可在 JEI 查看。</span><span class="text-en" lang="en">Use the production line to saw acacia brackets for Ultramarine, or heat and mix unfired tiles with black dye powder to make black tiles. Dawn of Time has its own clay tile colouring recipes. Adventure loot also comes back to the workshop. The utility belt takes magic cloth from Iron’s Spells and materials from L2 and Cataclysm. Look up the exact recipes in JEI.</span></p>
-              </div>
-            </div>
-            <div class="gameplay-feature gameplay-feature-with-detail">
-              <div class="gameplay-copy">
-                <h3><span class="text-zh">从一条传送带到一张物流网</span><span class="text-en" lang="en">From a single belt to a freight network</span></h3>
-                <p><span class="text-zh">先用齿轮、传动轴和传送带把粉碎轮、冲压机、搅拌机接起来。工坊扩到几处基地后，用列车连车站和仓库，让纸板飞机与幻翼走各自的路线。水和燃料也能装箱送到收货端的储罐。</span><span class="text-en" lang="en">Start by connecting crushing wheels, presses and mixers with gears, shafts and belts. Once your workshops span several bases, use trains to connect stations and warehouses, and give cardboard planes and Phantoms their own routes. Water and fuel can travel in crates to the receiving tank.</span></p>
-              </div>
-              <figure class="media-frame">
-                <img src="assets/gameplay/jei-fluid-chocolate.webp" width="854" height="480" loading="lazy" decoding="async" alt="JEI 显示加热搅拌制成 250 mB 巧克力的配方。" data-alt-zh="JEI 显示加热搅拌制成 250 mB 巧克力的配方。" data-alt-en="JEI showing a heated mixing recipe for 250 mB of chocolate.">
-                <figcaption class="media-caption"><span class="text-zh">在 JEI 查看 250 mB 巧克力的搅拌配方。</span><span class="text-en" lang="en">A JEI mixing recipe for a 250 mB batch of chocolate.</span></figcaption>
-              </figure>
-              <div class="gameplay-copy">
-                <p><span class="text-zh">想自己飞一趟，可以用机械动力航空和 Aeroworks 搭机体、装机翼，再调好操控。</span><span class="text-en" lang="en">If you’d rather fly the route yourself, use Create Aeronautics and Aeroworks to build an airframe, fit its wings and set up the controls.</span></p>
-              </div>
-            </div>
-            <div class="gameplay-copy">
-              <p><span class="text-zh"><strong>流体设备。</strong> 本服在 Mechanomania 的机械进阶里加了七项切石配方。用密封机械制作普通龙头、流体泵或蓄水铜机壳，用黄铜机械制作智能龙头、直立或横置多流体储罐，以及多流体存取口。</span><span class="text-en" lang="en"><strong>Fluid equipment.</strong> Motiquies adds seven stonecutting recipes to Mechanomania’s progression. Use copper machines for basic faucets, fluid pumps and water-containing copper casings. Use brass machines for smart faucets, vertical or horizontal multi-fluid tanks and multi-fluid access ports.</span></p>
-              <p><span class="text-zh"><strong>旧设施继续送货。</strong> 旧便携终端、纸板飞机和旧快递员与幻翼物流共用这套整合包。新旧便携终端都能下流体订单，兼容组件保留旧防水纸板和旧流体包裹。</span><span class="text-en" lang="en"><strong>Existing delivery routes.</strong> The original portable terminal, cardboard planes and couriers remain alongside Phantom logistics. Both terminals can order fluids, and compatibility mods keep older waterproof cardboard and fluid packages usable.</span></p>
-              <p><span class="text-zh"><strong>末地城的工业材料。</strong> 本服给原版末地城宝箱增加了安山机械、密封机械、黄铜机械与红石机械的掉落机会，为航空分支多留一条材料来源。</span><span class="text-en" lang="en"><strong>Industrial supplies in End Cities.</strong> Vanilla End City chests can contain andesite, copper, brass and redstone machines, giving the aviation branch another source of materials.</span></p>
-              <p><span class="text-zh"><strong>厨房和仓库。</strong> 附近的炒锅缺热源或厨娘凳时，女仆会换一口能用的锅。汤姆存储和 JEI 各用自己的搜索框，查配方时终端里的搜索词可以留在原处。</span><span class="text-en" lang="en"><strong>Kitchens and stockrooms.</strong> Maids can use another wok when a nearby one lacks heat or a cook’s seat. Tom’s Storage and JEI keep separate search inputs, so looking up a recipe leaves your terminal search in place.</span></p>
-              <p><span class="text-zh"><strong>地图和路标。</strong> 同一个实例换线路后，可以继续用原来下载的地图、远景缓存和个人路标。换整合包实例时，从标题页打开迁移向导，导入路标、键位和 JEI 记录。</span><span class="text-en" lang="en"><strong>Maps and waypoints.</strong> Switching routes in the same instance keeps your downloaded maps, distant terrain cache and waypoints. When changing instances, open the migration wizard from the title screen to import waypoints, keybinds and JEI records.</span></p>
-              <div class="release-actions">
-                <a class="action-link" href="help/migrator.html"><span class="text-zh">个人数据迁移</span><span class="text-en" lang="en">Move your personal data</span></a>
-                <a class="action-link" href="help/distant-horizons.html"><span class="text-zh">地图与远景设置</span><span class="text-en" lang="en">Map and distant terrain settings</span></a>
-              </div>
-            </div>
+
+        <article class="gameplay-story gameplay-story-text" id="scenic-route">
+          <div class="gameplay-copy">
+            <h3><span class="text-zh">探索：沿着地图往外走</span><span class="text-en" lang="en">Exploration: Follow the map beyond town</span></h3>
+            <p><span class="text-zh">用 Xaero 大地图查看已绘出的地表和洞穴图层，沿路给下次要去的地方留个路标。在兼容的设备和渲染设置下，启用 DH 可以看见更远的地形。想开始下一条产线，可以去找新的矿脉，或到末地城探一趟，带回分支需要的材料。</span><span class="text-en" lang="en">Use Xaero’s World Map to browse mapped surface and cave layers and mark places to revisit. With compatible hardware and rendering settings, DH extends the visible terrain. Scout another ore vein or visit an End City to find materials for your next production line.</span></p>
+            <p><a href="help/distant-horizons.html"><span class="text-zh">查看地图与远景设置</span><span class="text-en" lang="en">Set up maps and distant terrain</span></a></p>
           </div>
-        </details>
+        </article>
+
+        <section class="gameplay-story gameplay-balance" id="gameplay-integrations" aria-labelledby="gameplay-integrations-title">
+          <div class="gameplay-copy">
+            <h3 id="gameplay-integrations-title"><span class="text-zh">配方怎样改变节奏</span><span class="text-en" lang="en">How recipes shape the pace</span></h3>
+            <p><span class="text-zh">以下以现用 3.4.0-Beta1 的实际配方和战利品为准。Mechanomania 设计机械进阶和多数配方，动静交映在此基础上补了流体设备、调整探索奖励并保留旧物流。</span><span class="text-en" lang="en">These examples describe the recipes and loot in 3.4.0-Beta1. Mechanomania supplies the Create progression and most recipes. Motiquies adds fluid-device options, adjusts exploration rewards and keeps legacy freight working.</span></p>
+          </div>
+          <div class="gameplay-copy">
+            <ul class="gameplay-balance-list">
+              <li><span class="text-zh"><strong>第一套流体设备有两条做法。</strong> 本服增加七项切石配方。一个密封机械可切出一台流体泵，一个黄铜机械可切出一个智能龙头。流体泵也能用铜块、齿轮和传动杆合成。批量做设备时可以直接消耗已经备好的机械，做单个也能走原合成。</span><span class="text-en" lang="en"><strong>Two ways to build fluid equipment.</strong> Motiquies adds seven stonecutting recipes. One copper machine cuts into one pump, and one brass machine into one smart faucet. You can still craft a pump with a copper block, a cogwheel and a shaft. Use stocked machines for a batch or craft one when you need it.</span></li>
+              <li><span class="text-zh"><strong>航空货运接在燃料产线上。</strong> 上游整合包把涡轮增压器用作运输部件。把 300 mB 汽油灌注到螺旋桨就能做一个。迷你幻翼采用上游 1.1.13.1 配方，旧纸壳飞机配方来自更早版本，两条路线都要用到增压器。本服兼容旧设备和旧流体包裹。</span><span class="text-en" lang="en"><strong>Air freight starts with fuel.</strong> The upstream pack uses an engine turbocharger for transport. Fill a propeller with 300 mB of gasoline to make one. The mini Phantom follows 1.1.13.1 and the cardboard-plane recipe comes from an earlier upstream release. Both use a turbocharger, and the server pack keeps legacy equipment and fluid packages usable.</span></li>
+              <li><span class="text-zh"><strong>末地远征也能补机器。</strong> 本服给原版末地城宝箱增加安山、密封、黄铜和红石机械四个独立奖池，各有 30% 概率，命中时对应机器出 1–4 个。各类机器可能同箱出现，生产线仍能按配方稳定制造。</span><span class="text-en" lang="en"><strong>End City runs can bring back machines.</strong> Motiquies adds four independent rolls to vanilla End City chests, one each for andesite, copper, brass and redstone machines. Each roll has a 30% chance of yielding 1–4. One chest can yield several types, and crafting remains a predictable source.</span></li>
+              <li><span class="text-zh"><strong>木屑来自原木和木杆。</strong> 本服关闭了柴油动力的木桶粉碎配方，原配方每桶出 55 木屑，还有 50% 概率多 1 个。现在可粉碎符合条件的原木，或把木杆锯成木屑。</span><span class="text-en" lang="en"><strong>Logs and rods supply wood chips.</strong> Motiquies disables the Diesel Generators barrel-crushing recipe, which yielded 55 chips per barrel and had a 50% chance of one extra. Crush eligible logs or saw wooden rods to make chips.</span></li>
+            </ul>
+            <details class="project-disclosure">
+              <summary><span class="text-zh">查看燃料数值与保留的旧平衡</span><span class="text-en" lang="en">Fuel yields and retained balance settings</span></summary>
+              <div class="project-disclosure-content">
+                <p><span class="text-zh">沿用上游热蒸馏配方，每 300 mB 精炼油产柴油和汽油各 150 mB。做一个增压器所需的汽油相当于两批，每批还会有柴油可用。万花筒料理的油脂和 100 mB 乙醇可搅拌成 200 mB 生物柴油。</span><span class="text-en" lang="en">The upstream heated distillation recipe makes 150 mB of diesel and 150 mB of gasoline from 300 mB of refined oil. Two batches supply one turbocharger and also yield diesel. Mixing Kaleidoscope Cookery fat with 100 mB of ethanol makes 200 mB of biodiesel.</span></p>
+                <p><span class="text-zh">本服对 C6C 专用末地城宝箱沿用较早的平衡，机器奖池是 9% 概率，命中后获得任一类型 1–6 个。1.1.13.1 参考值是 10% 和 3–10 个。该奖池与上面原版末地城宝箱的四个奖池分开。</span><span class="text-en" lang="en">The dedicated C6C End City chest retains the earlier balance. It has a 9% machine roll, yielding 1–6 of one type, versus 10% and 3–10 in the 1.1.13.1 reference. This pool is separate from the four rolls in vanilla End City chests.</span></p>
+                <p><span class="text-zh">参考包中的压缩矿碎与面粉堆洗涤、两条备用油料配方原已是占位，本服延续禁用处理。</span><span class="text-en" lang="en">The compressed-ore and flour-pile washing recipes and two alternate oil recipes were already placeholders upstream and remain disabled.</span></p>
+                <p><a href="https://www.curseforge.com/minecraft/modpacks/mechanomania/files/9169310" target="_blank" rel="noreferrer"><span class="text-zh">MoePus 的 Mechanomania 1.1.13.1</span><span class="text-en" lang="en">Mechanomania 1.1.13.1 by MoePus</span></a></p>
+              </div>
+            </details>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -256,16 +224,6 @@
             <summary><span class="text-zh">用便携终端发送流体</span><span class="text-en" lang="en">Send fluids from a portable terminal</span></summary>
             <div class="project-disclosure-content">
               <p><span class="text-zh">打开旧便携终端或幻翼终端，选好流体和数量，填入已接入物流网络的收货港地址，再点「发送」。到收货端储罐确认数量，需要时可用终端取回剩余流体。</span><span class="text-en" lang="en">Open the original portable terminal or the Phantom terminal. Choose a fluid and amount, enter the address of a port on the logistics network, and select Send. Check the destination tank and use the terminal to retrieve any leftover fluid if needed.</span></p>
-              <div class="media-grid">
-                <figure class="media-frame">
-                  <a href="assets/help/20261130/fluid-old-terminal.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261130/fluid-old-terminal.webp" alt="旧便携终端中选中熔岩，数量为 1,000 mB。" data-alt-zh="旧便携终端中选中熔岩，数量为 1,000 mB。" data-alt-en="Lava selected in the original portable terminal with an amount of 1,000 mB." width="854" height="480" loading="lazy" decoding="async"></a>
-                  <figcaption class="media-caption"><span class="text-zh">旧便携终端发送 1,000 mB 熔岩</span><span class="text-en" lang="en">Sending 1,000 mB of lava from the original terminal</span></figcaption>
-                </figure>
-                <figure class="media-frame">
-                  <a href="assets/help/20261130/fluid-phantom-terminal.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261130/fluid-phantom-terminal.webp" alt="幻翼终端中选中水，数量为 1,000 mB。" data-alt-zh="幻翼终端中选中水，数量为 1,000 mB。" data-alt-en="Water selected in the Phantom terminal with an amount of 1,000 mB." width="854" height="480" loading="lazy" decoding="async"></a>
-                  <figcaption class="media-caption"><span class="text-zh">幻翼终端发送 1,000 mB 水</span><span class="text-en" lang="en">Sending 1,000 mB of water from the Phantom terminal</span></figcaption>
-                </figure>
-              </div>
             </div>
           </details>
         </section>
