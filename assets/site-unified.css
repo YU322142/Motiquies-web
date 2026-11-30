@@ -1653,6 +1653,48 @@ body.help-article-page .article-source-note {
   margin-top: clamp(16px, 2vw, 26px);
 }
 
+body.mods-page .section-tone-light {
+  background: var(--site-paper);
+}
+
+.gameplay-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px 24px;
+  margin-bottom: clamp(22px, 4vw, 44px);
+}
+
+.gameplay-heading .release-actions {
+  margin: 0;
+}
+
+.gameplay-story {
+  display: grid;
+  grid-template-columns: minmax(0, .45fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(16px, 3vw, 48px);
+  padding: clamp(24px, 4vw, 48px) 0;
+  border-top: 1px solid var(--site-line);
+}
+
+.gameplay-recipes .project-disclosure-content > .gameplay-feature {
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+
+body.mods-page #mods .mods-toolbar {
+  margin-top: 22px;
+}
+
+body.mods-page #mods .mods-toolbar + .mod-category {
+  padding-top: 32px;
+}
+
+body.mods-page #mods .mods-origin {
+  margin-top: clamp(36px, 6vw, 78px);
+}
+
 .gameplay-feature {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
@@ -1696,6 +1738,7 @@ body.help-article-page .article-source-note {
 }
 
 @media (max-width: 820px) {
+  .gameplay-story,
   .gameplay-feature {
     grid-template-columns: minmax(0, 1fr);
   }
