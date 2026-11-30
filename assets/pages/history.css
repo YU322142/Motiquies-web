@@ -644,3 +644,23 @@ html {
     transform: none;
   }
 }
+
+.event-archive {
+  margin-top: 14px;
+}
+
+.event-archive > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.event-archive > summary::-webkit-details-marker {
+  display: none;
+}
+
+.event-archive > ul {
+  margin: 12px 0 0;
+  padding-inline-start: 1.25em;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
