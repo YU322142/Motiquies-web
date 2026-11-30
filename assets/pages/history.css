@@ -596,14 +596,6 @@ html {
 .timeline-heading {
     padding-top: 58px;
   }
-.history-event {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 34px 0 39px 34px;
-  }
-.history-event::before {
-    top: 41px;
-  }
 .event-date time,
 .event-date .event-time {
     font-size: 23px;
@@ -615,9 +607,6 @@ html {
     margin-top: 13px;
     font-size: 12px;
     line-height: 1.8;
-  }
-.history-event.is-current::after {
-    left: -34px;
   }
 .history-cta {
     align-items: flex-start;
@@ -663,4 +652,24 @@ html {
   padding-inline-start: 1.25em;
   line-height: 1.7;
   overflow-wrap: anywhere;
+}
+
+.event-archive a > [aria-hidden="true"] {
+  display: none;
+}
+
+@media (max-width: 820px) {
+  .history-event {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 34px 0 39px 34px;
+  }
+
+  .history-event::before {
+    top: 41px;
+  }
+
+  .history-event.is-current::after {
+    left: -34px;
+  }
 }
