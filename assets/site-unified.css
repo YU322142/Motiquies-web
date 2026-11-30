@@ -1647,6 +1647,79 @@ body.help-article-page .article-source-note {
   }
 }
 
+/* Illustrated gameplay sections. */
+
+.gameplay-home-photo {
+  margin-top: clamp(16px, 2vw, 26px);
+}
+
+.gameplay-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px clamp(20px, 4vw, 64px);
+  margin-bottom: clamp(26px, 4vw, 52px);
+}
+
+.gameplay-copy {
+  min-width: 0;
+  font-size: var(--site-body-size);
+  line-height: var(--site-body-leading);
+  color: var(--site-muted);
+}
+
+.gameplay-copy h3 {
+  margin: 0;
+  font-size: clamp(20px, 2.1vw, 29px);
+  line-height: 1.28;
+  font-weight: 500;
+  color: var(--site-ink);
+}
+
+.gameplay-copy p {
+  margin: 0;
+}
+
+.gameplay-copy :is(h3, p) + p {
+  margin-top: .8em;
+}
+
+@media (min-width: 821px) {
+  .gameplay-feature-with-detail {
+    grid-template-rows: auto 1fr;
+  }
+
+  .gameplay-feature-with-detail > .media-frame {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+
+@media (max-width: 820px) {
+  .gameplay-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.home-page #mods .mod-portal-actions {
+    margin-top: 16px;
+  }
+
+  body.home-page #mods .mod-portal-row {
+    min-height: 0;
+    padding: 15px 14px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 820px) {
+  body.home-page #mods .mod-portal-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.home-page #mods .mod-portal-row:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
 /* Long rules and release notes are editorial rows, rather than floating cards. */
 
 body.download-page .release-entry {
