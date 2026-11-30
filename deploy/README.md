@@ -10,7 +10,7 @@
 restrict,command="/usr/bin/python3 /usr/local/lib/motiquies/site_release.py receive --root /path/to/releases --downloads /path/to/downloads --web-root /path/to/index" ssh-ed25519 <部署公钥>
 ```
 
-两个官网域名的 OpenResty 网站根目录共用原 1Panel 站点的 `index` 目录。接收命令通过 `--web-root` 指定该目录，校验完成后把网页和静态资源写入目录中的实际文件，再更新版本标记。正式目录的版本标记记录当前版本，发布目录的 `previous` 指向可回退的上一版。`/downloads/` 映射到独立的客户端下载目录。两个域名均保留 HTTPS、自定义 404 和不缓存的 `/deploy-version.txt`。
+两个官网域名的 OpenResty 网站根目录共用原 1Panel 站点的 `index` 目录。接收命令通过 `--web-root` 指定该目录，校验完成后把网页和静态资源写入目录中的实际文件，再更新版本标记。正式目录的版本标记记录当前版本。切换成功后，发布目录只保留当前版本。`/downloads/` 映射到独立的客户端下载目录。两个域名均保留 HTTPS、自定义 404 和不缓存的 `/deploy-version.txt`。
 
 ## GitHub 配置
 
@@ -26,6 +26,6 @@ restrict,command="/usr/bin/python3 /usr/local/lib/motiquies/site_release.py rece
 
 ## 更新整合包与回退
 
-发新整合包时，先上传 ZIP 和 SHA-256 文件到服务器下载目录并核验，再提交网页上的文件名和下载链接。下载文件缺失时，本次部署会停在切换前。
+发布客户端时，先上传 ZIP 和 SHA-256 文件到官网服务器和 GitHub Releases 并核验，再提交网页上的文件名和下载链接。服务器文件缺失时，网页部署会停在切换前。两个域名均验证更新后，可移除服务器上已归档的旧客户端。
 
-回退时，由服务器管理员用部署用户执行接收脚本的 `rollback` 子命令，传入与接收命令相同的 `--root`、`--downloads` 和 `--web-root`。确认问题后也在 GitHub 上回退相应提交，后续推送仍以 `main` 为准。
+需要回退时，从 GitHub 恢复对应网站提交并重新发布。如果恢复的页面引用已归档的下载文件，先恢复这些文件。

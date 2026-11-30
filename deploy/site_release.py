@@ -171,31 +171,21 @@ def active_release(root, web_root=None):
 
 def switch_release(root, target, web_root=None):
     current = active_release(root, web_root)
-    previous = read_pointer(root, "previous")
-    if current != target:
-        if current is not None:
-            replace_pointer(root, "previous", current)
-        try:
-            if web_root is None:
-                replace_pointer(root, "current", target)
-            else:
-                mirror_release(root, root / target, root / current if current is not None else None, web_root)
-        except (OSError, ValueError):
-            if previous is None:
-                (root / "previous").unlink(missing_ok=True)
-            else:
-                replace_pointer(root, "previous", previous)
-            raise
-    elif web_root is not None:
-        mirror_release(root, root / target, root / target, web_root)
+    if web_root is not None:
+        mirror_release(root, root / target, root / current if current is not None else None, web_root)
+    elif current != target:
+        replace_pointer(root, "current", target)
     print(f"Active website release: {target.name}")
 
 
 def prune_releases(root, web_root=None):
-    retained = {active_release(root, web_root), read_pointer(root, "previous")}
+    active = active_release(root, web_root)
+    if active is None:
+        raise ValueError("Cannot prune releases without an active website")
+    (root / "previous").unlink(missing_ok=True)
     for release in (root / "releases").iterdir():
         relative = PurePosixPath("releases") / release.name
-        if REVISION.fullmatch(release.name) and not release.is_symlink() and release.is_dir() and relative not in retained:
+        if REVISION.fullmatch(release.name) and not release.is_symlink() and release.is_dir() and relative != active:
             try:
                 shutil.rmtree(release)
             except OSError as error:
@@ -287,11 +277,10 @@ def main():
     rules = parser.add_subparsers(dest="action", required=True)
     package = rules.add_parser("pack", help="Build a validated website archive")
     package.add_argument("archive", type=Path)
-    for action in ("receive", "rollback"):
-        remote = rules.add_parser(action)
-        remote.add_argument("--root", type=Path, required=True)
-        remote.add_argument("--downloads", type=Path, required=True)
-        remote.add_argument("--web-root", type=Path)
+    remote = rules.add_parser("receive")
+    remote.add_argument("--root", type=Path, required=True)
+    remote.add_argument("--downloads", type=Path, required=True)
+    remote.add_argument("--web-root", type=Path)
     args = parser.parse_args()
     if args.action == "pack":
         pack(Path(__file__).resolve().parent.parent, args.archive)
@@ -305,18 +294,11 @@ def main():
     os.umask(0o022)
     with (root / ".deploy.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        if args.action == "receive":
-            command = os.environ.get("SSH_ORIGINAL_COMMAND", "")
-            match = re.fullmatch(r"deploy ([0-9a-f]{40})", command)
-            if not match:
-                raise ValueError("Expected 'deploy <Git commit>' over SSH")
-            publish(root, downloads, match[1], sys.stdin.buffer, web_root)
-        else:
-            previous = read_pointer(root, "previous")
-            if previous is None:
-                raise ValueError("There is no previous release to restore")
-            validate_site(root / previous, downloads)
-            switch_release(root, previous, web_root)
+        command = os.environ.get("SSH_ORIGINAL_COMMAND", "")
+        match = re.fullmatch(r"deploy ([0-9a-f]{40})", command)
+        if not match:
+            raise ValueError("Expected 'deploy <Git commit>' over SSH")
+        publish(root, downloads, match[1], sys.stdin.buffer, web_root)
 
 
 if __name__ == "__main__":
