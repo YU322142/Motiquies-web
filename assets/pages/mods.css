@@ -238,6 +238,12 @@ body {
   padding: clamp(92px, 11vw, 160px) 0;
   overflow: hidden;
 }
+body.mods-page #gameplay {
+  padding-block-end: 0;
+}
+body.mods-page #mods {
+  padding-block-start: clamp(20px, 3vw, 36px);
+}
 .site-section:nth-of-type(even) {
   background: #f1f8f8;
 }
@@ -653,7 +659,6 @@ body {
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 10px 22px;
   align-items: end;
-  margin-top: 24px;
   padding: 18px 20px;
   border: 1px solid rgba(39, 92, 98, .13);
   border-radius: 6px;
@@ -1168,8 +1173,8 @@ html[data-site-lang="en"] .mod-category-heading h2 .text-en {
 .project-disclosure > summary { gap: 8px; grid-template-columns: minmax(0, 1fr) auto 16px; }
 }
 .catalog-panel {
-  margin-top: clamp(96px, 10vw, 148px);
-  padding-top: 34px;
+  margin-top: clamp(24px, 3vw, 44px);
+  padding-top: clamp(16px, 2vw, 24px);
   border-top: 1px solid rgba(39, 51, 56, .16);
 }
 .catalog-heading {
