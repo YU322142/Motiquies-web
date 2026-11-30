@@ -842,7 +842,7 @@ body {
   letter-spacing: .06em;
   text-transform: uppercase;
 }
-.mod-card h3 {
+.mod-card h4 {
   margin: 19px 0 9px;
   color: #2b3c41;
   font-size: 20px;
@@ -952,7 +952,7 @@ html[data-site-lang="en"] .mod-category-heading h2 .text-en {
   font-weight: inherit;
   line-height: inherit;
 }
-.mod-card h3 {
+.mod-card h4 {
   word-break: normal;
   overflow-wrap: break-word;
   hyphens: auto;
@@ -1133,8 +1133,8 @@ html[data-site-lang="en"] .mod-category-heading h2 .text-en {
 }
 .project-feature-icon { width: 80px; height: 80px; object-fit: contain; }
 .project-feature-copy { min-width: 0; }
-.project-feature h3 { margin: 0; font-size: clamp(30px, 3vw, 44px); font-weight: 500; line-height: 1.2; }
-.project-feature h3 small { margin-left: 12px; color: #617277; font-size: 14px; }
+.project-feature h4 { margin: 0; font-size: clamp(30px, 3vw, 44px); font-weight: 500; line-height: 1.2; }
+.project-feature h4 small { margin-left: 12px; color: #617277; font-size: 14px; }
 .project-feature p { max-width: 78ch; margin: 16px 0 0; color: #617277; font-size: 15px; line-height: 1.85; }
 .project-feature .hero-actions { gap: 16px 28px; margin-top: 20px; flex-wrap: wrap; }
 .project-feature .mod-card-link { margin-top: 0; }
@@ -1452,4 +1452,22 @@ body.mods-page .catalog-item-with-sources:hover {
 
 .gameplay-balance-list li + li {
   margin-top: .75em;
+}
+
+
+.gameplay-area > .mod-grid {
+  width: 100%;
+}
+
+.gameplay-area .mod-card {
+  min-height: 0;
+}
+
+.gameplay-area .mod-grid > .project-feature {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.gameplay-alias {
+  display: block;
 }

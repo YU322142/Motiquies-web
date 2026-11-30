@@ -1,0 +1,548 @@
+Motiquies 3.4.0-Beta1 配方 ID 索引 / Recipe ID index
+基准：发行包所含模组 JAR 中的默认配方。同 ID 的判断基于文件内容。
+Baseline: default recipe files from bundled mod JARs, compared by recipe ID and content.
+加载条件和运行时脚本可能改变实际结果。索引记录文件与规则，以进服后 JEI 为准。
+Loading conditions and runtime scripts can affect availability. Use JEI after joining.
+
+运行时移除规则 / Script-level removals
+alloy_smelter:* [smelting] — default smelting replaced with pack recipes
+bhc:* — default Heart Canisters recipes replaced with bhc_edit recipes
+irons_spellbooks:* — default recipes replaced or supplied by pack integrations
+create_mechanical_spawner:* [mixing; spawner except spawner/random]
+create_dragons_plus:* [sanding, if present]
+createoreexcavation:ore_vein_type|drilling|extractor / hardened_diamond, water, zinc, copper, emerald
+l2complements:craft/eternium_ingot
+createdeco:pressing/netherite_sheet
+createdieselgenerators:crushing/wood_chip_barrels
+fxntstorage:crafting_shaped/passer_block
+fxntstorage:crafting_shaped/smart_passer_block
+fxntstorage:crafting_shaped/backpack_upgrade/backpack_workshop_upgrade
+fxntstorage:crafting_shaped/backpack_upgrade/backpack_crafting_upgrade
+hotbath:hot_water_bucket
+advancednetherite:netherite_iron_ingot
+advancednetherite:netherite_gold_ingot
+advancednetherite:netherite_emerald_ingot
+advancednetherite:netherite_diamond_ingot
+dawnoftimebuilder:charred_spruce_log_stripped_from_blasting
+dawnoftimebuilder:charred_spruce_log_stripped_from_smelting
+ultramarine:cooked_meat_from_smelting
+ultramarine:cooked_meat_from_smoking
+electroenergetics:compacting/plant_oil
+electroenergetics:crafting/copper_wire
+electroenergetics:crafting/iron_wire
+createdieselgenerators:crafting/engine_turbocharger
+createdieselgenerators:distillation/superheated_crude_oil
+createoreexcavation:cutting/diamond_cutting
+createoreexcavation:cutting/emerald_cutting
+umapyoi:trainers_manual
+umapyoi:jewel
+umapyoi:blank_ticket
+createoreexcavation:cutting/diamond_cutting
+createoreexcavation:cutting/emerald_cutting
+l2complements:enchantments/projectile_immunity, explosion_immunity, fire_immunity, magic_immunity
+l2complements:vanilla/renew/ancient_debris
+l2complements:craft/totem_of_undying, trident, shulkerate_ingot, sculkium_ingot
+touhou_little_maid:altar_recipe/spawn_box
+
+脚本补充的主要入口 / Main script-added routes
+Create Ages stonecutting tiers and the seven Motiquies FluidLogistics alternatives
+Jewelry gem tickets, elytra, ravager horn, chlorophyte sword, compressed tuff and chisel table
+Mithril conversion, Iron's Spells staffs and runes, L2 warp stones and Imagine Breaker
+Umapyoi jewels and tickets; C6C equipment, challenge ticket and equipment smithing
+Light level stonecutting
+
+同 ID 覆盖 / Same-ID overrides (73)
+advancednetherite:netherite_diamond_ingot | minecraft:crafting_shapeless | advancednetherite:netherite_diamond_ingot
+advancednetherite:netherite_emerald_ingot | minecraft:crafting_shapeless | advancednetherite:netherite_emerald_ingot
+advancednetherite:netherite_gold_ingot | minecraft:crafting_shapeless | advancednetherite:netherite_gold_ingot
+advancednetherite:netherite_iron_ingot | minecraft:crafting_shapeless | advancednetherite:netherite_iron_ingot
+alloy_smelter:crafting_table/forge_controller_tier3 | minecraft:crafting_shaped | alloy_smelter:forge_controller_tier3
+cmpackagecouriers:cardboard_plane_parts | minecraft:crafting_shaped | cmpackagecouriers:cardboard_plane_parts
+create:crafting/appliances/slime_ball | minecraft:crafting_shapeless | minecraft:slime_ball
+create_dragons_plus:crafting/fragile_fluid_tank | minecraft:crafting_shaped | create_dragons_plus:fragile_fluid_tank | neoforge:mod_loaded
+create_dragons_plus:crafting/levitite_fragile_fluid_tank | minecraft:crafting_shaped | create_dragons_plus:levitite_fragile_fluid_tank | neoforge:mod_loaded
+create_mechanical_spawner:spawner/random | create_mechanical_spawner:spawner
+createdieselgenerators:compat/electroenergetics/copper_wire | createdieselgenerators:wire_cutting | electroenergetics:copper_wire | neoforge:mod_loaded
+createdieselgenerators:compat/electroenergetics/iron_wire | createdieselgenerators:wire_cutting | electroenergetics:iron_wire | neoforge:mod_loaded
+createdieselgenerators:distillation/crude_oil | createdieselgenerators:distillation | createdieselgenerators:diesel, createdieselgenerators:gasoline
+createdieselgenerators:mixing/biodiesel | create:mixing | createdieselgenerators:biodiesel
+createoreexcavation:drilling/diamond | createoreexcavation:drilling | createoreexcavation:raw_diamond
+createoreexcavation:drilling/gold | createoreexcavation:drilling | minecraft:raw_gold
+createoreexcavation:drilling/iron | createoreexcavation:drilling | minecraft:raw_iron
+createoreexcavation:drilling/nether_gold | createoreexcavation:drilling | minecraft:gold_nugget
+createoreexcavation:drilling/netherite | createoreexcavation:drilling | minecraft:ancient_debris, minecraft:gold_nugget, minecraft:netherrack, minecraft:magma_block
+createoreexcavation:ore_vein_type/diamond | createoreexcavation:vein
+createoreexcavation:ore_vein_type/emerald | createoreexcavation:vein
+createoreexcavation:ore_vein_type/gold | createoreexcavation:vein
+createoreexcavation:ore_vein_type/hardened_diamond | createoreexcavation:vein
+createoreexcavation:ore_vein_type/iron | createoreexcavation:vein
+createoreexcavation:ore_vein_type/nether_gold | createoreexcavation:vein
+createoreexcavation:ore_vein_type/netherite | createoreexcavation:vein
+createoreexcavation:vein_finder | minecraft:crafting_shaped | createoreexcavation:vein_finder
+createphantom:mini_phantom | minecraft:crafting_shaped | createphantom:mini_phantom
+dawnoftimebuilder:clay_tile_black | minecraft:crafting_shapeless | dawnoftimebuilder:clay_tile_black
+dawnoftimebuilder:clay_tile_blue | minecraft:crafting_shapeless | dawnoftimebuilder:clay_tile_blue
+dawnoftimebuilder:clay_tile_cyan | minecraft:crafting_shapeless | dawnoftimebuilder:clay_tile_cyan
+dawnoftimebuilder:clay_tile_orange | minecraft:crafting_shapeless | dawnoftimebuilder:clay_tile_orange
+dawnoftimebuilder:clay_tile_white | minecraft:crafting_shapeless | dawnoftimebuilder:clay_tile_white
+dawnoftimebuilder:white_cushion | minecraft:crafting_shaped | dawnoftimebuilder:white_cushion
+electroenergetics:mixing/transformer_oil | create:mixing | electroenergetics:transformer_oil
+farmersdelight:integration/create/filling/chocolate_pie | create:filling | farmersdelight:chocolate_pie | neoforge:mod_loaded
+fluidlogistics:fluid_transporter | minecraft:crafting_shaped | fluidlogistics:fluid_transporter | fluidlogistics:feature_enabled
+fluidlogistics:mechanical_crafting/infinite_fluid_tank | create:mechanical_crafting | fluidlogistics:infinite_fluid_tank | fluidlogistics:feature_enabled
+kaleidoscope_cookery:stockpot/rice_3 | kaleidoscope_cookery:stockpot | kaleidoscope_cookery:cooked_rice
+kaleidoscope_cookery:stockpot/rice_4 | kaleidoscope_cookery:stockpot | kaleidoscope_cookery:cooked_rice
+kaleidoscope_cookery:stockpot/rice_5 | kaleidoscope_cookery:stockpot | kaleidoscope_cookery:cooked_rice
+kaleidoscope_cookery:transmutation_lunch_bag | minecraft:crafting_shaped | kaleidoscope_cookery:transmutation_lunch_bag
+l2complements:craft/reinforced_warp_stone | minecraft:smithing_transform | l2complements:reinforced_warp_stone
+l2hostility:charm_of_looting_4 | minecraft:crafting_shaped | l2hostility:charm_of_looting_4
+l2hostility:curse_of_lust | minecraft:crafting_shaped | l2hostility:curse_of_lust
+l2hostility:curse_of_pride | minecraft:crafting_shaped | l2hostility:curse_of_pride
+l2hostility:curse_of_wrath | minecraft:crafting_shaped | l2hostility:curse_of_wrath
+l2hostility:ring_of_life | minecraft:crafting_shaped | l2hostility:ring_of_life
+l2hostility:ring_of_reflection | minecraft:crafting_shaped | l2hostility:ring_of_reflection
+modulargolems:netherite_monstrosity_earthquake | minecraft:crafting_shapeless | modulargolems:netherite_monstrosity_earthquake | neoforge:mod_loaded
+powerful_dummy:dummy_stand | minecraft:crafting_shaped | powerful_dummy:dummy_stand
+ultramarine:blue_and_white_glaze_powder | minecraft:crafting_shapeless | ultramarine:blue_and_white_glaze_powder
+ultramarine:brush_and_inkstone | minecraft:crafting_shaped | ultramarine:brush_and_inkstone
+ultramarine:cobalt_dust_compat | minecraft:stonecutting | ultramarine:cobalt_dust | neoforge:not
+ultramarine:unfired_black_brick | minecraft:crafting_shapeless | ultramarine:unfired_black_brick
+ultramarine:unfired_brownish_red_stone_brick | minecraft:crafting_shapeless | ultramarine:unfired_brownish_red_stone_brick
+ultramarine:unfired_cyan_brick | minecraft:crafting_shapeless | ultramarine:unfired_cyan_brick
+umapyoi:card_ticket | minecraft:crafting_shapeless | umapyoi:card_ticket
+umapyoi:cupcake | create:mixing | umapyoi:cupcake
+umapyoi:hachimi_big | create:mixing | umapyoi:hachimi_big
+umapyoi:hachimi_mid | create:mixing | umapyoi:hachimi_mid
+umapyoi:large_energy_drink | create:mixing | umapyoi:large_energy_drink
+umapyoi:medium_energy_drink | create:mixing | umapyoi:medium_energy_drink
+umapyoi:royal_bitter | create:mixing | umapyoi:royal_bitter
+umapyoi:small_energy_drink | create:mixing | umapyoi:small_energy_drink
+umapyoi:sr_card_ticket | minecraft:crafting_shapeless | umapyoi:sr_card_ticket
+umapyoi:sr_uma_ticket | minecraft:crafting_shapeless | umapyoi:sr_uma_ticket
+umapyoi:ssr_card_ticket | minecraft:crafting_shapeless | umapyoi:ssr_card_ticket
+umapyoi:ssr_uma_ticket | minecraft:crafting_shapeless | umapyoi:ssr_uma_ticket
+umapyoi:sweet_cupcake | create:mixing | umapyoi:sweet_cupcake
+umapyoi:uma_pedestal | minecraft:crafting_shaped | umapyoi:uma_pedestal
+umapyoi:uma_select_block | minecraft:crafting_shaped | umapyoi:uma_select_block
+umapyoi:uma_ticket | minecraft:crafting_shapeless | umapyoi:uma_ticket
+
+禁用占位 / Disabled placeholders (7)
+create_compressed:splashing/crushed_raw_copper_pile | neoforge:none | neoforge:false
+create_compressed:splashing/crushed_raw_gold_pile | neoforge:none | neoforge:false
+create_compressed:splashing/crushed_raw_iron_pile | neoforge:none | neoforge:false
+create_compressed:splashing/crushed_raw_zinc_pile | neoforge:none | neoforge:false
+create_compressed:splashing/wheat_flour_pile | neoforge:none | neoforge:false
+createdieselgenerators:compacting/plant_oil | neoforge:none | neoforge:false
+createdieselgenerators:distillation/superheated_crude_oil | neoforge:none | neoforge:false
+
+新增文件入口 / Additional file entries (410)
+bhc_edit:blue_heart | minecraft:crafting_shapeless | bhc:blue_heart
+bhc_edit:blue_heart_canister | minecraft:crafting_shapeless | bhc:blue_heart_canister
+bhc_edit:blue_heart_melted_from_smelting | minecraft:smelting | bhc:blue_heart_melted
+bhc_edit:green_heart | minecraft:crafting_shapeless | bhc:green_heart
+bhc_edit:green_heart_canister | minecraft:crafting_shapeless | bhc:green_heart_canister
+bhc_edit:green_heart_melted_from_smelting | minecraft:smelting | bhc:green_heart_melted
+bhc_edit:heart_amulet | minecraft:crafting_shaped | bhc:heart_amulet
+bhc_edit:red_heart_canister | minecraft:crafting_shaped | bhc:red_heart_canister
+bhc_edit:red_heart_melted_from_smelting | minecraft:smelting | bhc:red_heart_melted
+bhc_edit:soul_heart_amulet | minecraft:crafting_shapeless | bhc:soul_heart_amulet
+bhc_edit:soul_heart_canister_smithing | minecraft:smithing_transform | bhc:soul_heart_canister
+bhc_edit:soul_heart_crystal | minecraft:crafting_shaped | bhc:soul_heart_crystal
+bhc_edit:yellow_heart | minecraft:crafting_shapeless | bhc:yellow_heart
+bhc_edit:yellow_heart_canister | minecraft:crafting_shapeless | bhc:yellow_heart_canister
+bhc_edit:yellow_heart_melted_from_smelting | minecraft:smelting | bhc:yellow_heart_melted
+c6c:watering/chiseled_copper | c6c:watering | minecraft:exposed_chiseled_copper
+c6c:watering/copper_grate | c6c:watering | minecraft:exposed_copper_grate
+c6c:watering/copper_shingles | c6c:watering | create:exposed_copper_shingles
+c6c:watering/copper_tiles | c6c:watering | create:exposed_copper_tiles
+c6c:watering/cut_copper | c6c:watering | minecraft:exposed_cut_copper
+c6c:watering/exposed_chiseled_coppe | c6c:watering | minecraft:weathered_chiseled_copper
+c6c:watering/exposed_copper_grate | c6c:watering | minecraft:weathered_copper_grate
+c6c:watering/exposed_copper_shingles | c6c:watering | create:weathered_copper_shingles
+c6c:watering/exposed_copper_tiles | c6c:watering | create:weathered_copper_tiles
+c6c:watering/exposed_cut_copper | c6c:watering | minecraft:weathered_cut_copper
+c6c:watering/weathered_chiseled_coppe | c6c:watering | minecraft:oxidized_chiseled_copper
+c6c:watering/weathered_copper_grate | c6c:watering | minecraft:oxidized_copper_grate
+c6c:watering/weathered_copper_shingles | c6c:watering | create:oxidized_copper_shingles
+c6c:watering/weathered_copper_tiles | c6c:watering | create:oxidized_copper_tiles
+c6c:watering/weathered_cut_copper | c6c:watering | minecraft:oxidized_cut_copper
+createdieselgenerators:filling/engine_turbocharger | create:filling | createdieselgenerators:engine_turbocharger
+createoreexcavation:drilling/tuff | createoreexcavation:drilling | kubejs:compressed_tuff
+createoreexcavation:extractor/coolant | createoreexcavation:extracting | kubejs:coolant
+createoreexcavation:extractor/lava | createoreexcavation:extracting | minecraft:lava
+createoreexcavation:ore_vein_type/coolant | createoreexcavation:vein
+createoreexcavation:ore_vein_type/lava | createoreexcavation:vein
+createoreexcavation:ore_vein_type/tuff | createoreexcavation:vein
+createoreexcavation:sandpaper_polishing/raw_diamond | create:sandpaper_polishing | minecraft:diamond
+fe13:arcane_ingot | minecraft:crafting_shaped | irons_spellbooks:arcane_ingot
+fe13:book_stack | minecraft:crafting_shaped | irons_spellbooks:book_stack
+fe13:boreal_blade | minecraft:crafting_shaped | irons_spellbooks:boreal_blade
+fe13:citadel_map | minecraft:crafting_shaped | irons_spellbooks:furled_map_ancient
+fe13:divine_pearl | minecraft:crafting_shapeless | irons_spellbooks:divine_pearl
+fe13:eldritch_manuscript | minecraft:crafting_shaped | irons_spellbooks:eldritch_manuscript
+fe13:ending/arcane_essence | create_dragons_plus:ending | irons_spellbooks:arcane_essence
+fe13:firefly_jar | minecraft:crafting_shaped | irons_spellbooks:firefly_jar
+fe13:magic_cloth | minecraft:crafting_shaped | irons_spellbooks:magic_cloth
+fe13:music_disc_flame_still_burns | minecraft:crafting_shaped | irons_spellbooks:music_disc_flame_still_burns
+fe13:nether_brick_pillar | minecraft:stonecutting | irons_spellbooks:nether_brick_pillar
+fe13:pedestal | minecraft:stonecutting | irons_spellbooks:pedestal
+fe13:portal_frame | minecraft:crafting_shaped | irons_spellbooks:portal_frame
+fe13:weapon_parts | minecraft:crafting_shaped | irons_spellbooks:weapon_parts
+fe13:wisewood_bookshelf | minecraft:crafting_shaped | irons_spellbooks:wisewood_bookshelf
+kubejs:black_concrete_powder | minecraft:crafting_shapeless | minecraft:black_concrete_powder
+kubejs:blue_concrete_powder | minecraft:crafting_shapeless | minecraft:blue_concrete_powder
+kubejs:brown_concrete_powder | minecraft:crafting_shapeless | minecraft:brown_concrete_powder
+kubejs:burnt/dying_ember | l2complements:burnt | cataclysm:dying_ember
+kubejs:compacting/abyssal_ticket | create:compacting | c6c:abyssal_ticket
+kubejs:compacting/nrtherite_scrap | create:compacting | minecraft:netherite_scrap
+kubejs:crushing/blackstone | create:crushing | minecraft:coal
+kubejs:crushing/compressed_tuff | create:crushing | minecraft:raw_gold, minecraft:raw_copper, create:raw_zinc, minecraft:raw_iron
+kubejs:crushing/lapis | create:crushing | minecraft:lapis_lazuli
+kubejs:crushing/storm_core | create:crushing | l2complements:storm_core
+kubejs:crushing/support_card_r | create:crushing | umapyoi:horseshoe_silver
+kubejs:crushing/support_card_sr | create:crushing | umapyoi:horseshoe_gold
+kubejs:crushing/support_card_ssr | create:crushing | umapyoi:horseshoe_rainbow
+kubejs:cyan_concrete_powder | minecraft:crafting_shapeless | minecraft:cyan_concrete_powder
+kubejs:emptying/fine_oil | create:emptying | createdieselgenerators:asphalt_block, kubejs:fine_oil
+kubejs:ending/coal | create_dragons_plus:ending | minecraft:coal
+kubejs:ending/hostility_orb | create_dragons_plus:ending | l2hostility:hostility_orb
+kubejs:filling/light | create:filling | minecraft:light
+kubejs:filling/power_point | create:filling | touhou_little_maid:power_point
+kubejs:filling/recall_potion | create:filling | c6c:recall_potion
+kubejs:gray_concrete_powder | minecraft:crafting_shapeless | minecraft:gray_concrete_powder
+kubejs:green_concrete_powder | minecraft:crafting_shapeless | minecraft:green_concrete_powder
+kubejs:haunting/crying_obsidian | create:haunting | minecraft:crying_obsidian
+kubejs:haunting/divinity_cross | create:haunting | c6c:malefic_pendant
+kubejs:haunting/malefic_pendant | create:haunting | l2hostility:divinity_cross
+kubejs:item_application/andesite_machine | create:item_application | createages:andesite_machine
+kubejs:light_blue_concrete_powder | minecraft:crafting_shapeless | minecraft:light_blue_concrete_powder
+kubejs:light_gray_concrete_powder | minecraft:crafting_shapeless | minecraft:light_gray_concrete_powder
+kubejs:lime_concrete_powder | minecraft:crafting_shapeless | minecraft:lime_concrete_powder
+kubejs:magenta_concrete_powder | minecraft:crafting_shapeless | minecraft:magenta_concrete_powder
+kubejs:milling/cyan_dye | create:milling | minecraft:cyan_dye | neoforge:mod_loaded
+kubejs:milling/rice_panicle | create:milling | kaleidoscope_cookery:rice, farmersdelight:straw | neoforge:mod_loaded
+kubejs:milling/support_card_r | create:milling | umapyoi:horseshoe_silver
+kubejs:milling/support_card_sr | create:milling | umapyoi:horseshoe_gold
+kubejs:milling/support_card_ssr | create:milling | umapyoi:horseshoe_rainbow
+kubejs:mixing/asurine | create:mixing | create:asurine
+kubejs:mixing/crimsite | create:mixing | create:crimsite
+kubejs:mixing/kelp_gel | create:mixing | kubejs:kelp_gel
+kubejs:mixing/ochrum | create:mixing | create:ochrum
+kubejs:mixing/spawn_fluid_random | create:mixing | create_mechanical_spawner:spawn_fluid_random
+kubejs:mixing/super_coolant | create:mixing | kubejs:super_coolant
+kubejs:mixing/veridium | create:mixing | create:veridium
+kubejs:orange_concrete_powder | minecraft:crafting_shapeless | minecraft:orange_concrete_powder
+kubejs:pink_concrete_powder | minecraft:crafting_shapeless | minecraft:pink_concrete_powder
+kubejs:pressing/iron_mechanism | create:pressing | createages:iron_mechanism
+kubejs:purple_concrete_powder | minecraft:crafting_shapeless | minecraft:purple_concrete_powder
+kubejs:red_concrete_powder | minecraft:crafting_shapeless | minecraft:red_concrete_powder
+kubejs:sequenced_assembly/creative_blaze_cake | create:sequenced_assembly | create:creative_blaze_cake, create:cinder_flour
+kubejs:sequenced_assembly/precision_mechanism | create:sequenced_assembly | createages:brass_machine
+kubejs:sequenced_assembly/reinforced_carapace | create:sequenced_assembly | c6c:reinforced_carapace
+kubejs:smelting/tier1/brass_ingot | alloy_smelter:smelting | create:brass_ingot
+kubejs:smelting/tier1/double_copper_ingot | alloy_smelter:smelting | minecraft:copper_ingot
+kubejs:smelting/tier1/double_gold_ingot | alloy_smelter:smelting | minecraft:gold_ingot
+kubejs:smelting/tier1/double_iron_ingot | alloy_smelter:smelting | minecraft:iron_ingot
+kubejs:smelting/tier1/double_zinc_ingot | alloy_smelter:smelting | create:zinc_ingot
+kubejs:smelting/tier2/brass_ingot | alloy_smelter:smelting | create:brass_ingot
+kubejs:smelting/tier2/double_copper_ingot | alloy_smelter:smelting | minecraft:copper_ingot
+kubejs:smelting/tier2/double_gold_ingot | alloy_smelter:smelting | minecraft:gold_ingot
+kubejs:smelting/tier2/double_iron_ingot | alloy_smelter:smelting | minecraft:iron_ingot
+kubejs:smelting/tier2/double_zinc_ingot | alloy_smelter:smelting | create:zinc_ingot
+kubejs:smelting/tier2/netherite_scrap | alloy_smelter:smelting | minecraft:netherite_scrap
+kubejs:smelting/tier3/brass_ingot | alloy_smelter:smelting | create:brass_ingot
+kubejs:smelting/tier3/double_copper_ingot | alloy_smelter:smelting | minecraft:copper_ingot
+kubejs:smelting/tier3/double_gold_ingot | alloy_smelter:smelting | minecraft:gold_ingot
+kubejs:smelting/tier3/double_iron_ingot | alloy_smelter:smelting | minecraft:iron_ingot
+kubejs:smelting/tier3/double_zinc_ingot | alloy_smelter:smelting | create:zinc_ingot
+kubejs:smelting/tier3/netherite_diamond_ingot | alloy_smelter:smelting | advancednetherite:netherite_diamond_ingot
+kubejs:smelting/tier3/netherite_emerald_ingot | alloy_smelter:smelting | advancednetherite:netherite_emerald_ingot
+kubejs:smelting/tier3/netherite_gold_ingot | alloy_smelter:smelting | advancednetherite:netherite_gold_ingot
+kubejs:smelting/tier3/netherite_ingot | alloy_smelter:smelting | minecraft:netherite_ingot
+kubejs:smelting/tier3/netherite_iron_ingot | alloy_smelter:smelting | advancednetherite:netherite_iron_ingot
+kubejs:smelting/tier3/poseidite_ingot | alloy_smelter:smelting | l2complements:poseidite_ingot
+kubejs:smelting/tier3/sculkium_ingot | alloy_smelter:smelting | l2complements:sculkium_ingot
+kubejs:smelting/tier3/shulkerate_ingot | alloy_smelter:smelting | l2complements:shulkerate_ingot
+kubejs:smelting/tier3/totemic_gold_ingot | alloy_smelter:smelting | l2complements:totemic_gold_ingot
+kubejs:smithing/poseidite_boots_smithing | minecraft:smithing_transform | l2complements:poseidite_boots
+kubejs:smithing/poseidite_chestplate_smithing | minecraft:smithing_transform | l2complements:poseidite_chestplate
+kubejs:smithing/poseidite_helmet_smithing | minecraft:smithing_transform | l2complements:poseidite_helmet
+kubejs:smithing/poseidite_leggings_smithing | minecraft:smithing_transform | l2complements:poseidite_leggings
+kubejs:smithing/sculkium_boots_smithing | minecraft:smithing_transform | l2complements:sculkium_boots
+kubejs:smithing/sculkium_chestplate_smithing | minecraft:smithing_transform | l2complements:sculkium_chestplate
+kubejs:smithing/sculkium_helmet_smithing | minecraft:smithing_transform | l2complements:sculkium_helmet
+kubejs:smithing/sculkium_leggings_smithing | minecraft:smithing_transform | l2complements:sculkium_leggings
+kubejs:smithing/shulkerate_boots_smithing | minecraft:smithing_transform | l2complements:shulkerate_boots
+kubejs:smithing/shulkerate_chestplate_smithing | minecraft:smithing_transform | l2complements:shulkerate_chestplate
+kubejs:smithing/shulkerate_helmet_smithing | minecraft:smithing_transform | l2complements:shulkerate_helmet
+kubejs:smithing/shulkerate_leggings_smithing | minecraft:smithing_transform | l2complements:shulkerate_leggings
+kubejs:smithing/timeless_upgrade/poseidite_boots_smithing | minecraft:smithing_transform | l2complements:poseidite_boots
+kubejs:smithing/timeless_upgrade/poseidite_chestplate_smithing | minecraft:smithing_transform | l2complements:poseidite_chestplate
+kubejs:smithing/timeless_upgrade/poseidite_helmet_smithing | minecraft:smithing_transform | l2complements:poseidite_helmet
+kubejs:smithing/timeless_upgrade/poseidite_leggings_smithing | minecraft:smithing_transform | l2complements:poseidite_leggings
+kubejs:smithing/timeless_upgrade/sculkium_boots_smithing | minecraft:smithing_transform | l2complements:sculkium_boots
+kubejs:smithing/timeless_upgrade/sculkium_chestplate_smithing | minecraft:smithing_transform | l2complements:sculkium_chestplate
+kubejs:smithing/timeless_upgrade/sculkium_helmet_smithing | minecraft:smithing_transform | l2complements:sculkium_helmet
+kubejs:smithing/timeless_upgrade/sculkium_leggings_smithing | minecraft:smithing_transform | l2complements:sculkium_leggings
+kubejs:smithing/timeless_upgrade/shulkerate_boots_smithing | minecraft:smithing_transform | l2complements:shulkerate_boots
+kubejs:smithing/timeless_upgrade/shulkerate_chestplate_smithing | minecraft:smithing_transform | l2complements:shulkerate_chestplate
+kubejs:smithing/timeless_upgrade/shulkerate_helmet_smithing | minecraft:smithing_transform | l2complements:shulkerate_helmet
+kubejs:smithing/timeless_upgrade/shulkerate_leggings_smithing | minecraft:smithing_transform | l2complements:shulkerate_leggings
+kubejs:smithing/timeless_upgrade/totemic_gold_boots_smithing | minecraft:smithing_transform | l2complements:totemic_gold_boots
+kubejs:smithing/timeless_upgrade/totemic_gold_chestplate_smithing | minecraft:smithing_transform | l2complements:totemic_gold_chestplate
+kubejs:smithing/timeless_upgrade/totemic_gold_helmet_smithing | minecraft:smithing_transform | l2complements:totemic_gold_helmet
+kubejs:smithing/timeless_upgrade/totemic_gold_leggings_smithing | minecraft:smithing_transform | l2complements:totemic_gold_leggings
+kubejs:smithing/totemic_gold_boots_smithing | minecraft:smithing_transform | l2complements:totemic_gold_boots
+kubejs:smithing/totemic_gold_chestplate_smithing | minecraft:smithing_transform | l2complements:totemic_gold_chestplate
+kubejs:smithing/totemic_gold_helmet_smithing | minecraft:smithing_transform | l2complements:totemic_gold_helmet
+kubejs:smithing/totemic_gold_leggings_smithing | minecraft:smithing_transform | l2complements:totemic_gold_leggings
+kubejs:watering/copper_machine | c6c:watering | createages:copper_machine
+kubejs:watering/oiled_lapis | c6c:watering | kubejs:oiled_lapis
+kubejs:yellow_concrete_powder | minecraft:crafting_shapeless | minecraft:yellow_concrete_powder
+l2complements:craft/eternium_nugget | minecraft:crafting_shaped | l2complements:eternium_nugget
+l2complements:diffusion/diffusion/copper_ore | l2complements:diffusion | minecraft:copper_ore
+l2complements:diffusion/diffusion/zinc_ore | l2complements:diffusion | create:zinc_ore
+minecraft:white_candle | minecraft:crafting_shaped | minecraft:white_candle
+ultramarine:ending/bronze_ingot | create_dragons_plus:ending | ultramarine:bronze_ingot
+ultramarine_create:black_tile | create:mixing | ultramarine:black_roof_tile
+ultramarine_create:blue_and_white_porcelain_piece | ultramarine:composite_smelting | ultramarine:blue_and_white_porcelain_piece
+ultramarine_create:blue_tile | create:mixing | ultramarine:blue_roof_tile
+ultramarine_create:compacting_black_white_blue_carved_wood | create:compacting | ultramarine:black_white_blue_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_black_white_green_carved_wood | create:compacting | ultramarine:black_white_green_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_blue_and_green_double_layered_zhaotou | create:compacting | ultramarine:blue_and_green_double_layered_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_blue_and_green_fangxin_edge | create:compacting | ultramarine:blue_and_green_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_blue_and_green_zhaotou | create:compacting | ultramarine:blue_and_green_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_blue_and_red_carved_wood | create:compacting | ultramarine:blue_and_red_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_blue_and_white_fangxin | create:compacting | ultramarine:blue_and_white_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_blue_and_yellow_carved_wood_variant_1 | create:compacting | ultramarine:blue_and_yellow_carved_wood_variant_1, ultramarine:carved_wood_template
+ultramarine_create:compacting_blue_and_yellow_gutou | create:compacting | ultramarine:blue_and_yellow_gutou, ultramarine:gutou_template
+ultramarine_create:compacting_blue_carved_carpet | create:compacting | ultramarine:blue_carved_carpet, ultramarine:carved_wool_template
+ultramarine_create:compacting_blue_carved_tiger_eye_rafter | create:compacting | ultramarine:blue_carved_tiger_eye_rafter, ultramarine:rafter_template
+ultramarine_create:compacting_blue_carved_tiger_eye_rafter_end | create:compacting | ultramarine:blue_carved_tiger_eye_rafter_end, ultramarine:rafter_end_template
+ultramarine_create:compacting_blue_carved_wood | create:compacting | ultramarine:blue_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_blue_cyan_blue_fangxin_edge | create:compacting | ultramarine:blue_cyan_blue_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_blue_cyan_red_fangxin | create:compacting | ultramarine:blue_cyan_red_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_blue_cyan_red_fangxin_edge | create:compacting | ultramarine:blue_cyan_red_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_blue_fangxin | create:compacting | ultramarine:blue_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_blue_fangxin_edge | create:compacting | ultramarine:blue_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_blue_fangxin_pattern | create:compacting | ultramarine:blue_fangxin_pattern, ultramarine:fangxin_template
+ultramarine_create:compacting_blue_fangxin_pattern_edge | create:compacting | ultramarine:blue_fangxin_pattern_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_blue_green_red_zhaotou | create:compacting | ultramarine:blue_green_red_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_blue_green_yellow_gutou | create:compacting | ultramarine:blue_green_yellow_gutou, ultramarine:gutou_template
+ultramarine_create:compacting_blue_tiger_eye_rafter | create:compacting | ultramarine:blue_tiger_eye_rafter, ultramarine:rafter_template
+ultramarine_create:compacting_blue_tiger_eye_rafter_end | create:compacting | ultramarine:blue_tiger_eye_rafter_end, ultramarine:rafter_end_template
+ultramarine_create:compacting_blue_white_red_carved_wood | create:compacting | ultramarine:blue_white_red_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_blue_zhaotou_edge | create:compacting | ultramarine:blue_zhaotou_edge, ultramarine:zhaotou_template
+ultramarine_create:compacting_carved_red_pillar | create:compacting | ultramarine:carved_red_pillar, ultramarine:carved_wood_template
+ultramarine_create:compacting_carved_red_pillar_head | create:compacting | ultramarine:carved_red_pillar_head, ultramarine:zhaotou_template
+ultramarine_create:compacting_carved_zhaotou_pattern | create:compacting | ultramarine:carved_zhaotou_pattern, ultramarine:zhaotou_template
+ultramarine_create:compacting_circular_yellow_carved_pattern | create:compacting | ultramarine:circular_yellow_carved_pattern, ultramarine:caihua_template
+ultramarine_create:compacting_cyan_and_blue_fangxin | create:compacting | ultramarine:cyan_and_blue_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_cyan_and_blue_fangxin_edge | create:compacting | ultramarine:cyan_and_blue_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_cyan_and_blue_fangxin_edge_variant | create:compacting | ultramarine:cyan_and_blue_fangxin_edge_variant, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_cyan_and_blue_zhaotou | create:compacting | ultramarine:cyan_and_blue_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_cyan_and_red_zhaotou | create:compacting | ultramarine:cyan_and_red_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_cyan_and_white_decorated_pillar | create:compacting | ultramarine:cyan_and_white_decorated_pillar, ultramarine:zhaotou_template
+ultramarine_create:compacting_cyan_and_white_pillar_base | create:compacting | ultramarine:cyan_and_white_pillar_base, ultramarine:zhaotou_template
+ultramarine_create:compacting_cyan_and_white_pillar_head | create:compacting | ultramarine:cyan_and_white_pillar_head, ultramarine:zhaotou_template
+ultramarine_create:compacting_cyan_and_yellow_fangxin_edge | create:compacting | ultramarine:cyan_and_yellow_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_cyan_blue_cyan_fangxin | create:compacting | ultramarine:cyan_blue_cyan_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_cyan_blue_white_fangxin | create:compacting | ultramarine:cyan_blue_white_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_cyan_blue_white_fangxin_edge | create:compacting | ultramarine:cyan_blue_white_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_cyan_carved_wood | create:compacting | ultramarine:cyan_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_dark_blue_and_dark_green_carved_wood | create:compacting | ultramarine:dark_blue_and_dark_green_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_dark_blue_fangxin | create:compacting | ultramarine:dark_blue_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_dark_blue_fangxin_edge | create:compacting | ultramarine:dark_blue_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_dark_green_and_dark_blue_carved_wood | create:compacting | ultramarine:dark_green_and_dark_blue_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_empty_tuanhua_slab | create:compacting | ultramarine:empty_tuanhua_slab, ultramarine:architrave_template
+ultramarine_create:compacting_flame_arch_wall_pattern | create:compacting | ultramarine:flame_arch_wall_pattern, ultramarine:caihua_template
+ultramarine_create:compacting_full_tuanhua_slab | create:compacting | ultramarine:full_tuanhua_slab, ultramarine:architrave_template
+ultramarine_create:compacting_gray_black_red_zhaotou | create:compacting | ultramarine:gray_black_red_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_green_and_blue_carved_wood | create:compacting | ultramarine:green_and_blue_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_green_and_blue_zhaotou | create:compacting | ultramarine:green_and_blue_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_green_and_dark_blue_fangxin | create:compacting | ultramarine:green_and_dark_blue_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_green_and_yellow_zhaotou | create:compacting | ultramarine:green_and_yellow_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_green_blue_black_gutou | create:compacting | ultramarine:green_blue_black_gutou, ultramarine:gutou_template
+ultramarine_create:compacting_green_carved_wanzi_rafter | create:compacting | ultramarine:green_carved_wanzi_rafter, ultramarine:rafter_template
+ultramarine_create:compacting_green_carved_wanzi_rafter_end | create:compacting | ultramarine:green_carved_wanzi_rafter_end, ultramarine:rafter_end_template
+ultramarine_create:compacting_green_carved_wood | create:compacting | ultramarine:green_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_green_fangxin | create:compacting | ultramarine:green_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_green_fangxin_edge | create:compacting | ultramarine:green_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_green_fangxin_pattern | create:compacting | ultramarine:green_fangxin_pattern, ultramarine:fangxin_template
+ultramarine_create:compacting_green_fangxin_pattern_edge | create:compacting | ultramarine:green_fangxin_pattern_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_green_tiger_eye_rafter | create:compacting | ultramarine:green_tiger_eye_rafter, ultramarine:rafter_template
+ultramarine_create:compacting_green_tiger_eye_rafter_end | create:compacting | ultramarine:green_tiger_eye_rafter_end, ultramarine:rafter_end_template
+ultramarine_create:compacting_green_wanzi_rafter | create:compacting | ultramarine:green_wanzi_rafter, ultramarine:rafter_template
+ultramarine_create:compacting_green_wanzi_rafter_end | create:compacting | ultramarine:green_wanzi_rafter_end, ultramarine:rafter_end_template
+ultramarine_create:compacting_green_white_red_carved_wood | create:compacting | ultramarine:green_white_red_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_large_gray_su_style_caihua | create:compacting | ultramarine:large_gray_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_large_green_su_style_caihua | create:compacting | ultramarine:large_green_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_large_white_su_style_caihua | create:compacting | ultramarine:large_white_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_large_yellow_carved_pattern | create:compacting | ultramarine:large_yellow_carved_pattern, ultramarine:caihua_template
+ultramarine_create:compacting_light_blue_su_style_caihua | create:compacting | ultramarine:light_blue_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_light_yellow_su_style_caihua | create:compacting | ultramarine:light_yellow_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_long_yellow_carved_zhaotou_pattern | create:compacting | ultramarine:long_yellow_carved_zhaotou_pattern, ultramarine:zhaotou_template
+ultramarine_create:compacting_medium_su_style_caihua | create:compacting | ultramarine:medium_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_medium_yellow_carved_pattern | create:compacting | ultramarine:medium_yellow_carved_pattern, ultramarine:caihua_template
+ultramarine_create:compacting_ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin | create:compacting | ultramarine:ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge | create:compacting | ultramarine:ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_ming_blue_jinzhuomo_shinianyu_xuanzi_fangxin_edge | create:compacting | ultramarine:ming_blue_jinzhuomo_shinianyu_xuanzi_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin | create:compacting | ultramarine:ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge | create:compacting | ultramarine:ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_ming_yanzhuomo_shinianyu_outer_gutou_edge | create:compacting | ultramarine:ming_yanzhuomo_shinianyu_outer_gutou_edge, ultramarine:gutou_template
+ultramarine_create:compacting_ming_yanzhuomo_shinianyu_outer_zhaotou | create:compacting | ultramarine:ming_yanzhuomo_shinianyu_outer_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_ming_yanzhuomo_shinianyu_outer_zhaotou_edge | create:compacting | ultramarine:ming_yanzhuomo_shinianyu_outer_zhaotou_edge, ultramarine:zhaotou_template
+ultramarine_create:compacting_orange_and_blue_carved_wood | create:compacting | ultramarine:orange_and_blue_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_orange_and_green_carved_wood | create:compacting | ultramarine:orange_and_green_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_qing_blue_plain_jinzhuomo_shinianyu_fangxin | create:compacting | ultramarine:qing_blue_plain_jinzhuomo_shinianyu_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_red_and_blue_carved_architrave | create:compacting | ultramarine:red_and_blue_carved_architrave, ultramarine:architrave_template
+ultramarine_create:compacting_red_and_blue_zhaotou | create:compacting | ultramarine:red_and_blue_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_red_and_cyan_carved_architrave | create:compacting | ultramarine:red_and_cyan_carved_architrave, ultramarine:architrave_template
+ultramarine_create:compacting_red_and_cyan_tuanhua_slab | create:compacting | ultramarine:red_and_cyan_tuanhua_slab, ultramarine:architrave_template
+ultramarine_create:compacting_red_and_green_carved_wood | create:compacting | ultramarine:red_and_green_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_red_blue_red_fangxin | create:compacting | ultramarine:red_blue_red_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_red_carved_architrave | create:compacting | ultramarine:red_carved_architrave, ultramarine:architrave_template
+ultramarine_create:compacting_red_carved_carpet | create:compacting | ultramarine:red_carved_carpet, ultramarine:carved_wool_template
+ultramarine_create:compacting_red_carved_wood | create:compacting | ultramarine:red_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_red_cyan_blue_fangxin | create:compacting | ultramarine:red_cyan_blue_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_red_cyan_blue_fangxin_edge | create:compacting | ultramarine:red_cyan_blue_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_red_green_blue_zhaotou | create:compacting | ultramarine:red_green_blue_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_white_and_blue_fangxin | create:compacting | ultramarine:white_and_blue_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_white_and_blue_fangxin_edge | create:compacting | ultramarine:white_and_blue_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_white_and_cyan_fangxin | create:compacting | ultramarine:white_and_cyan_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_white_and_cyan_fangxin_edge | create:compacting | ultramarine:white_and_cyan_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_white_and_red_slab | create:compacting | ultramarine:white_and_red_slab, ultramarine:architrave_template
+ultramarine_create:compacting_white_blue_green_zhaotou | create:compacting | ultramarine:white_blue_green_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_yellow_and_green_carved_wood | create:compacting | ultramarine:yellow_and_green_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_yellow_and_green_fangxin_edge | create:compacting | ultramarine:yellow_and_green_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_yellow_carved_fangxin_edge_pattern | create:compacting | ultramarine:yellow_carved_fangxin_edge_pattern, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_yellow_carved_fangxin_pattern | create:compacting | ultramarine:yellow_carved_fangxin_pattern, ultramarine:fangxin_template
+ultramarine_create:compacting_yellow_carved_pattern | create:compacting | ultramarine:yellow_carved_pattern, ultramarine:caihua_template
+ultramarine_create:compacting_yellow_carved_zhaotou_pattern | create:compacting | ultramarine:yellow_carved_zhaotou_pattern, ultramarine:zhaotou_template
+ultramarine_create:compacting_yellow_green_blue_carved_wood | create:compacting | ultramarine:yellow_green_blue_carved_wood, ultramarine:carved_wood_template
+ultramarine_create:compacting_yellow_su_style_caihua | create:compacting | ultramarine:yellow_su_style_caihua, ultramarine:caihua_template
+ultramarine_create:compacting_yuan_green_nianyuzhuang_fangxin | create:compacting | ultramarine:yuan_green_nianyuzhuang_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_yuan_green_nianyuzhuang_fangxin_edge | create:compacting | ultramarine:yuan_green_nianyuzhuang_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_yuan_green_wuchaizhuang_fangxin | create:compacting | ultramarine:yuan_green_wuchaizhuang_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_yuan_green_wuchaizhuang_fangxin_edge | create:compacting | ultramarine:yuan_green_wuchaizhuang_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_yuan_nianyuzhuang_fangxin | create:compacting | ultramarine:yuan_nianyuzhuang_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_yuan_nianyuzhuang_fangxin_edge | create:compacting | ultramarine:yuan_nianyuzhuang_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_yuan_nianyuzhuang_gutou | create:compacting | ultramarine:yuan_nianyuzhuang_gutou, ultramarine:gutou_template
+ultramarine_create:compacting_yuan_nianyuzhuang_zhaotou | create:compacting | ultramarine:yuan_nianyuzhuang_zhaotou, ultramarine:zhaotou_template
+ultramarine_create:compacting_yuan_nianyuzhuang_zhaotou_connection | create:compacting | ultramarine:yuan_nianyuzhuang_zhaotou_connection, ultramarine:zhaotou_template
+ultramarine_create:compacting_yuan_patterned_nianyuzhuang_fangxin | create:compacting | ultramarine:yuan_patterned_nianyuzhuang_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_yuan_patterned_nianyuzhuang_fangxin_edge | create:compacting | ultramarine:yuan_patterned_nianyuzhuang_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:compacting_yuan_patterned_wuchaizhuang_fangxin | create:compacting | ultramarine:yuan_patterned_wuchaizhuang_fangxin, ultramarine:fangxin_template
+ultramarine_create:compacting_yuan_patterned_wuchaizhuang_fangxin_edge | create:compacting | ultramarine:yuan_patterned_wuchaizhuang_fangxin_edge, ultramarine:fangxin_edge_template
+ultramarine_create:cutting_acacia_bracket | create:cutting | ultramarine:acacia_bracket
+ultramarine_create:cutting_bamboo_mat | create:cutting | ultramarine:bamboo_mat
+ultramarine_create:cutting_bamboo_mat_slab_from_woodworking | create:cutting | ultramarine:bamboo_mat_slab
+ultramarine_create:cutting_bamboo_mat_stairs_from_woodworking | create:cutting | ultramarine:bamboo_mat_stairs
+ultramarine_create:cutting_birch_bracket | create:cutting | ultramarine:birch_bracket
+ultramarine_create:cutting_blue_and_yellow_carved_wood_1_to_2 | create:cutting | ultramarine:blue_and_yellow_carved_wood_variant_2
+ultramarine_create:cutting_blue_and_yellow_carved_wood_1_to_3 | create:cutting | ultramarine:blue_and_yellow_carved_wood_variant_3
+ultramarine_create:cutting_blue_and_yellow_carved_wood_2_to_1 | create:cutting | ultramarine:blue_and_yellow_carved_wood_variant_1
+ultramarine_create:cutting_blue_and_yellow_carved_wood_2_to_3 | create:cutting | ultramarine:blue_and_yellow_carved_wood_variant_3
+ultramarine_create:cutting_blue_and_yellow_carved_wood_3_to_1 | create:cutting | ultramarine:blue_and_yellow_carved_wood_variant_1
+ultramarine_create:cutting_blue_and_yellow_carved_wood_3_to_2 | create:cutting | ultramarine:blue_and_yellow_carved_wood_variant_2
+ultramarine_create:cutting_blue_carved_wooden_slab_from_woodworking | create:cutting | ultramarine:blue_carved_wooden_slab
+ultramarine_create:cutting_blue_carved_wooden_stairs_from_woodworking | create:cutting | ultramarine:blue_carved_wooden_stairs
+ultramarine_create:cutting_bookshelf | create:cutting | ultramarine:bookshelf
+ultramarine_create:cutting_bookshelf_variant | create:cutting | ultramarine:bookshelf_variant
+ultramarine_create:cutting_carved_dark_oak_beam | create:cutting | ultramarine:carved_dark_oak_beam
+ultramarine_create:cutting_carved_dark_oak_beam_edge | create:cutting | ultramarine:carved_dark_oak_beam_edge
+ultramarine_create:cutting_carved_wooden_door | create:cutting | ultramarine:carved_wooden_door
+ultramarine_create:cutting_carved_wooden_door_panel | create:cutting | ultramarine:carved_wooden_door_panel
+ultramarine_create:cutting_carved_wooden_railing | create:cutting | ultramarine:carved_wooden_railing
+ultramarine_create:cutting_cherry_bracket | create:cutting | ultramarine:cherry_bracket
+ultramarine_create:cutting_chiseled_gilded_dark_oak | create:cutting | ultramarine:chiseled_gilded_dark_oak
+ultramarine_create:cutting_crimson_bracket | create:cutting | ultramarine:crimson_bracket
+ultramarine_create:cutting_cyan_carved_wooden_slab_from_woodworking | create:cutting | ultramarine:cyan_carved_wooden_slab
+ultramarine_create:cutting_cyan_carved_wooden_stairs_from_woodworking | create:cutting | ultramarine:cyan_carved_wooden_stairs
+ultramarine_create:cutting_dark_oak_bracket | create:cutting | ultramarine:dark_oak_bracket
+ultramarine_create:cutting_dark_oak_rafter | create:cutting | ultramarine:dark_oak_rafter
+ultramarine_create:cutting_dark_oak_rafter_end | create:cutting | ultramarine:dark_oak_rafter_end
+ultramarine_create:cutting_gilded_dark_oak_beam_head | create:cutting | ultramarine:gilded_dark_oak_beam_head
+ultramarine_create:cutting_gilded_dark_oak_bracket | create:cutting | ultramarine:gilded_dark_oak_bracket
+ultramarine_create:cutting_gilded_dark_oak_pillar_head_variant_1 | create:cutting | ultramarine:gilded_dark_oak_pillar_head_variant_1
+ultramarine_create:cutting_gilded_dark_oak_pillar_head_variant_2 | create:cutting | ultramarine:gilded_dark_oak_pillar_head_variant_2
+ultramarine_create:cutting_gilded_dark_oak_pillar_head_variant_3 | create:cutting | ultramarine:gilded_dark_oak_pillar_head_variant_3
+ultramarine_create:cutting_gilded_dark_oak_pillar_head_variant_4 | create:cutting | ultramarine:gilded_dark_oak_pillar_head_variant_4
+ultramarine_create:cutting_gilded_dark_oak_pillar_head_variant_5 | create:cutting | ultramarine:gilded_dark_oak_pillar_head_variant_5
+ultramarine_create:cutting_gilded_dark_oak_slab_from_woodworking | create:cutting | ultramarine:gilded_dark_oak_slab
+ultramarine_create:cutting_gilded_dark_oak_stairs_from_woodworking | create:cutting | ultramarine:gilded_dark_oak_stairs
+ultramarine_create:cutting_green_carved_wooden_slab_from_woodworking | create:cutting | ultramarine:green_carved_wooden_slab
+ultramarine_create:cutting_green_carved_wooden_stairs_from_woodworking | create:cutting | ultramarine:green_carved_wooden_stairs
+ultramarine_create:cutting_horizontal_gilded_dark_oak_queti | create:cutting | ultramarine:horizontal_gilded_dark_oak_queti
+ultramarine_create:cutting_jungle_bracket | create:cutting | ultramarine:jungle_bracket
+ultramarine_create:cutting_large_leaf_pile | create:cutting | ultramarine:large_leaf_pile
+ultramarine_create:cutting_large_rosewood_panel | create:cutting | ultramarine:large_rosewood_panel
+ultramarine_create:cutting_large_rosewood_panel_edge | create:cutting | ultramarine:large_rosewood_panel_edge
+ultramarine_create:cutting_large_wooden_gualuo | create:cutting | ultramarine:large_wooden_gualuo
+ultramarine_create:cutting_large_wooden_gualuo_edge | create:cutting | ultramarine:large_wooden_gualuo_edge
+ultramarine_create:cutting_large_wooden_queti_edge | create:cutting | ultramarine:large_wooden_queti_edge
+ultramarine_create:cutting_long_gilded_dark_oak_queti | create:cutting | ultramarine:long_gilded_dark_oak_queti
+ultramarine_create:cutting_mangrove_bracket | create:cutting | ultramarine:mangrove_bracket
+ultramarine_create:cutting_medium_leaf_pile | create:cutting | ultramarine:medium_leaf_pile
+ultramarine_create:cutting_oak_bracket | create:cutting | ultramarine:oak_bracket
+ultramarine_create:cutting_polished_acacia_plank | create:cutting | ultramarine:polished_acacia_plank
+ultramarine_create:cutting_polished_birch_plank | create:cutting | ultramarine:polished_birch_plank
+ultramarine_create:cutting_polished_cherry_plank | create:cutting | ultramarine:polished_cherry_plank
+ultramarine_create:cutting_polished_crimson_plank | create:cutting | ultramarine:polished_crimson_plank
+ultramarine_create:cutting_polished_dark_oak_plank | create:cutting | ultramarine:polished_dark_oak_plank
+ultramarine_create:cutting_polished_jungle_plank | create:cutting | ultramarine:polished_jungle_plank
+ultramarine_create:cutting_polished_mangrove_plank | create:cutting | ultramarine:polished_mangrove_plank
+ultramarine_create:cutting_polished_oak_plank | create:cutting | ultramarine:polished_oak_plank
+ultramarine_create:cutting_polished_rosewood_plank | create:cutting | ultramarine:polished_rosewood_plank
+ultramarine_create:cutting_polished_spruce_plank | create:cutting | ultramarine:polished_spruce_plank
+ultramarine_create:cutting_polished_warped_plank | create:cutting | ultramarine:polished_warped_plank
+ultramarine_create:cutting_qing_green_beam_head | create:cutting | ultramarine:qing_green_beam_head
+ultramarine_create:cutting_red_and_blue_carved_architrave_slab | create:cutting | ultramarine:red_and_blue_carved_architrave_slab
+ultramarine_create:cutting_red_and_cyan_carved_architrave_slab | create:cutting | ultramarine:red_and_cyan_carved_architrave_slab
+ultramarine_create:cutting_red_carved_wooden_slab_from_woodworking | create:cutting | ultramarine:red_carved_wooden_slab
+ultramarine_create:cutting_red_carved_wooden_stairs_from_woodworking | create:cutting | ultramarine:red_carved_wooden_stairs
+ultramarine_create:cutting_rosewood_door_panel | create:cutting | ultramarine:rosewood_door_panel
+ultramarine_create:cutting_rosewood_fence_from_woodworking | create:cutting | ultramarine:rosewood_fence
+ultramarine_create:cutting_rosewood_panel | create:cutting | ultramarine:rosewood_panel
+ultramarine_create:cutting_rosewood_slab_from_woodworking | create:cutting | ultramarine:rosewood_slab
+ultramarine_create:cutting_rosewood_stairs_from_woodworking | create:cutting | ultramarine:rosewood_stairs
+ultramarine_create:cutting_royal_rosewood_window | create:cutting | ultramarine:royal_rosewood_window
+ultramarine_create:cutting_small_leaf_pile | create:cutting | ultramarine:small_leaf_pile
+ultramarine_create:cutting_small_wooden_guardian_lion | create:cutting | ultramarine:small_wooden_guardian_lion
+ultramarine_create:cutting_song_wooden_door | create:cutting | ultramarine:song_wooden_door
+ultramarine_create:cutting_song_wooden_window | create:cutting | ultramarine:song_wooden_window
+ultramarine_create:cutting_spruce_bracket | create:cutting | ultramarine:spruce_bracket
+ultramarine_create:cutting_tall_wooden_queti_edge | create:cutting | ultramarine:tall_wooden_queti_edge
+ultramarine_create:cutting_varnished_rosewood_bracket | create:cutting | ultramarine:varnished_rosewood_bracket
+ultramarine_create:cutting_vertical_gilded_dark_oak_queti | create:cutting | ultramarine:vertical_gilded_dark_oak_queti
+ultramarine_create:cutting_warped_bracket | create:cutting | ultramarine:warped_bracket
+ultramarine_create:cutting_wooden_frame | create:cutting | ultramarine:wooden_frame
+ultramarine_create:cutting_wooden_gualuo | create:cutting | ultramarine:wooden_gualuo
+ultramarine_create:cutting_wooden_parts | create:cutting | ultramarine:wooden_parts
+ultramarine_create:cutting_wooden_queti | create:cutting | ultramarine:wooden_queti
+ultramarine_create:cutting_wooden_queti_edge | create:cutting | ultramarine:wooden_queti_edge
+ultramarine_create:cutting_wooden_railing | create:cutting | ultramarine:wooden_railing
+ultramarine_create:cutting_wooden_railing_variant | create:cutting | ultramarine:wooden_railing_variant
+ultramarine_create:cutting_wooden_stool | create:cutting | ultramarine:wooden_stool
+ultramarine_create:cyan_tile | create:mixing | ultramarine:cyan_roof_tile
+ultramarine_create:gray_tile | create:mixing | ultramarine:gray_roof_tile
+ultramarine_create:green_tile | create:mixing | ultramarine:green_roof_tile
+ultramarine_create:mixing_black_porcelain_plate | create:mixing | ultramarine:black_porcelain_plate
+ultramarine_create:mixing_blue_and_white_porcelain_bowl | create:mixing | ultramarine:blue_and_white_porcelain_bowl
+ultramarine_create:mixing_blue_and_white_porcelain_flowerpot | create:mixing | ultramarine:blue_and_white_porcelain_flowerpot
+ultramarine_create:mixing_blue_and_white_porcelain_piece | create:mixing | ultramarine:blue_and_white_porcelain_piece
+ultramarine_create:mixing_blue_and_white_porcelain_plate | create:mixing | ultramarine:blue_and_white_porcelain_plate
+ultramarine_create:mixing_blue_and_white_porcelain_vase | create:mixing | ultramarine:blue_and_white_porcelain_vase
+ultramarine_create:mixing_blue_porcelain_flowerpot | create:mixing | ultramarine:blue_porcelain_flowerpot
+ultramarine_create:mixing_large_blue_and_white_porcelain_vase | create:mixing | ultramarine:large_blue_and_white_porcelain_vase
+ultramarine_create:mixing_large_white_porcelain_vase | create:mixing | ultramarine:large_white_porcelain_vase
+ultramarine_create:mixing_medium_green_porcelain_vase | create:mixing | ultramarine:medium_green_porcelain_vase
+ultramarine_create:mixing_medium_white_porcelain_vase | create:mixing | ultramarine:medium_white_porcelain_vase
+ultramarine_create:mixing_short_blue_and_white_porcelain_pot | create:mixing | ultramarine:short_blue_and_white_porcelain_pot
+ultramarine_create:mixing_small_green_porcelain_vase | create:mixing | ultramarine:small_green_porcelain_vase
+ultramarine_create:mixing_small_white_porcelain_vase | create:mixing | ultramarine:small_white_porcelain_vase
+ultramarine_create:mixing_tall_blue_and_white_porcelain_pot | create:mixing | ultramarine:tall_blue_and_white_porcelain_pot
+ultramarine_create:mixing_tall_blue_and_white_porcelain_vase | create:mixing | ultramarine:tall_blue_and_white_porcelain_vase
+ultramarine_create:mixing_tall_blue_porcelain_vase | create:mixing | ultramarine:tall_blue_porcelain_vase
+ultramarine_create:porcelain_piece | create:pressing | ultramarine:porcelain_piece
+ultramarine_create:yellow_tile | create:mixing | ultramarine:yellow_roof_tile
