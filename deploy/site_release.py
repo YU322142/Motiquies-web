@@ -18,7 +18,6 @@ PUBLIC_PAGES = (
     "server-rules.html", "server-download.html", "server-help.html", "server-join.html",
     "help/launcher-import.html", "help/migrator.html",
     "help/asking-for-help.html", "help/distant-horizons.html",
-    "help/gameplay-recipes.html",
 )
 SITE_FILES = set(PUBLIC_PAGES) | {
     "robots.txt", "sitemap.xml", "sitemap-mc-yzstu.xml", "sitemap-motiquies-com.xml",

@@ -14,6 +14,7 @@
     }
   </script>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261127d">
+  <link rel="stylesheet" href="assets/pages/help-recipes.css?v=20261130a">
   <link rel="stylesheet" href="assets/content-system.css?v=20261123c">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261130a">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261129c">
@@ -102,7 +103,7 @@
           <article class="help-topic-card" data-help-card data-search="配方 原版模组 机械动力 Create KubeJS JEI 合成 切石 移除 女仆 换皮 C6C 反向移植 default mod gameplay recipe">
             <h3><span class="text-zh">玩法与配方对照</span><span class="text-en" lang="en">Gameplay and recipe differences</span></h3>
             <p><span class="text-zh">玩过原模组？查看动静交映改了哪些材料、设备、配方和玩法规则。</span><span class="text-en" lang="en">Played the original mods? See which ingredients, machines, recipes and rules change on Motiquies.</span></p>
-            <a class="action-link" href="help/gameplay-recipes.html"><span class="text-zh">查看逐项对照</span><span class="text-en" lang="en">Read the comparison</span></a>
+            <a class="action-link" href="#gameplay-recipes"><span class="text-zh">查看逐项对照</span><span class="text-en" lang="en">Read the comparison</span></a>
           </article>
 
           <article class="help-topic-card" data-help-card data-search="提问 怎样把问题说清楚 怎么反馈 怎样反馈 报错 安装 崩溃 日志 截图 版本 环境 电脑 已尝试 复现 Pojav Zalith 安卓 手机 Android 渲染器 分享日志 fatal signal how to ask question support group community error crash log screenshot version feedback report"><h3><span class="text-zh">怎样反馈问题</span><span class="text-en" lang="en">Report a problem</span></h3><p><span class="text-zh">按出错阶段找日志。电脑端导出错误报告，安卓端分享日志，再附版本和复现步骤。</span><span class="text-en" lang="en">Find the logs for what went wrong. Export a desktop error report or share Android logs, then include the version and steps to reproduce the issue.</span></p><a class="action-link" href="help/asking-for-help.html"><span class="text-zh">查看反馈指南</span><span class="text-en" lang="en">Read the reporting guide</span></a></article>
@@ -121,6 +122,113 @@
         <p class="help-search-empty" data-help-empty hidden aria-live="polite"><span class="text-zh">没有匹配的条目。可以换一个关键词，或直接到群组说明情况。</span><span class="text-en" lang="en">No topic matches that search. Try another term or describe the problem in the group.</span></p>
       </div>
     </section>
+
+    <article id="gameplay-recipes" aria-labelledby="gameplay-recipes-title">
+      <section class="content-section recipe-guide-intro section-tone-light" aria-labelledby="gameplay-recipes-title">
+        <div class="content-inner article-inner">
+          <div class="content-header article-header">
+            <h2 class="content-title article-title" id="gameplay-recipes-title"><span class="text-zh">玩法与配方对照</span><span class="text-en" lang="en">Gameplay and recipe differences</span></h2>
+            <p class="content-lede"><span class="text-zh">玩过单独安装的机械动力或其他模组，可以用这篇文章查在动静交映需要换材料、换机器或改走其他路线的地方。基准是当前整合包所用模组各自的默认玩法，示例以本服 3.4.0-Beta1 为准。</span><span class="text-en" lang="en">If you have played Create or other mods on their own, use this guide to find what changes on Motiquies: ingredients, machines and ways to obtain items. We compare each mod’s defaults with the rules in the current 3.4.0-Beta1 pack.</span></p>
+          </div>
+          <nav class="article-actions" aria-label="文章目录 / Contents">
+            <a class="action-link" href="#gameplay-recipes-factory"><span class="text-zh">工厂</span><span class="text-en" lang="en">Factory</span></a>
+            <a class="action-link" href="#gameplay-recipes-transport"><span class="text-zh">交通</span><span class="text-en" lang="en">Transport</span></a>
+            <a class="action-link" href="#gameplay-recipes-building"><span class="text-zh">建筑</span><span class="text-en" lang="en">Building</span></a>
+            <a class="action-link" href="#gameplay-recipes-exploration"><span class="text-zh">探索</span><span class="text-en" lang="en">Exploration</span></a>
+            <a class="action-link" href="#gameplay-recipes-social"><span class="text-zh">社交</span><span class="text-en" lang="en">Social</span></a>
+            <a class="action-link" href="#gameplay-recipes-index"><span class="text-zh">配方索引与反馈</span><span class="text-en" lang="en">Recipe index and reporting</span></a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-muted" id="gameplay-recipes-factory" aria-labelledby="factory-title">
+        <div class="content-inner article-inner">
+          <div class="content-header"><h3 class="content-title" id="factory-title"><span class="text-zh">工厂</span><span class="text-en" lang="en">Factory</span></h3></div>
+          <dl>
+            <dt><strong><span class="text-zh">Create、Create Ages 与 FluidLogistics</span><span class="text-en" lang="en">Create, Create Ages and FluidLogistics</span></strong></dt>
+            <dd><span class="text-zh">原模组可以分别按设备配方制作。本服沿用 Mechanomania 的机械进阶，安山机械和黄铜机械可以切成不同阶段的设备。动静交映另外加了七条 1:1 切石路线。密封机械可做蓄水铜机壳、普通龙头或流体泵，黄铜机械可做智能龙头、直立或横置多流体储罐、多流体存取口。流体泵仍可用铜块、齿轮和转轴合成。流体运输器用黄铜机械、密封机械与智能溜槽合成，无限流体储罐的机械合成还用到永恒材料和下界合金。Create 的史莱姆球配方也改用了面团与黄绿色染料标签。</span><span class="text-en" lang="en">Individual devices have their own default recipes. Motiquies follows Mechanomania’s machine progression, with stonecutting from andesite and brass machines. Motiquies adds seven one-to-one fluid recipes. Copper machines yield water-containing casings, basic faucets or pumps. Brass machines yield smart faucets, either multi-fluid tank orientation or an access port. Pumps can still be crafted from a copper block, cogwheel and shaft. The fluid transporter takes brass and copper machines plus a smart chute. Infinite fluid tank mechanical crafting also uses Eternium and netherite. Create’s slime ball recipe accepts the pack’s dough and lime-dye tags.</span></dd>
+            <dt><strong><span class="text-zh">Diesel Generators、Electroenergetics 与 Create Compressed</span><span class="text-en" lang="en">Diesel Generators, Electroenergetics and Create Compressed</span></strong></dt>
+            <dd><span class="text-zh">涡轮增压器离开工作台，改为向螺旋桨注入 300 mB 汽油。加热蒸馏 300 mB 精炼油产柴油、汽油各 150 mB，超热蒸馏旧路线已关闭。一份油脂与 100 mB 乙醇可混成 200 mB 生物柴油。铜线、铁线改在切线设备里加工，一张对应金属板产 64 根。变压器油改用油类原料与水加热搅拌。植物油压实、粉碎铜金铁锌矿堆及面粉堆批量洗涤均被禁用。动静交映另关闭木屑桶粉碎，木屑可从合适的原木或木杆取得。</span><span class="text-en" lang="en">Make turbochargers by filling propellers with 300 mB of gasoline instead of using a crafting table. Heated distillation yields 150 mB each of diesel and gasoline from 300 mB of refined oil. The original superheated route is disabled. One fat and 100 mB of ethanol make 200 mB of biodiesel. Cut one copper or iron plate into 64 wires using wire cutting. Transformer oil uses heated mixing of an eligible oil and water. Plant-oil compacting and bulk washing for crushed copper, gold, iron, zinc and flour piles are disabled. Motiquies also disables crushing wood-chip barrels. Use eligible logs or wooden rods instead.</span></dd>
+            <dt><strong><span class="text-zh">Create Ore Excavation 与机械刷怪笼 / Mechanical Spawners</span><span class="text-en" lang="en">Create Ore Excavation and Mechanical Spawners</span></strong></dt>
+            <dd><span class="text-zh">矿脉探测器改用末影之眼与木杆。硬化钻石、水、锌、铜和绿宝石矿脉及其钻探或抽取配方被移除，原钻石、绿宝石切割路线也移除。铁矿保留，金矿每份粗金消耗 20 mB 天然冷却液，普通钻石矿每次要 100 mB。下界合金矿使用下界合金钻头和高级冷却液，远古残骸为概率产出。此外有凝灰岩钻探、岩浆和冷却液抽取。机械刷怪笼移除了指定生物的旧配方和原有搅拌配方，保留随机刷怪配方。</span><span class="text-en" lang="en">The vein finder uses an Eye of Ender and wooden rods. The pack removes hardened diamond, water, zinc, copper and emerald veins and their drilling or extraction recipes, plus the original diamond and emerald cutting recipes. Iron stays available. Gold takes 20 mB of natural coolant per raw gold, and normal diamond takes 100 mB per operation. Netherite requires a netherite drill and super coolant, with a chance of ancient debris. Tuff drilling and lava and coolant extraction are also available. Mechanical Spawners keeps the random recipe and removes the original targeted recipes and mixing methods.</span></dd>
+            <dt><strong><span class="text-zh">Alloy Smelter、Advanced Netherite 与 FXNT Storage</span><span class="text-en" lang="en">Alloy Smelter, Advanced Netherite and FXNT Storage</span></strong></dt>
+            <dd><span class="text-zh">合金熔炉自带熔炼表由整合包重设。进阶下界合金的铁、金、绿宝石和钻石锭转用三级炉，逐级使用上一种合金。按 JEI 确认炉子等级和控制器配方。FXNT 普通传送器、智能传送器、背包工作坊与背包合成升级移除了原工作台配方。</span><span class="text-en" lang="en">The pack replaces the alloy smelter’s default recipes. Advanced Netherite’s iron, gold, emerald and diamond ingots move to the tier-three smelter, progressing from one alloy to the next. Check the tier and controller recipe in JEI. FXNT’s passer, smart passer, backpack workshop and crafting upgrades lose their original crafting recipes.</span></dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-light" id="gameplay-recipes-transport" aria-labelledby="transport-title">
+        <div class="content-inner article-inner">
+          <div class="content-header"><h3 class="content-title" id="transport-title"><span class="text-zh">交通</span><span class="text-en" lang="en">Transport</span></h3></div>
+          <dl>
+            <dt><strong><span class="text-zh">Steam ’n’ Rails、Create Phantom 与包裹快递员</span><span class="text-en" lang="en">Steam ’n’ Rails, Create Phantom and More Package Couriers</span></strong></dt>
+            <dd><span class="text-zh">照常用机械动力车站组装列车。本服保留纸板飞机与幻翼两种货运，新旧终端都可经本服桥接发送流体订单。飞机零件和迷你幻翼都用涡轮增压器，幻翼还需要物品保险库等材料。下单时给接入同一物流网络的收货港填地址，送到后查收货端储罐。</span><span class="text-en" lang="en">Use a Create station to assemble trains as usual. Motiquies keeps cardboard-plane and Phantom freight, extending both terminals to place fluid orders. Plane parts and mini Phantoms use a turbocharger. The latter also takes materials such as an item vault. Address the order to a port on the logistics network, then check the receiving tank.</span></dd>
+            <dt><strong><span class="text-zh">Create Aeronautics 与 Create: Dragons Plus</span><span class="text-en" lang="en">Create Aeronautics and Create: Dragons Plus</span></strong></dt>
+            <dd><span class="text-zh">航空装机和寄送货物各有自己的玩法。启用机械动力航空时，脆弱储罐和浮升液脆弱储罐使用联动配方。原版末地城宝箱额外有四个机械奖池，分别对应安山、密封、黄铜和红石机械，每池 30% 概率掉 1–4 个，给航空和工业多一处材料来源。</span><span class="text-en" lang="en">Building an aircraft and shipping packages are separate activities. With Create Aeronautics loaded, fragile tanks and levitite fragile tanks use integration recipes. Vanilla End City chests gain four separate machine rolls for andesite, copper, brass and redstone. Each has a 30% chance of yielding 1–4, another source of aviation and factory materials.</span></dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-muted" id="gameplay-recipes-building" aria-labelledby="building-title">
+        <div class="content-inner article-inner">
+          <div class="content-header"><h3 class="content-title" id="building-title"><span class="text-zh">建筑</span><span class="text-en" lang="en">Building</span></h3></div>
+          <dl>
+            <dt><strong><span class="text-zh">Ultramarine、Dawn of Time、Create Deco</span><span class="text-en" lang="en">Ultramarine, Dawn of Time, Create Deco</span></strong></dt>
+            <dd><span class="text-zh">建筑模组在默认装饰配方之外接入了机械动力。Ultramarine 增加 242 条锯切、搅拌、压实等联动配方，另调整釉粉、笔砚和部分砖坯的材料。金合欢木拱可锯制，黑瓦可由未烧的瓦片与黑染料粉加热搅拌。Dawn of Time 改了五种有色黏土瓦与白色坐垫配方，并关闭去皮焦云杉的原熔炉和高炉配方。Ultramarine 熟肉的原熔炉和烟熏炉配方也被关闭。</span><span class="text-en" lang="en">Create adds production routes beyond the building mods’ default decorating recipes. Ultramarine gains 242 integrations across cutting, mixing, compacting and other processes. Glaze powder, the brush and inkstone and several unfired bricks also change. Saw acacia brackets or mix unfired tiles with black dye powder under heat to make black tiles. Dawn of Time changes five coloured clay tiles and the white cushion, and removes the furnace and blast-furnace methods for stripped charred spruce. Ultramarine’s original furnace and smoker recipes for cooked meat are also disabled.</span></dd>
+            <dt><strong><span class="text-zh">原版建材与装饰</span><span class="text-en" lang="en">Vanilla materials and decoration</span></strong></dt>
+            <dd><span class="text-zh">整合包补了成组混凝土粉末、铜建材浇水转化和调节光源等级的切石配方。铜建材覆盖切制铜块、铜格栅、铜瓦等多种氧化阶段。迷上城建包含苍白橡木部件，本包也保留了花盆农场的耐久规则。看当前 JEI 的原料用途，可以找到哪些方块适用。</span><span class="text-en" lang="en">The pack adds concrete powder recipes, watering transformations for copper building blocks and stonecutting recipes to change light levels. The copper routes cover several oxidation stages of blocks such as cut copper, grates and shingles. Mishang includes pale oak building pieces, and Potted Farms uses the pack’s durability rules. Check ingredient uses in JEI to see which blocks qualify.</span></dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-light" id="gameplay-recipes-exploration" aria-labelledby="exploration-title">
+        <div class="content-inner article-inner">
+          <div class="content-header"><h3 class="content-title" id="exploration-title"><span class="text-zh">探索</span><span class="text-en" lang="en">Exploration</span></h3></div>
+          <dl>
+            <dt><strong><span class="text-zh">L2、Iron’s Spells ’n Spellbooks 与 L_Ender’s Cataclysm</span><span class="text-en" lang="en">L2, Iron’s Spells ’n Spellbooks and L_Ender’s Cataclysm</span></strong></dt>
+            <dd><span class="text-zh">L2 的三叉戟、不死图腾和远古残骸再生配方已移除，投射物、爆炸、火焰和魔法免疫的专用配方也已移除。幽匿锭与潜影锭转到三级合金熔炉，永恒锭原配方去掉，可另查永恒粒。铁魔法默认配方由整合包重接，包含秘银锭与秘银碎片互换、法杖和材料。战利品会在其他模组派上用场，例如 C6C 工具腰带用到铁魔法的魔法布、L2 的奇迹锭和灾变的材料。模块化傀儡的下界合金巨兽地震升级也加入灾变与 L2 材料。</span><span class="text-en" lang="en">L2’s trident, totem of undying and renewable ancient debris recipes are removed, along with its projectile, explosion, fire and magic immunity recipes. Sculkium and Shulkerate move to tier-three alloy smelting. The original Eternium ingot recipe is disabled, so look up Eternium nuggets separately. The pack replaces default Iron’s Spells recipes, with mithril ingot and scrap conversions, staffs and materials. Boss loot feeds other mods. The C6C utility belt takes magic cloth from Iron’s Spells, a miracle ingot from L2 and a Cataclysm ingredient. The Modular Golems Monstrosity Earthquake upgrade also uses Cataclysm and L2 items.</span></dd>
+            <dt id="gameplay-recipes-c6c"><strong><span class="text-zh">C6C 的联动和挑战</span><span class="text-en" lang="en">C6C integrations and challenges</span></strong></dt>
+            <dd><span class="text-zh">分别装 L2、灾变和铁魔法时，通常各走自己的装备和战利品路线。本服沿用 C6C 与整合包脚本的联动。例如 L2 的奇迹粉和下界合金金锭可制作深渊派对挑战书，用它在对应场地启动挑战。C6C 的末地城专用宝箱还单独有一组机械掉落，9% 概率命中，命中给同类机械 1–6 个。这个奖池与普通末地城宝箱分开。C6C 还管理部分刷怪和平衡设置，以及联机女仆换模型规则。</span><span class="text-en" lang="en">Installed separately, L2, Cataclysm and Iron’s Spells generally have their own gear and loot paths. Here C6C and the pack scripts connect them. For example, L2 miracle powder and a Netherite Gold Ingot make an Abyssal Party ticket, which starts a challenge at an eligible site. C6C’s own End City chest has a separate 9% machine roll yielding 1–6 of one machine type, independent of ordinary End City chests. C6C also governs some spawning and balance settings, including the dedicated-server maid model restriction.</span></dd>
+            <dt><strong><span class="text-zh">Baubley Heart Canisters 与训练假人 / Powerful Dummy</span><span class="text-en" lang="en">Baubley Heart Canisters and Powerful Dummy</span></strong></dt>
+            <dd><span class="text-zh">心之容器替换了自带配方，彩色心、容器、护符和灵魂心走整合包配方。训练假人架改为干草块、平滑石台阶和木棍。</span><span class="text-en" lang="en">Heart Canisters uses pack recipes for coloured hearts, canisters, amulets and soul hearts. The dummy stand takes a hay bale, a smooth stone slab and sticks.</span></dd>
+            <dt><strong><span class="text-zh">Xaero 与 Distant Horizons</span><span class="text-en" lang="en">Xaero and Distant Horizons</span></strong></dt>
+            <dd><span class="text-zh">平常由各实例记录的地图与远景，在本服可同步服务器已提供的图块和远景。同一实例切换本服线路可继续用自己的地图、缓存和路标。换实例时，游戏内迁移向导可导入个人资料，地图和远景可重新下载。</span><span class="text-en" lang="en">Motiquies can sync available server map tiles and distant terrain. Local maps, caches and waypoints can be reused across server routes within the same instance. When changing instances, import personal data with the in-game wizard and download the maps and distant terrain again.</span></dd>
+            <dt><strong><span class="text-zh">万花筒下界 / Kaleidoscope Nether</span><span class="text-en" lang="en">Kaleidoscope Nether</span></strong></dt>
+            <dd><span class="text-zh">万花筒下界提供整合包用到的下界物品和建材。遇到教程里的物品名称或做法不同，可在本服 JEI 查看当前材料和配方。</span><span class="text-en" lang="en">Kaleidoscope Nether supplies Nether items and building materials used by the pack. If a tutorial differs, check the server’s JEI for the current items and recipes.</span></dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-muted" id="gameplay-recipes-social" aria-labelledby="social-title">
+        <div class="content-inner article-inner">
+          <div class="content-header"><h3 class="content-title" id="social-title"><span class="text-zh">社交与生活</span><span class="text-en" lang="en">Social and everyday play</span></h3></div>
+          <dl>
+            <dt><strong><span class="text-zh">Farmer’s Delight、万花筒料理 / Kaleidoscope Cookery、女仆餐厅 / Maid Restaurant</span><span class="text-en" lang="en">Farmer’s Delight, Kaleidoscope Cookery and Maid Restaurant</span></strong></dt>
+            <dd><span class="text-zh">机械动力注液可以用馅饼皮加 500 mB 巧克力做巧克力派。万花筒料理的汤锅多份米饭和嬗变午餐袋有本包配方，午餐袋用到 L2 混沌锭。东方女仆原有的生成箱祭坛配方已移除。女仆在餐厅能否开工仍要看原料、热源和工作点，附近有多口炒锅时本服兼容会尝试选择条件齐全的一口。</span><span class="text-en" lang="en">Fill a pie crust with 500 mB of chocolate to make a chocolate pie. Kaleidoscope Cookery’s multi-portion stockpot rice and transmutation lunch bag use pack recipes, with L2’s chaos ingot in the lunch bag. The original Touhou Little Maid spawn-box altar recipe is removed. Maids still need ingredients, heat and a valid workstation. Motiquies’ workpoint compatibility helps them select an eligible wok when several are nearby.</span></dd>
+            <dt><strong><span class="text-zh">Umapyoi 与 Hot Bath</span><span class="text-en" lang="en">Umapyoi and Hot Bath</span></strong></dt>
+            <dd><span class="text-zh">赛马娘的训练员手册、宝石、空白券、部分卡券和能量饮料使用本包安排的配方，查原料用途也能看到宝石与空白券的替代路线。Hot Bath 的热水桶移除了原有配方。</span><span class="text-en" lang="en">Umapyoi’s trainer manual, jewel, blank ticket, several card tickets and energy drinks use pack recipes. Check ingredient uses for alternate jewel and blank-ticket routes. Hot Bath’s original hot water bucket recipe is removed.</span></dd>
+            <dt><strong><span class="text-zh">女仆外观更换限制</span><span class="text-en" lang="en">Maid model restrictions</span></strong></dt>
+            <dd><span class="text-zh">东方女仆的换模型设置在单人端可以启用。联机时，C6C 的平衡规则会在专用服务器上关闭自由更换女仆模型。就算客户端带有自定义模型、单人档能换，联机也仍受这条规则约束。</span><span class="text-en" lang="en">Touhou Little Maid allows model switching in single-player. On the dedicated server, C6C’s balance rule disables free maid model switching. It still applies online when your client has custom models or lets you switch them in a solo world.</span></dd>
+            <dt><strong><span class="text-zh">MineAstr 与沉浸画框 / Immersive Paintings</span><span class="text-en" lang="en">MineAstr and Immersive Paintings</span></strong></dt>
+            <dd><span class="text-zh">本服维护的 MineAstr 分支让游戏与社区互通聊天，支持按玩家语言翻译和聊天图片，并与沉浸画框联动。进服前在社区绑定启动器显示的玩家名，进游戏后按提示注册或登录。</span><span class="text-en" lang="en">Motiquies’ MineAstr fork connects game and community chat, supports per-player translation and images, and works with Immersive Paintings. Link your launcher’s exact Minecraft name in the community, then register or log in as prompted in-game.</span></dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-light" id="gameplay-recipes-index" aria-labelledby="index-title">
+        <div class="content-inner article-inner">
+          <div class="content-header"><h3 class="content-title" id="index-title"><span class="text-zh">配方索引与反馈</span><span class="text-en" lang="en">Recipe index and reporting</span></h3></div>
+          <p><span class="text-zh">进服后先在 JEI 查目标物品，再查原料的用途。原路线移除后，留意有没有移到切石、注液、切线、机械合成或合金熔炉。有的配方还要求特定模组、功能开关、机器等级、热源或液体量。看得见配方且条件符合却无法制作时，请记下物品名、JEI 配方页、设备和投入的原料。</span><span class="text-en" lang="en">Join the server and look up the target item and ingredient uses in JEI. Check whether the recipe moved to stonecutting, filling, wire cutting, mechanical crafting or alloy smelting. Some recipes require another mod, an enabled feature, a machine tier, heat or a specific fluid amount. If a recipe appears and all conditions match but it still fails, save the item name, its JEI page, the machine and the exact inputs.</span></p>
+          <p><span class="text-zh">索引对照整合包内各模组 JAR 与 KubeJS，列出 73 项同 ID 覆盖、410 项未找到同 ID 的新增入口、7 项禁用占位，并另列 KubeJS 脚本的移除规则。它是发行文件索引，生效配方还受加载条件和脚本影响，以进服后的 JEI 为准。Mechanomania 提供大部分配方脚本，文中明确标出的调整由动静交映维护。</span><span class="text-en" lang="en">The index compares KubeJS files with the bundled mod JARs. It lists 73 same-ID overrides, 410 additional entries with no matching default ID, and seven disabled placeholders, plus script-level removal rules. It is a file index: conditions and scripts affect what loads, so check JEI after connecting. Mechanomania supplies most recipe rules. Motiquies maintains the changes identified as its own above.</span></p>
+          <nav class="article-actions" aria-label="相关阅读 / Related guides">
+            <a class="action-link" href="assets/help/recipe-index-beta1.txt"><span class="text-zh">打开配方 ID 索引</span><span class="text-en" lang="en">Open the recipe ID index</span></a>
+            <a class="action-link" href="help/asking-for-help.html"><span class="text-zh">怎样反馈问题</span><span class="text-en" lang="en">Report a problem</span></a>
+            <a class="action-link" href="server-mods.html#gameplay"><span class="text-zh">返回玩法页</span><span class="text-en" lang="en">Back to gameplay</span></a>
+            <a class="action-link" href="#topics"><span class="text-zh">返回帮助</span><span class="text-en" lang="en">Back to help</span></a>
+          </nav>
+        </div>
+      </section>
+    </article>
 
     <section class="content-section section-tone-muted" id="support" aria-labelledby="support-title">
       <div class="content-inner">

@@ -1,0 +1,27 @@
+#gameplay-recipes .content-section {
+  padding-block: clamp(28px, 5vw, 64px);
+}
+
+#gameplay-recipes :is(dl, .article-inner > p) {
+  max-width: 760px;
+  margin: 1rem 0 0;
+  color: var(--site-muted);
+  font-size: var(--site-body-size);
+  line-height: var(--site-body-leading);
+  overflow-wrap: anywhere;
+}
+
+#gameplay-recipes dt {
+  color: var(--site-ink);
+}
+
+#gameplay-recipes dd {
+  margin: .35em 0 1.1em;
+}
+
+#gameplay-recipes .article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  margin-top: 1.5rem;
+}
