@@ -68,6 +68,14 @@
   };
 
   const descriptions = {
+    barched: {
+      zh: '添加 Parched、骆驼尸壳与长矛等内容。',
+      en: 'Adds Parched, camel husks and spears.'
+    },
+    waypoint_fire_equivalence: {
+      zh: '提供航点定位与火焰传播半径规则。',
+      en: 'Provides waypoint locator and fire spread radius rules.'
+    },
     chatimage: {
       zh: '在聊天栏显示图片，可与 MineAstr 的社区和 Bot 图片消息配合使用。',
       en: 'Displays images in chat and works with MineAstr community and Bot image messages.'
