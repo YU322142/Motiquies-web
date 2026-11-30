@@ -470,6 +470,13 @@ body.history-page .is-current .current-stats {
   }
 }
 
+@media (max-width: 820px) {
+body.history-page .current-service-notes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
+
 @media (max-width: 620px) {
 body.history-page .is-current .current-stat {
     padding: 14px 12px !important;
@@ -479,10 +486,6 @@ body.history-page .is-current .current-stat strong {
   }
 body.history-page .is-current .current-stat span {
     font-size: 12px;
-  }
-body.history-page .current-service-notes {
-    grid-template-columns: 1fr;
-    gap: 20px;
   }
 }
 .history-cta {

@@ -1138,8 +1138,6 @@ body.download-page .download-flow-card {
 
 @media (max-width: 620px) {
 body.download-page .download-flow-card {
-    grid-template-columns: 38px minmax(0, 1fr);
-    gap: 14px;
     padding: 20px 18px;
   }
 body.download-page .download-primary-actions,
@@ -1608,13 +1606,31 @@ body.help-article-page .article-step > div:last-child:not(.article-step-detail) 
   }
 }
 
-@media (max-width: 620px) {
+@media (max-width: 820px) {
 body.help-page .help-topic-grid,
+body.help-article-page .article-main .media-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+body.help-page .help-topic-card {
+    min-height: 0;
+  }
+body.download-page .download-flow-card,
+body.help-article-page .article-step {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+body.help-article-page .article-step > .article-step-detail,
+body.help-article-page .article-step .article-media,
+body.help-article-page .article-step > div:last-child:not(.article-step-detail) {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 620px) {
 body.help-article-page .article-note-grid {
     grid-template-columns: 1fr;
   }
 body.help-page .help-topic-card {
-    min-height: 0;
     padding: 22px 20px 24px;
   }
 body.help-page .help-topic-card h3 {
@@ -1627,14 +1643,7 @@ body.help-article-page .article-title {
     font-size: clamp(38px, 12vw, 58px);
   }
 body.help-article-page .article-step {
-    grid-template-columns: 42px minmax(0, 1fr);
-    gap: 14px;
     padding: 22px 18px;
-  }
-body.help-article-page .article-step > .article-step-detail,
-body.help-article-page .article-step > .article-media,
-body.help-article-page .article-step > div:last-child:not(.article-step-detail) {
-    grid-column: 2;
   }
 body.help-article-page .article-step .step-number {
     width: 36px;
