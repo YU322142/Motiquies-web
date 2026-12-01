@@ -23,6 +23,7 @@
   --site-section-title-size: clamp(32px, 3.4vw, 52px);
   --site-body-size: 15px;
   --site-body-leading: 1.85;
+  --site-prose-wrap: pretty;
   --site-control-radius: 0;
   --site-action-font-size: 12px;
   --site-hero-action-font-size: 13px;
@@ -83,6 +84,7 @@ html[data-site-lang="en"] {
 @media (max-width: 820px) {
   :root {
     --site-content-gutter: 20px;
+    --site-prose-wrap: wrap;
     --site-nav-height: 108px;
     --site-hero-height: max(840px, 100svh);
     --site-hero-gutter: clamp(20px, 5vw, 38px);

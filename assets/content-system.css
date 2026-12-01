@@ -214,7 +214,7 @@
   color: var(--content-muted);
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 .content-lede + .content-lede,
 .prose + .prose { margin-top: 14px; }
@@ -313,7 +313,7 @@
   color: var(--content-muted);
   font-size: clamp(14px, 1.25vw, 17px);
   line-height: 1.72;
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 .media-frame {
   box-sizing: border-box;

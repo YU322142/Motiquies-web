@@ -922,7 +922,7 @@ body.mods-page #mods {
 .text-zh,
 .text-en {
   display: block;
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 .text-zh {
   word-break: normal;

@@ -44,7 +44,7 @@
   color: var(--content-muted);
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 .thanks-page .thanks-note {
   margin: clamp(24px, 3vw, 38px) 0 0;

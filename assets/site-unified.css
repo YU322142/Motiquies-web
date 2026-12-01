@@ -306,7 +306,7 @@ body.resource-page .prose {
   color: var(--ux-muted);
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 body.resource-page .content-grid,
 body.resource-page .fact-grid {
@@ -400,7 +400,7 @@ body.resource-page .guide-step p {
   color: var(--ux-muted);
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 body.resource-page .media-frame {
   min-width: 0;
@@ -767,7 +767,7 @@ body.resource-page .prose {
   color: var(--site-muted);
   font-family: var(--site-font-family);
   line-height: 1.8;
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 body.home-page .action-link,
 body.mods-page .action-link,
@@ -918,7 +918,7 @@ body.home-page .latest-release-preview .content-lede {
   margin: 0 0 2px auto;
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 body.home-page .latest-release-preview .fact-grid {
   display: grid;
@@ -1314,7 +1314,7 @@ body.help-page .help-topic-card > p:not(.help-topic-kicker) {
   color: var(--ux-muted);
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
 }
 body.help-page .help-topic-tags {
   display: flex;
@@ -1369,7 +1369,7 @@ body.help-article-page .article-main :where(p, ul, ol, dl, blockquote) {
   font-family: var(--site-font-family);
   font-size: var(--site-body-size);
   line-height: var(--site-body-leading);
-  text-wrap: pretty;
+  text-wrap: var(--site-prose-wrap);
   overflow-wrap: anywhere;
 }
 body.help-article-page .article-content > .article-inner > :where(p, ul, ol, dl, blockquote) {
