@@ -1545,15 +1545,6 @@ body.rules-page .hero .hero-copy {
 body.rules-page .hero-meta {
     font-size: 13px;
   }
-body.home-page .section-inner,
-body.mods-page .section-inner,
-body.history-page .section-inner,
-body.join-page .section-inner,
-body.join-page .join-inner,
-body.history-page .history-inner {
-    width: calc(100% - 40px) !important;
-    max-width: none !important;
-  }
 body.home-page .site-section,
 body.mods-page .site-section,
 body.join-page .join-section {

@@ -82,6 +82,7 @@ html[data-site-lang="en"] {
 
 @media (max-width: 820px) {
   :root {
+    --site-content-gutter: 20px;
     --site-nav-height: 108px;
     --site-hero-height: max(840px, 100svh);
     --site-hero-gutter: clamp(20px, 5vw, 38px);
@@ -103,7 +104,6 @@ html[data-site-lang="en"] {
 
 @media (max-width: 620px) {
   :root {
-    --site-content-gutter: 20px;
     --site-section-title-size: clamp(27px, 8vw, 38px);
   }
 }

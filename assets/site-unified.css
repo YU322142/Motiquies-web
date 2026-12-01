@@ -683,7 +683,6 @@ body.resource-page .content-card:last-child,
 body.resource-page .fact-card:last-child { padding-right: 0; }
 body.resource-page .guide-step { grid-template-columns: 44px minmax(0, 1fr); gap: 14px; }
 body.resource-page .guide-step .media-frame { grid-column: 2; }
-body.resource-page .release-entry { grid-template-columns: 1fr; gap: 10px; }
 body.resource-page .media-frame img { max-height: 320px; }
 }
 
@@ -859,16 +858,6 @@ body.resource-page .content-header {
 }
 
 @media (max-width: 620px) {
-body.home-page .section-inner,
-body.mods-page .section-inner,
-body.history-page .section-inner,
-body.join-page .section-inner,
-body.join-page .join-inner,
-body.history-page .history-inner,
-body.resource-page .content-inner,
-body.resource-page .article-inner {
-    width: calc(100% - var(--site-content-gutter) * 2);
-  }
 body.resource-page .content-section,
 body.resource-page .article-content {
     padding-top: 68px;
@@ -1607,6 +1596,34 @@ body.help-article-page .article-step > div:last-child:not(.article-step-detail) 
 }
 
 @media (max-width: 820px) {
+/* Full-width reading columns share the section gutter on compact layouts. */
+body.home-page .history-preview-copy > p,
+body.home-page .section-lede,
+body.home-page .latest-release-preview :is(.content-title, .content-lede),
+body.history-page .timeline-heading > p,
+body.join-page :is(.community-card p, .process-copy > p),
+body.resource-page .content-header > .content-lede,
+body.help-page #topics :is(.content-title, .content-lede),
+body.help-article-page .article-title,
+body.help-article-page .article-content > .article-inner > :where(p, ul, ol, dl, blockquote),
+body.help-article-page .article-source-note p,
+body.download-page .guide-step h3 {
+    max-width: none;
+  }
+body.home-page .home-service-summary > section > p:not(.service-usage),
+body.history-page .timeline-heading > p {
+    align-self: stretch;
+  }
+body.resource-page .content-header > .content-lede,
+body.help-page #topics .content-lede,
+body.help-page #support .content-lede,
+body.help-article-page .article-header .content-lede {
+    justify-self: stretch;
+  }
+body.resource-page .release-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
 body.help-page .help-topic-grid,
 body.help-article-page .article-main .media-grid {
     grid-template-columns: minmax(0, 1fr);
