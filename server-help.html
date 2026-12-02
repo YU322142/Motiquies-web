@@ -15,6 +15,7 @@
   </script>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261201e">
   <link rel="stylesheet" href="assets/pages/help-recipes.css?v=20261130a">
+  <link rel="stylesheet" href="assets/pages/help-faq.css?v=20261202b">
   <link rel="stylesheet" href="assets/content-system.css?v=20261202a">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261201d">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261201e">
@@ -96,6 +97,12 @@
         <div class="help-topic-grid" aria-label="帮助条目 / Help topics" data-help-list>
           <article class="help-topic-card" data-help-card data-search="安装 首次 3.4.0-Beta1 HMCL PCL CurseForge 安卓 手机 Android Zalith Pojav Java Internal-21 渲染器 Krypton QA2 SFPEW 证书 DNS 超时 installation"><h3><span class="text-zh">第一次安装</span><span class="text-en" lang="en">First installation</span></h3><p><span class="text-zh">电脑用 HMCL 或 PCL2。安卓先安装 Zalith 和渲染器 APK，再导入同一份 3.4.0-Beta1 标准 ZIP。</span><span class="text-en" lang="en">Use HMCL or PCL2 on a PC. On Android, install Zalith and the renderer APK first, then import the same 3.4.0-Beta1 standard ZIP.</span></p><a class="action-link" href="help/launcher-import.html"><span class="text-zh">电脑安装</span><span class="text-en" lang="en">Desktop installation</span></a><a class="action-link" href="help/launcher-import.html#android-downloads"><span class="text-zh">安卓安装</span><span class="text-en" lang="en">Android installation</span></a></article>
 
+          <article class="help-topic-card" data-help-card data-search="常见问题 解答 排查 入服 白名单 账号 未绑定 绑定 验证码 机器人 注册 登录 QQ Discord MineAstr 下载 安装 NeoForge 超时 证书 DNS 安卓 Zalith Pojav 启动 闪退 Krypton SFPEW Sable 地图 远景 DH FAQ troubleshooting binding link verification code login register certificate mismatch timeout crash maps distant horizons">
+            <h3><span class="text-zh">常见问题解答</span><span class="text-en" lang="en">Common questions</span></h3>
+            <p><span class="text-zh">查看入服绑定流程图，按症状排查下载失败、安卓闪退和远景空白。</span><span class="text-en" lang="en">See where to link your account and find fixes for failed downloads, Android crashes and missing distant terrain.</span></p>
+            <a class="action-link" href="server-help.html?article=common-questions"><span class="text-zh">查看问题解答</span><span class="text-en" lang="en">Read common questions</span></a>
+          </article>
+
           <article class="help-topic-card" data-help-card data-search="迁移 数据 路标 JEI 键位 安卓 手机 Android 下载目录 软键盘 migration data import"><h3><span class="text-zh">保留旧客户端数据</span><span class="text-en" lang="en">Keep old client data</span></h3><p><span class="text-zh">在游戏内选择旧实例，分别导入键位、Xaero 路标、JEI 历史与收藏。</span><span class="text-en" lang="en">Select the old instance in-game and import keybinds, Xaero waypoints, JEI history and bookmarks.</span></p><a class="action-link" href="help/migrator.html"><span class="text-zh">查看图文步骤</span><span class="text-en" lang="en">Read the illustrated guide</span></a></article>
 
           <article class="help-topic-card" data-help-card data-search="地图 远景 DH Xaero 洞穴 下载 续传 maps distant horizons"><h3><span class="text-zh">地图与远景</span><span class="text-en" lang="en">Maps and distant terrain</span></h3><p><span class="text-zh">查看 Xaero 在线地图、个人路标迁移与 DH 原生按需同步。</span><span class="text-en" lang="en">Use Xaero online maps, migrate personal waypoints and configure native DH synchronization.</span></p><a class="action-link" href="help/distant-horizons.html"><span class="text-zh">查看图文步骤</span><span class="text-en" lang="en">Read the illustrated guide</span></a></article>
@@ -140,7 +147,7 @@
     </section>
   </main>
 
-  <template id="gameplay-recipes-template">
+  <template id="gameplay-recipes-template" data-title-zh="动静交映 · 玩法与配方对照" data-title-en="Motiquies · Gameplay and recipe differences">
     <article id="gameplay-recipes" aria-labelledby="gameplay-recipes-title">
       <section class="content-section article-intro section-tone-light" aria-labelledby="gameplay-recipes-title">
         <div class="content-inner article-inner">
@@ -249,10 +256,178 @@
     </article>
   </template>
 
+  <template id="common-questions-template" data-title-zh="动静交映 · 常见问题解答" data-title-en="Motiquies · Common questions">
+    <article id="common-questions">
+      <section class="content-section article-intro section-tone-light">
+        <div class="content-inner article-inner">
+          <div class="content-header article-header">
+            <h1 class="content-title article-title"><span class="text-zh">常见问题解答</span><span class="text-en" lang="en">Common questions</span></h1>
+            <p class="content-lede"><span class="text-zh">初次进服看到绑定提示、整合包下载失败，或安卓启动闪退？按遇到的情况查看处理方法。</span><span class="text-en" lang="en">See a linking prompt on your first connection, a failed download, or an Android crash? Find the steps for what happened.</span></p>
+          </div>
+          <nav class="article-actions" aria-label="常见问题目录 / FAQ topics">
+            <a class="action-link" href="server-help.html?article=common-questions#binding"><span class="text-zh">绑定与登录</span><span class="text-en" lang="en">Linking and login</span></a>
+            <a class="action-link" href="server-help.html?article=common-questions#install"><span class="text-zh">下载与安装</span><span class="text-en" lang="en">Downloads and installation</span></a>
+            <a class="action-link" href="server-help.html?article=common-questions#android"><span class="text-zh">安卓启动</span><span class="text-en" lang="en">Android launch</span></a>
+            <a class="action-link" href="server-help.html?article=common-questions#maps"><span class="text-zh">地图与远景</span><span class="text-en" lang="en">Maps and distant terrain</span></a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-muted" id="binding" aria-labelledby="binding-title">
+        <div class="content-inner article-inner">
+          <div class="content-header">
+            <h2 class="content-title" id="binding-title"><span class="text-zh">为什么进服时会提示绑定？</span><span class="text-en" lang="en">Why does the server ask me to link my account?</span></h2>
+            <p class="content-lede"><span class="text-zh">服务器在放行前检查 Minecraft 玩家名有没有绑定到群账号。第一次用尚未绑定的玩家名连接，被拦下并提示绑定是正常流程。</span><span class="text-en" lang="en">Before letting you in, the server checks whether your Minecraft player name is linked to a community account. If the name is unlinked, the server is expected to stop the connection and tell you how to link it.</span></p>
+          </div>
+          <ol class="auth-flow article-wide" role="list">
+            <li>
+              <span class="auth-screen"><span class="text-zh">Minecraft 启动器</span><span class="text-en" lang="en">Minecraft launcher</span></span>
+              <h3><span class="text-zh">确认玩家名</span><span class="text-en" lang="en">Check your player name</span></h3>
+              <p><span class="text-zh">查看当前选中的 Minecraft 玩家名，连接时使用同一个名字。</span><span class="text-en" lang="en">Check which Minecraft player name is selected. Use that name when connecting.</span></p>
+            </li>
+            <li>
+              <span class="auth-screen"><span class="text-zh">QQ 官方机器人或 Discord 群组</span><span class="text-en" lang="en">Official QQ bot or Discord</span></span>
+              <h3><span class="text-zh">绑定群账号</span><span class="text-en" lang="en">Link your community account</span></h3>
+              <p><span class="text-zh">连接后如果断开画面给了绑定验证码，按群置顶公告把 <code>/mc bind &lt;验证码&gt;</code> 发到指定的绑定入口。QQ 请确认命令发给群里的官方机器人。</span><span class="text-en" lang="en">If the disconnect screen gives you a verification code, follow the pinned notice and send <code>/mc bind &lt;code&gt;</code> through the designated linking channel. In QQ, make sure the official group bot receives the command.</span></p>
+              <p><span class="text-zh">如果公告要求用玩家名绑定，则发送 <code>/mc bind &lt;玩家名&gt;</code>。收到绑定成功回复并核对玩家名后，再连接。</span><span class="text-en" lang="en">If the pinned notice calls for linking by name, send <code>/mc bind &lt;player name&gt;</code>. Check the name in the bot’s confirmation, then reconnect.</span></p>
+            </li>
+            <li>
+              <span class="auth-screen"><span class="text-zh">Minecraft 游戏内聊天框</span><span class="text-en" lang="en">Minecraft in-game chat</span></span>
+              <h3><span class="text-zh">按提示注册或登录</span><span class="text-en" lang="en">Register or log in when prompted</span></h3>
+              <p><span class="text-zh">首次收到注册提示，输入 <code>/register &lt;密码&gt; &lt;重复密码&gt;</code>。已注册则按提示输入 <code>/login &lt;密码&gt;</code>。</span><span class="text-en" lang="en">When prompted to register, enter <code>/register &lt;password&gt; &lt;password again&gt;</code>. If you’re already registered, enter <code>/login &lt;password&gt;</code> when prompted.</span></p>
+              <p><span class="text-zh">请在 5 分钟内操作，超时可重连。电脑按 <kbd>T</kbd>，安卓点聊天键。密码仅在游戏内的注册或登录指令中输入。</span><span class="text-en" lang="en">You have five minutes. Reconnect if you run out of time. Press <kbd>T</kbd> on desktop or tap chat on Android. Enter the password only in these Minecraft commands.</span></p>
+            </li>
+          </ol>
+          <div class="auth-outcomes">
+            <div>
+              <h3><span class="text-zh">哪些提示按流程处理？</span><span class="text-en" lang="en">Which prompts are expected?</span></h3>
+              <p><span class="text-zh">还没绑定就收到「尚未绑定」，按上面的步骤绑定。绑定后看到注册或登录提示，就在游戏内完成验证。验证码过期时，重新连接获取新码。</span><span class="text-en" lang="en">If you haven’t linked your name, follow the linking steps. If you see a registration or login prompt after linking, finish verification inside Minecraft. If a code expires, reconnect to get a fresh one.</span></p>
+            </div>
+            <div>
+              <h3><span class="text-zh">哪些情况需要反馈？</span><span class="text-en" lang="en">When should I ask for help?</span></h3>
+              <p><span class="text-zh">机器人确认绑定成功、启动器玩家名也完全一致，重连后仍提示未绑定，或提示无法完成绑定校验，请向群管理员反馈。附玩家名、线路、时间和完整提示，遮住验证码及密码。</span><span class="text-en" lang="en">Ask a group admin if the bot confirmed the link, the launcher name matches exactly, and reconnecting still says the name is unlinked. Also report a binding check that says it cannot complete. Include your player name, route, time and exact message, with any code or password covered.</span></p>
+            </div>
+          </div>
+          <nav class="article-actions">
+            <a class="action-link" href="server-join.html#gateways"><span class="text-zh">打开群组入口</span><span class="text-en" lang="en">Open the community links</span></a>
+            <a class="action-link" href="help/asking-for-help.html#connection-logs"><span class="text-zh">查看联机问题反馈方法</span><span class="text-en" lang="en">Report a connection problem</span></a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-light" id="install" aria-labelledby="install-title">
+        <div class="content-inner article-inner">
+          <div class="content-header">
+            <h2 class="content-title" id="install-title"><span class="text-zh">下载与安装</span><span class="text-en" lang="en">Downloads and installation</span></h2>
+          </div>
+          <div class="guide-disclosures">
+            <details class="guide-disclosure" id="install-errors-title">
+              <summary><span class="text-zh">下载失败要记录什么？</span><span class="text-en" lang="en">What should I save when a download fails?</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">展开错误详情，保留首个失败文件名或网址、完整错误、启动器版本和发生时间。核对失败的是 Minecraft 文件、NeoForge、模组文件还是启动器公告。如果只有启动器公告报错，先查看安装任务是否还在进行。等安装任务完成并生成版本 JSON，再启动游戏。</span><span class="text-en" lang="en">Expand the error details and keep the first failed filename or URL, full error, launcher version and time. Check whether it was a Minecraft, NeoForge, mod file or launcher notice request. If only the notice failed, check whether the installation is still running. Let it complete and wait for the version JSON before launching.</span></p>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="android-download-errors">
+              <summary><span class="text-zh">NeoForge 下载超时或证书不匹配</span><span class="text-en" lang="en">NeoForge download times out or shows a certificate mismatch</span></summary>
+              <div class="guide-disclosure-body">
+            <p class="article-wide"><span class="text-zh">先展开失败详情。若首个失败地址是 <code>maven.<wbr>neoforged.<wbr>net</code>，并出现 <code>Read timed out</code> 或证书域名不匹配，按以下顺序尝试；保持 HTTPS 证书校验开启。</span><span class="text-en" lang="en">Expand the error details. If the first failed address is <code>maven.<wbr>neoforged.<wbr>net</code> with <code>Read timed out</code> or a certificate-hostname mismatch, try the steps below. Keep HTTPS certificate validation enabled.</span></p><ol class="article-wide"><li><span class="text-zh">先使用默认 DNS 和 Zalith 2.8.2，退出后重新打开并导入同一 ZIP。下载仍在进行就继续等。在 MuMu 模拟器使用默认 DNS 的测试中，原 Maven 超时后启动器自动切到 NeoForge 官方备用 CDN，并安装成功。仍失败时换 Wi-Fi 或移动网络，留意移动流量费用。</span><span class="text-en" lang="en">Start with default DNS and Zalith 2.8.2. Restart the launcher and import the same ZIP; let active downloads finish. In the MuMu emulator test with default DNS, the launcher switched from the timed-out Maven host to NeoForge’s official fallback CDN and installed successfully. If it still fails, try another Wi-Fi or mobile connection, allowing for data charges.</span></li><li><span class="text-zh">可在 Android 设置中搜索「私人 DNS / 专用 DNS」，选提供商主机名，每次尝试一个：阿里 <code>dns.alidns.com</code> 或腾讯 <code>dns.pub</code>。保存并等网络恢复后重启启动器。二者在本次 MuMu 模拟器测试中未恢复原 Maven 直连，不保证所有网络有效。</span><span class="text-en" lang="en">Optionally search Android settings for Private DNS and choose a provider hostname. Try one at a time: AliDNS <code>dns.alidns.com</code> or DNSPod <code>dns.pub</code>. Save, wait for connectivity and restart the launcher. Neither restored direct Maven access in this MuMu emulator test; results depend on the network.</span></li><li><span class="text-zh">若网络可连接 Google 私人 DNS，可尝试 <code>dns.google</code>。无法连接或仍失败时，恢复修改前的设置，通常为「自动」。</span><span class="text-en" lang="en">If you can reach Google Private DNS, try <code>dns.google</code>. If the connection fails or the download error persists, restore your previous setting, usually Automatic.</span></li><li><span class="text-zh">仍失败时保留首个失败地址、完整错误和时间，注明启动器版本与所用网络，按反馈指南发送安装日志。</span><span class="text-en" lang="en">If it still fails, keep the first failed address, full error and time, plus the launcher version and network used, and send the installation log through the reporting guide.</span></li></ol><nav class="article-actions"><a class="action-link" href="https://support.google.com/pixelphone/answer/2819583?hl=zh-Hans" target="_blank" rel="noreferrer"><span class="text-zh">Android 私人 DNS 设置</span><span class="text-en" lang="en">Android Private DNS settings</span></a><a class="action-link" href="https://www.alidns.com/" target="_blank" rel="noreferrer"><span class="text-zh">阿里公共 DNS</span><span class="text-en" lang="en">AliDNS</span></a><a class="action-link" href="https://www.dnspod.cn/products/publicdns" target="_blank" rel="noreferrer"><span class="text-zh">腾讯公共 DNS</span><span class="text-en" lang="en">DNSPod</span></a><a class="action-link" href="https://developers.google.com/speed/public-dns/docs/secure-transports" target="_blank" rel="noreferrer"><span class="text-zh">Google 加密 DNS 文档</span><span class="text-en" lang="en">Google encrypted DNS documentation</span></a></nav>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="pojav-neoforge">
+              <summary><span class="text-zh">Pojav 无法下载 NeoForge 元数据</span><span class="text-en" lang="en">Pojav cannot download NeoForge metadata</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">尝试按<a href="help/launcher-import.html#android-downloads">安卓安装步骤</a>，用 Zalith Launcher 2 重新导入同一份 ZIP。仍失败时记录完整网址和错误。</span><span class="text-en" lang="en">Try importing the same ZIP with Zalith Launcher 2 using the <a href="help/launcher-import.html#android-downloads">Android installation guide</a>. If it still fails, save the full URL and error.</span></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="content-section article-content section-tone-muted" id="android" aria-labelledby="android-title">
+        <div class="content-inner article-inner">
+          <div class="content-header">
+            <h2 class="content-title" id="android-title"><span class="text-zh">安卓启动</span><span class="text-en" lang="en">Android launch</span></h2>
+          </div>
+          <div class="guide-disclosures">
+            <details class="guide-disclosure" id="android-sfpew-setting">
+              <summary><span class="text-zh">找不到渲染器或 SFPEW 开关</span><span class="text-en" lang="en">The renderer or SFPEW switch is missing</span></summary>
+              <div class="guide-disclosure-body">
+            <p class="article-wide"><span class="text-zh">渲染器列表没有 1.0 时，先确认 APK 已在手机系统里安装，再完全退出 Zalith 并重新打开。</span><span class="text-en" lang="en">If 1.0 is missing from the renderer list, check that Android installed the APK, then close and reopen Zalith.</span></p>
+            <p class="article-wide"><span class="text-zh">如果找不到开关，退出 Zalith 后，在当前实例的 <code>ZalithLauncher/<wbr>version.config</code> 中把 <code>sfpewPluginLayer</code> 设为 <code>&quot;DISABLE&quot;</code>，保留其它字段，再启动。启动日志的 <code>OpenGL library</code> 应指向 Krypton 的 <code>libng_gl4es.so</code>。若仍显示 <code>libSimpleFPEWrapper.so</code>，请复查实例设置。</span><span class="text-en" lang="en">If you cannot find the setting, exit Zalith and set <code>sfpewPluginLayer</code> to <code>&quot;DISABLE&quot;</code> in the instance’s <code>ZalithLauncher/<wbr>version.config</code>. Leave the other fields as they are and relaunch. The log’s <code>OpenGL library</code> entry should point to Krypton’s <code>libng_gl4es.so</code>. If it still shows <code>libSimpleFPEWrapper.so</code>, check the instance setting again.</span></p>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="android-fatal-signal">
+              <summary><span class="text-zh">启动游戏或进服时闪退</span><span class="text-en" lang="en">Minecraft crashes at launch or when joining</span></summary>
+              <div class="guide-disclosure-body">
+            <p class="article-wide"><span class="text-zh">在 Zalith 保存当次日志。若 Java 虚拟机遇到致命错误并生成了 <code>hs_err_pid*.log</code>，再从「版本概览 → 版本文件夹」找到同一时间的报告一起发。普通模组或游戏异常，发日志和已有的 Minecraft 崩溃报告即可。<a href="help/asking-for-help.html#android-crash-report">查看报告位置和反馈方法</a>。</span><span class="text-en" lang="en">Save the log from that run in Zalith. If a fatal Java runtime error created an <code>hs_err_pid*.log</code>, attach the matching file from Version overview → Version folder. For ordinary mod or game errors, send the log and any Minecraft crash report you have. <a href="help/asking-for-help.html#android-crash-report">Find and share crash reports</a>.</span></p>
+            <p class="article-wide"><span class="text-zh">Zalith Launcher 2 默认的隔离实例路径是 <code>/storage/<wbr>emulated/<wbr>0/<wbr>Android/<wbr>data/<wbr>com.movtery.zalithlauncher.v2/<wbr>files/<wbr>.minecraft/<wbr>versions/<wbr>实例名/</code>。旧版 Zalith 的应用目录名是 <code>com.movtery.zalithlauncher</code>。如果改过游戏目录，按启动日志末尾给出的路径找。</span><span class="text-en" lang="en">The default isolated instance path in Zalith Launcher 2 is <code>/storage/<wbr>emulated/<wbr>0/<wbr>Android/<wbr>data/<wbr>com.movtery.zalithlauncher.v2/<wbr>files/<wbr>.minecraft/<wbr>versions/<wbr>INSTANCE_NAME/</code>. Older Zalith versions use <code>com.movtery.zalithlauncher</code> for the app folder. If you changed the game directory, follow the path near the end of the launcher log.</span></p>
+            <p class="article-wide"><span class="text-zh">如果只在进世界后闪退，可先按<a href="server-help.html?article=common-questions#dh-android-title">远景排障</a>关闭 DH 绘制再试。</span><span class="text-en" lang="en">If the game only crashes after entering a world, try <a href="server-help.html?article=common-questions#dh-android-title">disabling DH rendering</a>.</span></p>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="android-patches">
+              <summary><span class="text-zh">内存吃紧或查看内置兼容模组</span><span class="text-en" lang="en">Memory pressure or checking bundled compatibility mods</span></summary>
+              <div class="guide-disclosure-body">
+            <p class="article-wide"><span class="text-zh">整合包已包含安卓兼容模组、DH 原生库和 Sable Rapier 加载支持。Java 最大内存不超过 3584 MiB 时，WorldEdit 索引按需建立，DH 暂停主动预生成单人远景。已有远景缓存和联机远景同步仍可使用。</span><span class="text-en" lang="en">The pack includes the Android compatibility mod, DH native libraries and Sable Rapier loading support. With a Java heap of 3,584 MiB or less, WorldEdit indexes on demand and DH pauses proactive terrain generation in single-player. Existing DH caches and multiplayer terrain sync remain available.</span></p>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="android-sable">
+              <summary><span class="text-zh">创建单人世界时退出</span><span class="text-en" lang="en">Minecraft closes while creating a single-player world</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">若日志出现 <code>Rapier3D.loadLibrary</code>，反馈时附上设备架构、渲染器和完整日志。可参考 <a href="https://github.com/ryanhcode/sable/issues/1083" target="_blank" rel="noreferrer">Sable 上游报告</a>。</span><span class="text-en" lang="en">If the log contains <code>Rapier3D.loadLibrary</code>, include the device architecture, renderer and full log in your report. See the <a href="https://github.com/ryanhcode/sable/issues/1083" target="_blank" rel="noreferrer">upstream Sable report</a> for a similar error.</span></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="content-section article-content section-tone-light" id="maps" aria-labelledby="maps-title">
+        <div class="content-inner article-inner">
+          <div class="content-header">
+            <h2 class="content-title" id="maps-title"><span class="text-zh">地图与远景</span><span class="text-en" lang="en">Maps and distant terrain</span></h2>
+          </div>
+          <div class="guide-disclosures">
+            <details class="guide-disclosure" id="dh-errors-title">
+              <summary><span class="text-zh">远景空白或出现加载告警</span><span class="text-en" lang="en">Blank terrain or loading warnings</span></summary>
+              <div class="guide-disclosure-body">
+            <p class="article-wide"><span class="text-zh">先确认渲染已保存为开启；开启光影时可关闭光影，在同一位置做对照。</span><span class="text-en" lang="en">First confirm rendering is enabled and saved. If shaders are on, disable them and compare the same location.</span></p>
+            <p class="article-wide"><span class="text-zh">如果出现 <code>Client level loading failed</code>，请保存第一条提示和对应的 <code>logs/latest.log</code>，并注明线路、维度、位置和时间。重连前先复制当次日志。</span><span class="text-en" lang="en">If you see <code>Client level loading failed</code>, save the first message and the corresponding <code>logs/latest.log</code>. Include the route, dimension, location and time. Copy the log before reconnecting.</span></p><nav class="article-actions"><a class="action-link" href="help/asking-for-help.html"><span class="text-zh">提交地图或远景问题</span><span class="text-en" lang="en">Report a map or DH issue</span></a></nav>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="dh-android-title">
+              <summary><span class="text-zh">进服或传送后闪退，临时关闭 DH 绘制</span><span class="text-en" lang="en">Crashes after joining or teleporting with DH rendering on</span></summary>
+              <div class="guide-disclosure-body">
+            <p class="article-wide"><span class="text-zh">电脑和安卓都可以先关闭 DH 绘制，再用原来的渲染器进同一条线路试一次。远景缓存、原版视距内的地形和 Xaero 大地图都可保留。仍然闪退时，附上 <code>logs/latest.log</code> 及有的话 <code>hs_err_pid*.log</code>。</span><span class="text-en" lang="en">On desktop and Android, try disabling DH rendering, then rejoin the same route with the same renderer. Keep your distant terrain cache. Terrain within Minecraft’s normal view distance and the Xaero world map remain available. If it still crashes, include <code>logs/latest.log</code> and <code>hs_err_pid*.log</code> if present.</span></p>
+                <ol class="article-wide">
+                  <li><span class="text-zh">在标题页打开「选项…」，点「视场角」旁的彩色方格，进入 Distant Horizons 设置。</span><span class="text-en" lang="en">From the title screen, open Options and select the colored square next to FOV to open Distant Horizons settings.</span></li>
+                  <li><span class="text-zh">把 <strong>Enable Rendering</strong> 切到 <strong>False</strong>，点 <strong>Done</strong> 保存后再进服。</span><span class="text-en" lang="en">Set <strong>Enable Rendering</strong> to <strong>False</strong>, select <strong>Done</strong>, then reconnect.</span></li>
+                </ol>
+                <p class="article-wide"><span class="text-zh">如果打不开设置，先完全退出游戏。在当前实例的 <code>config/<wbr>DistantHorizons.toml</code> 中找到 <code>[client.<wbr>advanced.<wbr>debugging]</code>，将该段已有的设置改为 <code>rendererMode = "DISABLED"</code>，保存后再启动。</span><span class="text-en" lang="en">If you can’t open the settings, quit Minecraft completely. In the current instance’s <code>config/<wbr>DistantHorizons.toml</code>, find <code>[client.<wbr>advanced.<wbr>debugging]</code>, change the existing setting to <code>rendererMode = "DISABLED"</code>, save, then relaunch.</span></p>
+                <p class="article-wide"><span class="text-zh">要恢复远景，把 <strong>Enable Rendering</strong> 切回 <strong>True</strong> 并保存，或退出游戏后将 <code>rendererMode</code> 改回 <code>"DEFAULT"</code>。已有地图和远景缓存可继续保留。</span><span class="text-en" lang="en">To restore distant terrain, set <strong>Enable Rendering</strong> back to <strong>True</strong> and save, or quit the game and change <code>rendererMode</code> back to <code>"DEFAULT"</code>. Keep your existing map and terrain caches.</span></p>
+                <nav class="article-actions"><a class="action-link" href="help/asking-for-help.html#android-crash-report"><span class="text-zh">查找安卓日志并反馈</span><span class="text-en" lang="en">Find and share Android logs</span></a></nav>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section article-content section-tone-light" aria-labelledby="faq-report-title">
+        <div class="content-inner article-inner">
+          <div class="content-header">
+            <h2 class="content-title" id="faq-report-title"><span class="text-zh">问题仍然出现？</span><span class="text-en" lang="en">Still having trouble?</span></h2>
+            <p class="content-lede"><span class="text-zh">保留第一次出错的完整提示和当次日志，再附上发生时间、客户端版本、设备，以及已经试过的步骤。</span><span class="text-en" lang="en">Save the first full error and the log from that run. Include the time, client version, device and what you have already tried.</span></p>
+          </div>
+          <nav class="article-actions">
+            <a class="action-link" href="help/asking-for-help.html"><span class="text-zh">查看反馈指南</span><span class="text-en" lang="en">Read the reporting guide</span></a>
+            <a class="action-link" href="server-help.html"><span class="text-zh">返回帮助中心</span><span class="text-en" lang="en">Back to the help center</span></a>
+          </nav>
+        </div>
+      </section>
+    </article>
+  </template>
+
   <footer data-site-footer></footer>
-  <script src="assets/help/recipe-article.js?v=20261201b"></script>
+  <script src="assets/help/article-view.js?v=20261202a"></script>
   <script src="assets/site-shell.js?v=20261130b"></script>
   <script src="assets/site-language.js?v=20261123a"></script>
+  <script src="assets/help-disclosures.js?v=20261202a"></script>
   <script src="assets/resource-page.js?v=20261123j"></script>
   <script src="assets/help-index.js?v=20260828a"></script>
 </body>
