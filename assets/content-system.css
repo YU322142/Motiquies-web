@@ -27,6 +27,60 @@
   outline-offset: 2px;
 }
 
+.guide-disclosures,
+#android-downloads + .article-step-list {
+  margin-block-start: 24px;
+}
+.guide-disclosure {
+  border-block-end: 1px solid var(--site-line);
+}
+.guide-disclosure > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  padding-block: 10px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--site-ink);
+  font-weight: 600;
+  text-wrap: wrap;
+}
+.guide-disclosure:first-of-type {
+  border-block-start: 1px solid var(--site-line);
+}
+.guide-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+.guide-disclosure > summary::after {
+  content: "";
+  flex: 0 0 7px;
+  block-size: 7px;
+  margin-inline-end: 3px;
+  border: solid var(--site-cyan-dark);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.guide-disclosure[open] > summary::after {
+  transform: rotate(225deg);
+}
+.guide-disclosure > summary:focus-visible {
+  outline: 2px solid var(--site-cyan-dark);
+  outline-offset: 2px;
+}
+.guide-disclosure-body {
+  min-width: 0;
+  padding-block: 2px 18px;
+}
+
+.download-android-note {
+  margin-block: 14px;
+  padding: 12px 14px;
+  border-inline-start: 2px solid var(--site-cyan-dark);
+  background: var(--site-paper-alt);
+}
+
 .resource-page {
   min-width: 0;
   color: var(--content-ink);
