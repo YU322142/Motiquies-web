@@ -97,7 +97,7 @@
         <div class="help-topic-grid" aria-label="帮助条目 / Help topics" data-help-list>
           <article class="help-topic-card" data-help-card data-search="安装 首次 3.4.0-Beta1 HMCL PCL CurseForge 安卓 手机 Android Zalith Pojav Java Internal-21 渲染器 Krypton QA2 SFPEW 证书 DNS 超时 installation"><h3><span class="text-zh">第一次安装</span><span class="text-en" lang="en">First installation</span></h3><p><span class="text-zh">电脑用 HMCL 或 PCL2。安卓先安装 Zalith 和渲染器 APK，再导入同一份 3.4.0-Beta1 标准 ZIP。</span><span class="text-en" lang="en">Use HMCL or PCL2 on a PC. On Android, install Zalith and the renderer APK first, then import the same 3.4.0-Beta1 standard ZIP.</span></p><a class="action-link" href="help/launcher-import.html"><span class="text-zh">电脑安装</span><span class="text-en" lang="en">Desktop installation</span></a><a class="action-link" href="help/launcher-import.html#android-downloads"><span class="text-zh">安卓安装</span><span class="text-en" lang="en">Android installation</span></a></article>
 
-          <article class="help-topic-card" data-help-card data-search="常见问题 解答 排查 入服 白名单 账号 未绑定 绑定 验证码 机器人 注册 登录 QQ Discord MineAstr 下载 安装 NeoForge 超时 证书 DNS 安卓 Zalith Pojav 启动 闪退 Krypton SFPEW Sable 地图 远景 DH FAQ troubleshooting binding link verification code login register certificate mismatch timeout crash maps distant horizons">
+          <article class="help-topic-card" data-help-card data-search="常见问题 解答 排查 入服 白名单 账号 未绑定 绑定 验证码 机器人 注册 登录 QQ Discord MineAstr 下载 慢 镜像 安装 HMCL ZL2 TaCZ NeoForge 超时 证书 DNS 安卓 Zalith Pojav 启动 闪退 Krypton SFPEW Sable 地图 暂停 自动同步 MapSyncer 远景 DH FAQ troubleshooting binding link verification code login register certificate mismatch timeout slow mirror crash maps pause distant horizons">
             <h3><span class="text-zh">常见问题解答</span><span class="text-en" lang="en">Common questions</span></h3>
             <p><span class="text-zh">查看入服绑定流程图，按症状排查下载失败、安卓闪退和远景空白。</span><span class="text-en" lang="en">See where to link your account and find fixes for failed downloads, Android crashes and missing distant terrain.</span></p>
             <a class="action-link" href="server-help.html?article=common-questions"><span class="text-zh">查看问题解答</span><span class="text-en" lang="en">Read common questions</span></a>
@@ -327,6 +327,18 @@
                 <p class="article-wide"><span class="text-zh">展开错误详情，保留首个失败文件名或网址、完整错误、启动器版本和发生时间。核对失败的是 Minecraft 文件、NeoForge、模组文件还是启动器公告。如果只有启动器公告报错，先查看安装任务是否还在进行。等安装任务完成并生成版本 JSON，再启动游戏。</span><span class="text-en" lang="en">Expand the error details and keep the first failed filename or URL, full error, launcher version and time. Check whether it was a Minecraft, NeoForge, mod file or launcher notice request. If only the notice failed, check whether the installation is still running. Let it complete and wait for the version JSON before launching.</span></p>
               </div>
             </details>
+            <details class="guide-disclosure" id="slow-mod-downloads">
+              <summary><span class="text-zh">HMCL 或 Zalith 2 下载单个模组很慢</span><span class="text-en" lang="en">A mod downloads slowly in HMCL or Zalith 2</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">先看下载任务的文件名和地址。Minecraft 游戏文件、NeoForge 加载器和 CurseForge 模组由不同的站点提供。3.4.0-Beta1 标准包只让启动器另行下载一个必需模组，即 CurseForge 上的 TaCZ 1.2.0 Hotfix。</span><span class="text-en" lang="en">Check the filename and host in the download task. Minecraft files, the NeoForge loader and CurseForge mods come from different services. The 3.4.0-Beta1 standard pack has one required external mod download, TaCZ 1.2.0 Hotfix from CurseForge.</span></p>
+                <ul class="article-wide">
+                  <li><span class="text-zh"><strong>HMCL</strong> 在「设置 → 下载 → 下载源」可试「镜像源」。支持 MCIM 的版本会用它加速部分模组请求。文件速度仍取决于实际返回的下载节点。</span><span class="text-en" lang="en">In <strong>HMCL</strong>, try Mirror under Settings → Downloads → Download source. Versions with MCIM can use it for some mod requests. File transfer speed still depends on the download server used.</span></li>
+                  <li><span class="text-zh"><strong>Zalith 2.8.2</strong> 在设置里找到「资源平台下载源」，选「尽量使用镜像源」后重试。这个选项负责 CurseForge 等平台的模组请求。「游戏内容下载源」用于游戏和加载器。若 TaCZ 仍慢，可用浏览器打开下方的指定版本页面，对比 Wi-Fi 和移动网络。</span><span class="text-en" lang="en">In <strong>Zalith 2.8.2</strong>, find the resource platform download source in Settings, prefer mirrors and retry. This setting applies to add-ons from platforms such as CurseForge. The game content download source applies to the game and loader. If TaCZ is still slow, open the pinned release below in your browser and compare Wi-Fi with mobile data.</span></li>
+                </ul>
+                <p class="article-wide"><span class="text-zh">12 月 3 日核查时，这个约 65 MiB 的 TaCZ 文件经官方入口和 MCIM 都跳转到同一个 CurseForge CDN。切换后仍慢时，可用下方的指定版本页面单独下载。如果实例已经安装，退出游戏，把缺少的文件放入该实例的 mods 目录再启动。反馈时附启动器版本、文件名和下载域名，并注明是持续缓慢、超时还是返回 403。</span><span class="text-en" lang="en">On December 3, the official endpoint and MCIM both redirected this roughly 65 MiB TaCZ file to the same CurseForge CDN. If it’s still slow, you can download the pinned file separately below. If installation has finished, quit Minecraft and place the missing file in that instance’s mods folder. When reporting the issue, include the launcher version, filename, download host and whether it was slow, timed out or returned HTTP 403.</span></p>
+                <nav class="article-actions"><a class="action-link" href="https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/9623169"><span class="text-zh">TaCZ 指定版本</span><span class="text-en" lang="en">Pinned TaCZ release</span></a></nav>
+              </div>
+            </details>
             <details class="guide-disclosure" id="android-download-errors">
               <summary><span class="text-zh">NeoForge 下载超时或证书不匹配</span><span class="text-en" lang="en">NeoForge download times out or shows a certificate mismatch</span></summary>
               <div class="guide-disclosure-body">
@@ -392,7 +404,7 @@
               </div>
             </details>
             <details class="guide-disclosure" id="dh-android-title">
-              <summary><span class="text-zh">进服或传送后闪退，临时关闭 DH 绘制</span><span class="text-en" lang="en">Crashes after joining or teleporting with DH rendering on</span></summary>
+              <summary><span class="text-zh">临时关闭 DH 远景绘制</span><span class="text-en" lang="en">Temporarily disable DH rendering</span></summary>
               <div class="guide-disclosure-body">
             <p class="article-wide"><span class="text-zh">电脑和安卓都可以先关闭 DH 绘制，再用原来的渲染器进同一条线路试一次。远景缓存、原版视距内的地形和 Xaero 大地图都可保留。仍然闪退时，附上 <code>logs/latest.log</code> 及有的话 <code>hs_err_pid*.log</code>。</span><span class="text-en" lang="en">On desktop and Android, try disabling DH rendering, then rejoin the same route with the same renderer. Keep your distant terrain cache. Terrain within Minecraft’s normal view distance and the Xaero world map remain available. If it still crashes, include <code>logs/latest.log</code> and <code>hs_err_pid*.log</code> if present.</span></p>
                 <ol class="article-wide">
@@ -400,8 +412,28 @@
                   <li><span class="text-zh">把 <strong>Enable Rendering</strong> 切到 <strong>False</strong>，点 <strong>Done</strong> 保存后再进服。</span><span class="text-en" lang="en">Set <strong>Enable Rendering</strong> to <strong>False</strong>, select <strong>Done</strong>, then reconnect.</span></li>
                 </ol>
                 <p class="article-wide"><span class="text-zh">如果打不开设置，先完全退出游戏。在当前实例的 <code>config/<wbr>DistantHorizons.toml</code> 中找到 <code>[client.<wbr>advanced.<wbr>debugging]</code>，将该段已有的设置改为 <code>rendererMode = "DISABLED"</code>，保存后再启动。</span><span class="text-en" lang="en">If you can’t open the settings, quit Minecraft completely. In the current instance’s <code>config/<wbr>DistantHorizons.toml</code>, find <code>[client.<wbr>advanced.<wbr>debugging]</code>, change the existing setting to <code>rendererMode = "DISABLED"</code>, save, then relaunch.</span></p>
-                <p class="article-wide"><span class="text-zh">要恢复远景，把 <strong>Enable Rendering</strong> 切回 <strong>True</strong> 并保存，或退出游戏后将 <code>rendererMode</code> 改回 <code>"DEFAULT"</code>。已有地图和远景缓存可继续保留。</span><span class="text-en" lang="en">To restore distant terrain, set <strong>Enable Rendering</strong> back to <strong>True</strong> and save, or quit the game and change <code>rendererMode</code> back to <code>"DEFAULT"</code>. Keep your existing map and terrain caches.</span></p>
+                <p class="article-wide"><span class="text-zh">这个开关控制画面。DH 仍可能接收服务端数据。要恢复远景，撤回刚才改过的设置。游戏内把 <strong>Enable Rendering</strong> 切回 <strong>True</strong>，或退出游戏后把改过的 <code>rendererMode</code> 恢复为原值，通常为 <code>"DEFAULT"</code>。已有地图和远景缓存可以继续使用。</span><span class="text-en" lang="en">This controls what DH draws. DH can still receive terrain data from the server. To restore rendering, undo the setting you changed. Set <strong>Enable Rendering</strong> back to <strong>True</strong>, or quit Minecraft and restore the previous <code>rendererMode</code> value, usually <code>"DEFAULT"</code>. Existing map and terrain caches can be reused.</span></p>
                 <nav class="article-actions"><a class="action-link" href="help/asking-for-help.html#android-crash-report"><span class="text-zh">查找安卓日志并反馈</span><span class="text-en" lang="en">Find and share Android logs</span></a></nav>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="pause-mapsyncer">
+              <summary><span class="text-zh">临时暂停 MapSyncer 地图下载</span><span class="text-en" lang="en">Temporarily pause MapSyncer downloads</span></summary>
+              <div class="guide-disclosure-body">
+                <ol class="article-wide">
+                  <li><span class="text-zh">进服后按 <kbd>Esc</kbd>，打开「服务器地图下载」，点击「暂停」。等界面显示已暂停，再测试同一地段。</span><span class="text-en" lang="en">After joining, press <kbd>Esc</kbd> and open Server Map Download. Select Pause and wait for the paused status before testing the same area.</span></li>
+                  <li><span class="text-zh">已下载的地图、自己探索的地图和个人路标仍可用。需要恢复时，在同一界面点击「续传」，或者在当前位置重新选范围。</span><span class="text-en" lang="en">Downloaded maps, areas you explored and personal waypoints remain available. Select Resume on the same screen or choose a new area around your current position.</span></li>
+                </ol>
+                <p class="article-wide"><span class="text-zh">「刷新状态」用来查看进度。暂停状态会随账号保留，重连后仍可在界面续传。整合包的地图兼容功能依赖 MapSyncer，请保留模组文件，用暂停开关做排查。</span><span class="text-en" lang="en">Refresh Status shows progress. Your account keeps its paused state across reconnects. Resume from the download screen. The pack’s map integration depends on MapSyncer, so keep it installed and use the pause control for troubleshooting.</span></p>
+                <figure class="media-frame article-media">
+                  <img src="assets/help/20261130/map-paused.webp" alt="游戏内服务器地图下载界面的暂停状态" data-alt-zh="游戏内服务器地图下载界面的暂停状态" data-alt-en="Server Map Download screen with downloads paused" width="854" height="480" loading="lazy" decoding="async">
+                </figure>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="automatic-map-download">
+              <summary><span class="text-zh">地图会自动更新吗？默认下载多大？</span><span class="text-en" lang="en">Do maps update automatically? What is the default area?</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">首次使用且未改范围时，服务端默认以你当前所在的地图区域为中心，取周围一圈，共 3 × 3 个区域。每个区域为 512 × 512 方块。已保存的范围和暂停状态会在换线后继续生效。</span><span class="text-en" lang="en">The default is a 3 × 3 square centered on the map region you are in, with one region on each side. Each region covers 512 × 512 blocks. Your selected area and pause state carry across routes.</span></p>
+                <p class="article-wide"><span class="text-zh">新实例默认开启自动同步。附近模式或自选半径不超过 1 个区域，会在服务端发布附近改动后自动下载。全服、当前维度和更大的自选范围由玩家手动发起。换线后若大范围任务停了，打开「服务器地图下载」点「续传」，已下载的区域可以复用。</span><span class="text-en" lang="en">Auto-sync is enabled by default in a new instance. Nearby and custom radii of at most one region download nearby changes after the server publishes them. Start whole-server, current-dimension and larger custom downloads manually. If a large download stops after changing routes, select Resume in Server Map Download to reuse completed regions.</span></p>
               </div>
             </details>
           </div>
