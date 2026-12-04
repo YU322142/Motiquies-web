@@ -375,6 +375,13 @@
             <p class="article-wide"><span class="text-zh">如果找不到开关，退出 Zalith 后，在当前实例的 <code>ZalithLauncher/<wbr>version.config</code> 中把 <code>sfpewPluginLayer</code> 设为 <code>&quot;DISABLE&quot;</code>，保留其它字段，再启动。启动日志的 <code>OpenGL library</code> 应指向 Krypton 的 <code>libng_gl4es.so</code>。若仍显示 <code>libSimpleFPEWrapper.so</code>，请复查实例设置。</span><span class="text-en" lang="en">If you cannot find the setting, exit Zalith and set <code>sfpewPluginLayer</code> to <code>&quot;DISABLE&quot;</code> in the instance’s <code>ZalithLauncher/<wbr>version.config</code>. Leave the other fields as they are and relaunch. The log’s <code>OpenGL library</code> entry should point to Krypton’s <code>libng_gl4es.so</code>. If it still shows <code>libSimpleFPEWrapper.so</code>, check the instance setting again.</span></p>
               </div>
             </details>
+            <details class="guide-disclosure" id="android-heap-memory">
+              <summary><span class="text-zh">启动时 Java 堆内存不足</span><span class="text-en" lang="en">Java runs out of heap memory at launch</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">日志里的 <code>OutOfMemoryError: Java heap space</code> 表示 Java 堆用完了。一次真机反馈里，游戏只分到 <code>-Xmx2048M</code>，加载资源后退出。<code>-Xmx</code> 后面的数值是启动器实际传给游戏的堆上限。</span><span class="text-en" lang="en"><code>OutOfMemoryError: Java heap space</code> means the Java heap ran out of room. In one report from a physical phone, the game was limited to <code>-Xmx2048M</code> and closed after loading resources. The value after <code>-Xmx</code> is the heap limit the launcher passed to the game.</span></p>
+                <p class="article-wide"><span class="text-zh">按<a href="help/launcher-import.html#android-memory">安卓教程调整内存</a>后重新启动。滑块置灰时，勾选右侧开关以覆盖全局值。若新日志仍显示 <code>-Xmx2048M</code>，核对改的是这次启动的实例。内存已经调高仍出现同样的错误时，请反馈完整日志，并附上设备实际运行内存和所设数值。</span><span class="text-en" lang="en">Follow the <a href="help/launcher-import.html#android-memory">Android memory setup steps</a> and relaunch. If the slider is greyed out, check the box on the right to override the global value. If the new log still shows <code>-Xmx2048M</code>, check that you edited the instance you launched. If the error persists at a higher allocation, share the complete log, your device’s physical RAM and the configured value.</span></p>
+              </div>
+            </details>
             <details class="guide-disclosure" id="android-fatal-signal">
               <summary><span class="text-zh">启动游戏或进服时闪退</span><span class="text-en" lang="en">Minecraft crashes at launch or when joining</span></summary>
               <div class="guide-disclosure-body">
@@ -384,7 +391,7 @@
               </div>
             </details>
             <details class="guide-disclosure" id="android-patches">
-              <summary><span class="text-zh">内存吃紧或查看内置兼容模组</span><span class="text-en" lang="en">Memory pressure or checking bundled compatibility mods</span></summary>
+              <summary><span class="text-zh">低内存模式和内置兼容模组</span><span class="text-en" lang="en">Low-memory mode and bundled compatibility mods</span></summary>
               <div class="guide-disclosure-body">
             <p class="article-wide"><span class="text-zh">整合包已包含安卓兼容模组、DH 原生库和 Sable Rapier 加载支持。Java 最大内存不超过 3584 MiB 时，WorldEdit 索引按需建立，DH 暂停主动预生成单人远景。已有远景缓存和联机远景同步仍可使用。</span><span class="text-en" lang="en">The pack includes the Android compatibility mod, DH native libraries and Sable Rapier loading support. With a Java heap of 3,584 MiB or less, WorldEdit indexes on demand and DH pauses proactive terrain generation in single-player. Existing DH caches and multiplayer terrain sync remain available.</span></p>
               </div>
