@@ -97,7 +97,7 @@
         <div class="help-topic-grid" aria-label="帮助条目 / Help topics" data-help-list>
           <article class="help-topic-card" data-help-card data-search="安装 首次 3.4.0-Beta1 HMCL PCL CurseForge 安卓 手机 Android Zalith Pojav Java Internal-21 渲染器 Krypton QA2 SFPEW 证书 DNS 超时 installation"><h3><span class="text-zh">第一次安装</span><span class="text-en" lang="en">First installation</span></h3><p><span class="text-zh">电脑用 HMCL 或 PCL2。安卓先安装 Zalith 和渲染器 APK，再导入同一份 3.4.0-Beta1 标准 ZIP。</span><span class="text-en" lang="en">Use HMCL or PCL2 on a PC. On Android, install Zalith and the renderer APK first, then import the same 3.4.0-Beta1 standard ZIP.</span></p><a class="action-link" href="help/launcher-import.html"><span class="text-zh">电脑安装</span><span class="text-en" lang="en">Desktop installation</span></a><a class="action-link" href="help/launcher-import.html#android-downloads"><span class="text-zh">安卓安装</span><span class="text-en" lang="en">Android installation</span></a></article>
 
-          <article class="help-topic-card" data-help-card data-search="常见问题 解答 排查 入服 白名单 账号 未绑定 绑定 验证码 机器人 注册 登录 QQ Discord MineAstr 下载 慢 镜像 安装 HMCL ZL2 TaCZ NeoForge 超时 证书 DNS 安卓 Zalith Pojav 启动 闪退 Krypton SFPEW Sable 地图 暂停 自动同步 MapSyncer 远景 DH FAQ troubleshooting binding link verification code login register certificate mismatch timeout slow mirror crash maps pause distant horizons">
+          <article class="help-topic-card" data-help-card data-search="常见问题 解答 排查 入服 白名单 账号 未绑定 绑定 验证码 机器人 注册 登录 QQ Discord MineAstr 下载 慢 镜像 安装 HMCL ZL2 TaCZ NeoForge 超时 证书 DNS 安卓 Zalith Pojav 启动 闪退 Krypton SFPEW Sable 分辨率 帧率 探针 卡顿 地图 暂停 自动同步 MapSyncer 远景 DH FAQ troubleshooting binding link verification code login register certificate mismatch timeout slow mirror crash maps pause distant horizons">
             <h3><span class="text-zh">常见问题解答</span><span class="text-en" lang="en">Common questions</span></h3>
             <p><span class="text-zh">查看入服绑定流程图，按症状排查下载失败、安卓闪退和远景空白。</span><span class="text-en" lang="en">See where to link your account and find fixes for failed downloads, Android crashes and missing distant terrain.</span></p>
             <a class="action-link" href="server-help.html?article=common-questions"><span class="text-zh">查看问题解答</span><span class="text-en" lang="en">Read common questions</span></a>
@@ -267,7 +267,7 @@
           <nav class="article-actions" aria-label="常见问题目录 / FAQ topics">
             <a class="action-link" href="server-help.html?article=common-questions#binding"><span class="text-zh">绑定与登录</span><span class="text-en" lang="en">Linking and login</span></a>
             <a class="action-link" href="server-help.html?article=common-questions#install"><span class="text-zh">下载与安装</span><span class="text-en" lang="en">Downloads and installation</span></a>
-            <a class="action-link" href="server-help.html?article=common-questions#android"><span class="text-zh">安卓启动</span><span class="text-en" lang="en">Android launch</span></a>
+            <a class="action-link" href="server-help.html?article=common-questions#android"><span class="text-zh">安卓启动与性能</span><span class="text-en" lang="en">Android launch and performance</span></a>
             <a class="action-link" href="server-help.html?article=common-questions#maps"><span class="text-zh">地图与远景</span><span class="text-en" lang="en">Maps and distant terrain</span></a>
           </nav>
         </div>
@@ -288,6 +288,7 @@
             <li>
               <span class="auth-screen"><span class="text-zh">QQ 正式群聊或 Discord 的 <code>#bot-calls</code></span><span class="text-en" lang="en">Official QQ server group chat or Discord <code>#bot-calls</code></span></span>
               <h3><span class="text-zh">绑定群账号</span><span class="text-en" lang="en">Link your community account</span></h3>
+              <p><span class="text-zh">从 QQ 入群时，先在门户群填写问卷，确认同意服务器规则后进入正式群。Minecraft 游玩信息选填。</span><span class="text-en" lang="en">If you join through QQ, complete the portal group’s questionnaire and confirm that you agree to the server rules to enter the official group. Questions about your Minecraft play are optional.</span></p>
               <p><span class="text-zh">连接后如果断开画面给了绑定验证码，按置顶公告把 <code>/mc bind &lt;验证码&gt;</code> 发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code> 频道，等待机器人回复。</span><span class="text-en" lang="en">If the disconnect screen gives you a verification code, follow the pinned notice and send <code>/mc bind &lt;code&gt;</code> in the official QQ server group chat or the <code>#bot-calls</code> channel on Discord. Wait for the bot’s reply.</span></p>
               <p><span class="text-zh">如果公告要求用玩家名绑定，则发送 <code>/mc bind &lt;玩家名&gt;</code>。收到绑定成功回复并核对玩家名后，再连接。</span><span class="text-en" lang="en">If the pinned notice calls for linking by name, send <code>/mc bind &lt;player name&gt;</code>. Check the name in the bot’s confirmation, then reconnect.</span></p>
             </li>
@@ -365,7 +366,7 @@
       <section class="content-section article-content section-tone-muted" id="android" aria-labelledby="android-title">
         <div class="content-inner article-inner">
           <div class="content-header">
-            <h2 class="content-title" id="android-title"><span class="text-zh">安卓启动</span><span class="text-en" lang="en">Android launch</span></h2>
+            <h2 class="content-title" id="android-title"><span class="text-zh">安卓启动与性能</span><span class="text-en" lang="en">Android launch and performance</span></h2>
           </div>
           <div class="guide-disclosures">
             <details class="guide-disclosure" id="android-sfpew-setting">
@@ -373,6 +374,7 @@
               <div class="guide-disclosure-body">
             <p class="article-wide"><span class="text-zh">渲染器列表没有 1.0 时，先确认 APK 已在手机系统里安装，再完全退出 Zalith 并重新打开。</span><span class="text-en" lang="en">If 1.0 is missing from the renderer list, check that Android installed the APK, then close and reopen Zalith.</span></p>
             <p class="article-wide"><span class="text-zh">如果找不到开关，退出 Zalith 后，在当前实例的 <code>ZalithLauncher/<wbr>version.config</code> 中把 <code>sfpewPluginLayer</code> 设为 <code>&quot;DISABLE&quot;</code>，保留其它字段，再启动。启动日志的 <code>OpenGL library</code> 应指向 Krypton 的 <code>libng_gl4es.so</code>。若仍显示 <code>libSimpleFPEWrapper.so</code>，请复查实例设置。</span><span class="text-en" lang="en">If you cannot find the setting, exit Zalith and set <code>sfpewPluginLayer</code> to <code>&quot;DISABLE&quot;</code> in the instance’s <code>ZalithLauncher/<wbr>version.config</code>. Leave the other fields as they are and relaunch. The log’s <code>OpenGL library</code> entry should point to Krypton’s <code>libng_gl4es.so</code>. If it still shows <code>libSimpleFPEWrapper.so</code>, check the instance setting again.</span></p>
+                <p class="article-wide"><span class="text-zh">旧版 0.4.5 QA2 与关闭 SFPEW 的组合已在一台真机运行稳定。首次运行正常后，可分别打开 DH 绘制和光影观察效果。不同机型与图形设置的表现可能不同。</span><span class="text-en" lang="en">A player reported stable operation on one phone using 0.4.5 QA2 with SFPEW disabled. Once Minecraft runs reliably, test DH rendering and shaders one at a time. Results can vary by device and graphics settings.</span></p>
               </div>
             </details>
             <details class="guide-disclosure" id="android-heap-memory">
@@ -401,6 +403,19 @@
               <summary><span class="text-zh">低内存模式和内置兼容模组</span><span class="text-en" lang="en">Low-memory mode and bundled compatibility mods</span></summary>
               <div class="guide-disclosure-body">
             <p class="article-wide"><span class="text-zh">整合包已包含安卓兼容模组、DH 原生库和 Sable Rapier 加载支持。Java 最大内存不超过 3584 MiB 时，WorldEdit 索引按需建立，DH 暂停主动预生成单人远景。已有远景缓存和联机远景同步仍可使用。</span><span class="text-en" lang="en">The pack includes the Android compatibility mod, DH native libraries and Sable Rapier loading support. With a Java heap of 3,584 MiB or less, WorldEdit indexes on demand and DH pauses proactive terrain generation in single-player. Existing DH caches and multiplayer terrain sync remain available.</span></p>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="android-resolution">
+              <summary><span class="text-zh">手机卡顿时怎样降低渲染分辨率</span><span class="text-en" lang="en">How do I lower the render resolution on Android?</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh">先退出游戏，打开 Zalith 首页右上角的齿轮，进入「设置 → 渲染设置」，将「分辨率规则」设为「百分比」，把「游戏窗口分辨率」调到 <strong>60%</strong>，再启动游戏。这个选项对 Zalith 的所有游戏实例生效。60% 会将画面宽、高分别缩到约六成，画面会变软，帧率改善程度取决于设备。想恢复画质时，在同一处调回原值。</span><span class="text-en" lang="en">Close Minecraft, tap the settings gear in Zalith, and open Settings → Renderer settings. Set the resolution rule to Percentage and the game window resolution to <strong>60%</strong>, then relaunch the game. This setting applies to every Zalith instance. It scales both dimensions to about 60%, so the picture will look softer and the frame-rate improvement depends on your device. Restore your previous value in the same place to regain image sharpness.</span></p>
+              </div>
+            </details>
+            <details class="guide-disclosure" id="android-fps-probe">
+              <summary><span class="text-zh">怎样开启帧率探针并找到报告</span><span class="text-en" lang="en">How do I enable the frame-rate probe and find its report?</span></summary>
+              <div class="guide-disclosure-body">
+                <p class="article-wide"><span class="text-zh"><strong>帧率探针默认关闭。</strong> 需要排查卡顿时，先退出游戏，将管理组提供的 <code>motiquies-mobile-performance-qa-0.1.0.jar</code> 放到实际使用的 Motiquies 实例的 <code>mods</code> 目录。在 Zalith 的「版本配置 → JVM 启动参数」追加 <code>-Dmotiquies.mobilePerfProbe=true</code>，再启动游戏。</span><span class="text-en" lang="en"><strong>The frame-rate probe is off by default.</strong> To diagnose stutter, close Minecraft and place <code>motiquies-mobile-performance-qa-0.1.0.jar</code> from the Motiquies team in your active Motiquies instance's <code>mods</code> folder. In Zalith, open Version configuration → JVM arguments, append <code>-Dmotiquies.mobilePerfProbe=true</code>, and relaunch.</span></p>
+                <p class="article-wide"><span class="text-zh">进入经常卡顿的位置，保持游戏在前台约 50 秒，避开会暂停游戏的菜单。探针会把报告写到该实例的 <code>logs/motiquies-mobile-perf-*.txt</code>，游戏里不会弹出面板。采样结束后，把这份文件交给管理组。下次启动前删掉追加的 JVM 参数即可关闭探针。</span><span class="text-en" lang="en">Go to the spot where stutter occurs and keep Minecraft in the foreground for about 50 seconds without opening a menu that pauses the game. The probe writes its report to <code>logs/motiquies-mobile-perf-*.txt</code> inside the instance. It displays no overlay. Send the file to the Motiquies team, then remove the JVM argument before your next launch to turn off the probe.</span></p>
               </div>
             </details>
             <details class="guide-disclosure" id="android-sable">
