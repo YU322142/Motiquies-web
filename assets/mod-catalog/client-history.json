@@ -39773,6 +39773,3881 @@
           "metadata": "neoforge.mods.toml"
         }
       ]
+    },
+    {
+      "id": "3.4.0-RC1",
+      "date": "2026-12-11",
+      "status": "release_candidate",
+      "archive": "Motiquies-3.4.0-RC1-CurseForge.zip",
+      "archiveSha256": "4177038f95176165fdd679f7e03704c6e1f3cd25c4b609db90d5c5ff2abe023e",
+      "archiveBytes": 735678182,
+      "jarCount": 297,
+      "duplicateModIds": {},
+      "mods": [
+        {
+          "file": "[Reese的钠视频界面] reeses-sodium-options-neoforge-2.2.3+mc1.21.1.jar",
+          "sha256": "25812f308a87c04686de6ac9f24a8073101f81864f0eb9abf348f95d73a6629e",
+          "origin": "override",
+          "id": "reeses_sodium_options",
+          "modIds": [
+            "reeses_sodium_options"
+          ],
+          "name": "Reese's Sodium Options",
+          "version": "2.2.3+mc1.21.1",
+          "authors": "FlashyReese",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[信雅互联] connector-2.0.0-beta.17+1.21.1-full.jar",
+          "sha256": "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0",
+          "origin": "override",
+          "id": "connector",
+          "modIds": [
+            "connector"
+          ],
+          "name": "Sinytra Connector",
+          "version": "2.0.0-beta.17+1.21.1",
+          "authors": "Su5eD",
+          "metadata": "META-INF/jarjar/org.sinytra.connector-2.0.0-beta.17+1.21.1-mod.jar!/neoforge.mods.toml"
+        },
+        {
+          "file": "[放置专家] ProPlacer-v21.1.1-1.21.1-NeoForge.jar",
+          "sha256": "20ee2f85ca16c7eacca35ff2226fd670c01f5e285c8dd6d304eea5a9bba0c6ac",
+          "origin": "override",
+          "id": "proplacer",
+          "modIds": [
+            "proplacer"
+          ],
+          "name": "Pro Placer",
+          "version": "21.1.1",
+          "authors": "Fuzs",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[更好的延迟显示] BetterPingDisplay-1.21.1-1.1.jar",
+          "sha256": "f8388de4831ca70f3e94d98d4655278b514f8589234fa92df0d6b2ff1dff321b",
+          "origin": "override",
+          "id": "betterpingdisplay",
+          "modIds": [
+            "betterpingdisplay"
+          ],
+          "name": "Better Ping Display",
+          "version": "1.1",
+          "authors": "Quintinity",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[机械动力：创意传动] create_connected-1.3.3-mc1.21.1.jar",
+          "sha256": "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f",
+          "origin": "override",
+          "id": "create_connected",
+          "modIds": [
+            "create_connected"
+          ],
+          "name": "Create: Connected",
+          "version": "1.3.3-mc1.21.1",
+          "authors": "Lysine",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[机械动力：柴油动力] createdieselgenerators-1.21.1-1.3.12.jar",
+          "sha256": "becdacb4eabdee5846e9821fd6de50fd31698816151ce1e0ab23818136bcec73",
+          "origin": "override",
+          "id": "createdieselgenerators",
+          "modIds": [
+            "createdieselgenerators"
+          ],
+          "name": "Create Diesel Generators",
+          "version": "1.21.1-1.3.12",
+          "authors": "George VI",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[机械动力：附魔工业] create-enchantment-industry-2.4.2.jar",
+          "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef",
+          "origin": "override",
+          "id": "create_enchantment_industry",
+          "modIds": [
+            "create_enchantment_industry"
+          ],
+          "name": "Create: Enchantment Industry",
+          "version": "2.4.2",
+          "authors": "DragonsPlus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[现代化 UI] ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+          "sha256": "258623778012daad6fdd8793add3324b970df62a07c477697c43fe85deef1db6",
+          "origin": "override",
+          "id": "modernui",
+          "modIds": [
+            "modernui"
+          ],
+          "name": "Modern UI",
+          "version": "3.13.0.1",
+          "authors": "BloCamLimb",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "[钠] sodium-neoforge-0.8.13-beta.2+mc1.21.1.jar",
+          "sha256": "72eb00f2a0bd9d21e9b7b0e4abc8f4a399287fc0ce5dced75968a3e2461e8919",
+          "origin": "override",
+          "id": "sodium",
+          "modIds": [
+            "sodium"
+          ],
+          "name": "Sodium",
+          "version": "0.8.13-beta.2+mc1.21.1",
+          "authors": "JellySquid (jellysquid3), IMS212",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
+          "sha256": "ae0ec0a574d4ebd0644b37913c65a6f92ea20a0fe7e3d3799fd872cfe01a278a",
+          "origin": "override",
+          "id": "advancednetherite",
+          "modIds": [
+            "advancednetherite"
+          ],
+          "name": "Advanced Netherite",
+          "version": "2.3.1",
+          "authors": "Autovw",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "aeroworks-1.2.11.jar",
+          "sha256": "198fdccc4f745455fa45f29c3cf594f0cdadbf64223eb01d792a3e894c806e78",
+          "origin": "override",
+          "id": "aeroworks",
+          "modIds": [
+            "aeroworks"
+          ],
+          "name": "Create: Aeroworks",
+          "version": "1.2.11",
+          "authors": "mred231",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "alloy_smelter-neoforge-1.21.1-1.1.2.jar",
+          "sha256": "12e024f0886647c37a0102ab766bc6028c1e05010221c3f8293e609420521542",
+          "origin": "override",
+          "id": "alloy_smelter",
+          "modIds": [
+            "alloy_smelter"
+          ],
+          "name": "Alloy Smelter",
+          "version": "1.1.2",
+          "authors": "TheFogIOF",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "AlwaysEat-neoforge-1.0.0.jar",
+          "sha256": "ed6b9bfedaddb5c15c592a83af9a4c76815d94fd70718718be1722a34e5f93ed",
+          "origin": "override",
+          "id": "always_eat",
+          "modIds": [
+            "always_eat"
+          ],
+          "name": "Always Eat",
+          "version": "1.0.0",
+          "authors": "ENC_Euphony",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ApothicAttributes-1.21.1-2.9.1.jar",
+          "sha256": "6e3dd73d01c1784f4d1293126e3020470887456cd0d246a4c44a0fc1a244e381",
+          "origin": "override",
+          "id": "apothic_attributes",
+          "modIds": [
+            "apothic_attributes"
+          ],
+          "name": "Apothic Attributes",
+          "version": "2.9.1",
+          "authors": "Shadows_of_Fire",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "appleskin-neoforge-mc1.21-3.0.9.jar",
+          "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+          "origin": "override",
+          "id": "appleskin",
+          "modIds": [
+            "appleskin"
+          ],
+          "name": "AppleSkin",
+          "version": "3.0.9+mc1.21",
+          "authors": "squeek",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "architectury-13.0.11-neoforge.jar",
+          "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+          "origin": "override",
+          "id": "architectury",
+          "modIds": [
+            "architectury"
+          ],
+          "name": "Architectury",
+          "version": "13.0.11",
+          "authors": "shedaniel",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "armoreddoggo-neoforge-1.21-0.3.0.jar",
+          "sha256": "94f5084727b71ad1ebc649e5c85cf10a41522d2c5a1b7a97a6270f50ab78c3c4",
+          "origin": "override",
+          "id": "armoreddoggo",
+          "modIds": [
+            "armoreddoggo"
+          ],
+          "name": "Armored Doggo",
+          "version": "0.2.0",
+          "authors": "Poulpinou",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "armoroftheages-neoforge-1.21.1-1.5.10.jar",
+          "sha256": "0435f7cb0d07f6ed12d4b808163dd253541ec8e209a07001c43a1ee461cd7ad6",
+          "origin": "override",
+          "id": "armoroftheages",
+          "modIds": [
+            "armoroftheages"
+          ],
+          "name": "Armor of the Ages",
+          "version": "1.5.10",
+          "authors": "Poulpinou & TheGoldenWorld",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "atlas_api-1.21.1-1.2.0.jar",
+          "sha256": "42f213c8fc8db43e307dd5b0b726acb2b044548258bcac6c3f666a953688cc64",
+          "origin": "override",
+          "id": "atlas_api",
+          "modIds": [
+            "atlas_api"
+          ],
+          "name": "Atlas API",
+          "version": "1.21.1-1.2.0",
+          "authors": "Iron431",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "attributefix-neoforge-1.21.1-21.1.3.jar",
+          "sha256": "b2b20f3d44e824071284c14de3f4d3323d420e1c450040b339a5c37d2c382ad4",
+          "origin": "override",
+          "id": "attributefix",
+          "modIds": [
+            "attributefix"
+          ],
+          "name": "AttributeFix",
+          "version": "21.1.3",
+          "authors": "Darkhax",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "azimuth-1.4.6.jar",
+          "sha256": "e99dbd153ad764503e7b550ba6db0c0e1dff53e772a7f850f2f084ef3945f8f1",
+          "origin": "override",
+          "id": "azimuth",
+          "modIds": [
+            "azimuth"
+          ],
+          "name": "Azimuth",
+          "version": "1.4.6",
+          "authors": "Cake",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "backport-1.5-cat-serializer-fix.1.jar",
+          "sha256": "34291af9d81b6aee0780f5f511b2a9594664f36906aed40687df1c7009e68b1d",
+          "origin": "override",
+          "id": "backport",
+          "modIds": [
+            "backport"
+          ],
+          "name": "Content Backport",
+          "version": "1.5",
+          "authors": "juanmuscaria",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "balm-neoforge-1.21.1-21.0.54.jar",
+          "sha256": "6366aa26cf338393fdeb6d52b8e6d22b5f61975989ea6ea391c76c51273be696",
+          "origin": "override",
+          "id": "balm",
+          "modIds": [
+            "balm"
+          ],
+          "name": "Balm",
+          "version": "21.0.54",
+          "authors": "BlayTheNinth",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "barbequesdelight-1.3.0.jar",
+          "sha256": "fce559ad8c0964cf4e3bfd9fc03fc2ab87bebc31e446968c87d3876a86f23f7e",
+          "origin": "override",
+          "id": "barbequesdelight",
+          "modIds": [
+            "barbequesdelight"
+          ],
+          "name": "Barbeque's Delight",
+          "version": "1.3.0",
+          "authors": "lcy0x1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "barched-neoforge-0.0.12-migration.1-asm.jar",
+          "sha256": "cd93249fa802559886be89f359e69daef1f38919f4b376b88ba1e2ce78f1bd4b",
+          "origin": "override",
+          "id": "barched",
+          "modIds": [
+            "barched"
+          ],
+          "name": "Barched",
+          "version": "0.0.12",
+          "authors": "zzik2",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "baubley-heart-canisters-1.21.1-1.2.3.jar",
+          "sha256": "34c3aabb612531bf58c92d10528c65ead96d55de532454f39152cb784e03000c",
+          "origin": "override",
+          "id": "bhc",
+          "modIds": [
+            "bhc"
+          ],
+          "name": "Baubley Heart Canisters",
+          "version": "1.21.1-1.2.3",
+          "authors": "Traverse_Joe",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+          "sha256": "60b548bef04a2f0e1da686ee9035c2e3d4ed0459a17d7a4836fc26af6de6b60e",
+          "origin": "override",
+          "id": "betteradvancements",
+          "modIds": [
+            "betteradvancements"
+          ],
+          "name": "Better Advancements",
+          "version": "0.4.3.21",
+          "authors": "way2muchnoise",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "biggerbetterendcities-1.21.1-1.0.0.jar",
+          "sha256": "6ee234e4f0d69a98b81cad75ae0b87ea1344a73e644a39ca95f26d9e5f16e8d7",
+          "origin": "override",
+          "id": "biggerbetterendcities",
+          "modIds": [
+            "biggerbetterendcities"
+          ],
+          "name": "BiggerBetterEndCities",
+          "version": "1.21.1-1.0.0",
+          "authors": "TheArchitects",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "biomespy-neoforge-1.21.1-1.3.3.jar",
+          "sha256": "5cdf106229e3d6b368b80fcfb1048bc632565e5f94f21d08f5ce713992b27648",
+          "origin": "override",
+          "id": "biomespy",
+          "modIds": [
+            "biomespy"
+          ],
+          "name": "BiomeSpy",
+          "version": "1.3.3",
+          "authors": "MoePus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "bits_n_bobs-2.2.7.jar",
+          "sha256": "bf1ad4920dfca8f9470af9a3a0f941a89362e8210ae4e2f4eb58a47126db1de5",
+          "origin": "override",
+          "id": "bits_n_bobs",
+          "modIds": [
+            "bits_n_bobs"
+          ],
+          "name": "Create Bits 'n' Bobs",
+          "version": "2.2.7",
+          "authors": "Cake, Kipti, NormalGuy, Astral, Spydnel",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "bookshelf-neoforge-1.21.1-21.1.67.jar",
+          "sha256": "933c016d71e19533dd2d0215717090f047251471fe2d11f61fdcec0b39bc28d8",
+          "origin": "override",
+          "id": "bookshelf",
+          "modIds": [
+            "bookshelf"
+          ],
+          "name": "Bookshelf",
+          "version": "21.1.67",
+          "authors": "Darkhax",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+          "sha256": "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971",
+          "origin": "override",
+          "id": "brewinandchewin",
+          "modIds": [
+            "brewinandchewin"
+          ],
+          "name": "Brewin' And Chewin'",
+          "version": "4.5.0",
+          "authors": "Probleyes, Umpaz, MerchantCalico",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar",
+          "sha256": "67fe384ae84f947e999a02ebde5f5e7de3a632803304a625beee9c4268509a76",
+          "origin": "override",
+          "id": "c2me",
+          "modIds": [
+            "c2me"
+          ],
+          "name": "Concurrent Chunk Management Engine",
+          "version": "0.4.0-alpha.0.120+1.21.1",
+          "authors": "RelativityMC, ishland",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "c6c-1.2.7.0-motiquies-menu-candidate.3.jar",
+          "sha256": "7bd2bd2cfa41a00835b6bf64312fd9fb697f7de127f11312bfaf893762b0750a",
+          "origin": "override",
+          "id": "c6c",
+          "modIds": [
+            "c6c"
+          ],
+          "name": "C6C",
+          "version": "1.2.7.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "carryon-neoforge-1.21.1-2.2.2.11.jar",
+          "sha256": "b18c734fb574c05c78dd33c4cd4c152e55efc8aecc0b6de876cc21be3c147f7f",
+          "origin": "override",
+          "id": "carryon",
+          "modIds": [
+            "carryon"
+          ],
+          "name": "Carry On",
+          "version": "2.2.2",
+          "authors": "Tschipp, PurpliciousCow",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cc-tweaked-1.21.1-forge-1.120.0.jar",
+          "sha256": "81a903710d109d129c249c105695a96f4bad5e0acf7068920fb191ba791c14ce",
+          "origin": "override",
+          "id": "computercraft",
+          "modIds": [
+            "computercraft"
+          ],
+          "name": "CC: Tweaked",
+          "version": "1.120.0",
+          "authors": "Daniel Ratcliffe, Aaron Mills, SquidDev",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cc_sable-neoforge-1.3.4.jar",
+          "sha256": "7504abc1666a03e25ee2b8f99c352571b84edc5f85db24fa492d7b70d77adfeb",
+          "origin": "override",
+          "id": "cc_sable",
+          "modIds": [
+            "cc_sable"
+          ],
+          "name": "CC: Sable",
+          "version": "1.3.4",
+          "authors": "TechTastic",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cctweaked-startup-shutdown-guard-1.0.0+neoforge.1.21.1-equivalence.1.jar",
+          "sha256": "6744626e2b43643e9f28c9159fabd7a6a53cdcdeb83ae8252c266f7e987f84f7",
+          "origin": "override",
+          "id": "cctweaked_startup_guard",
+          "modIds": [
+            "cctweaked_startup_guard"
+          ],
+          "name": "CC Tweaked Startup and Shutdown Guard",
+          "version": "1.0.0+neoforge.1.21.1-equivalence.1",
+          "authors": "YU322142/Codex migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ChatImage-1.4.7+1.21.0+neoforge.jar",
+          "sha256": "baa65370bb0ae489a758e8fc85772181de0485ee76e044542a4d5b8f34357336",
+          "origin": "override",
+          "id": "chatimage",
+          "modIds": [
+            "chatimage"
+          ],
+          "name": "ChatImage",
+          "version": "1.4.7+1.21.0+neoforge",
+          "authors": "kitUIN",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "chefsdelight-1.0.5-neoforge-1.21.1.jar",
+          "sha256": "9fd7920a4cced00443c107c1ac05002b35543734c76e05ef1d1ebf5f17ce99c8",
+          "origin": "override",
+          "id": "chefsdelight",
+          "modIds": [
+            "chefsdelight"
+          ],
+          "name": "Chefs Delight",
+          "version": "1.0.5",
+          "authors": "Redstone Games",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
+          "sha256": "d0b0a80a241078f917afb96e53821d7c70c38faebaca9adee0c86a9a8cb482c1",
+          "origin": "override",
+          "id": "chloride",
+          "modIds": [
+            "chloride"
+          ],
+          "name": "Chloride",
+          "version": "1.8.1",
+          "authors": "SrRapero720",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "clientsort-neoforge-2.2.2+1.21.1.jar",
+          "sha256": "2844d0f7374ebfb0dd0782a675ef53311bb3cedacb1cf6258c35025eb809225f",
+          "origin": "override",
+          "id": "clientsort",
+          "modIds": [
+            "clientsort"
+          ],
+          "name": "ClientSort",
+          "version": "2.2.2+1.21.1",
+          "authors": "NotRyken",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cloth-config-15.0.140-neoforge.jar",
+          "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+          "origin": "override",
+          "id": "cloth_config",
+          "modIds": [
+            "cloth_config"
+          ],
+          "name": "Cloth Config v15 API",
+          "version": "15.0.140",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cmpackagecouriers-neoforge-2.3.0.jar",
+          "sha256": "9f9658c5e2036cd3862e263a7b4c625291cc1e0479650bd657db7595807094a0",
+          "origin": "override",
+          "id": "cmpackagecouriers",
+          "modIds": [
+            "cmpackagecouriers"
+          ],
+          "name": "Create More: Package Couriers",
+          "version": "2.3.0",
+          "authors": "Krei",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+          "sha256": "332a7f3df1274cabeae05e9361c41561c42a670787adc7e4b6795961b4721401",
+          "origin": "override",
+          "id": "colorfulhearts",
+          "modIds": [
+            "colorfulhearts"
+          ],
+          "name": "Colorful Hearts",
+          "version": "10.5.9",
+          "authors": "Terrails",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "colorwheel-neoforge-1.3.2+mc1.21.1.jar",
+          "sha256": "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f",
+          "origin": "override",
+          "id": "colorwheel",
+          "modIds": [
+            "colorwheel"
+          ],
+          "name": "Colorwheel",
+          "version": "1.3.2+mc1.21.1",
+          "authors": "djefrey",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar",
+          "sha256": "2285a5154739d2e9889d979e3bdf54104b56d7966dac8d43367305e5aaedcce8",
+          "origin": "override",
+          "id": "colorwheel_patcher",
+          "modIds": [
+            "colorwheel_patcher"
+          ],
+          "name": "Colorwheel Patcher",
+          "version": "1.0.5+mc1.21.1",
+          "authors": "djefrey",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "CombatNouveau-v21.1.1-1.21.1-NeoForge.jar",
+          "sha256": "3abe94698b5ac3323370adada82995020a57fabfd2d009c4882835fed95a2a4d",
+          "origin": "override",
+          "id": "combatnouveau",
+          "modIds": [
+            "combatnouveau"
+          ],
+          "name": "Combat Nouveau",
+          "version": "21.1.1",
+          "authors": "Fuzs",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "configured-neoforge-1.21.1-2.6.3.jar",
+          "sha256": "421ffd2604b5487cbdb284d1eb5d1cb8a7d28f3ff84d5b4bda25e0a579282a15",
+          "origin": "override",
+          "id": "configured",
+          "modIds": [
+            "configured"
+          ],
+          "name": "Configured",
+          "version": "2.6.3",
+          "authors": "MrCrayfish",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar",
+          "sha256": "48b97dada951826b4abf9b2dcab79c0e701bb2980c5bca4977bac7ca0c264ea7",
+          "origin": "override",
+          "id": "configureddefaults",
+          "modIds": [
+            "configureddefaults"
+          ],
+          "name": "Configured Defaults",
+          "version": "21.1.3",
+          "authors": "Fuzs",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "constructionwand-kots-1.21.1-2.16.9-toms-null-guard.1.jar",
+          "sha256": "7f6221825488dad9146bdb4ff1bc2b37bdcaf98917562c8603a92a474df78255",
+          "origin": "override",
+          "id": "constructionwand",
+          "modIds": [
+            "constructionwand"
+          ],
+          "name": "Construction Wand KOTS",
+          "version": "2.16.9",
+          "authors": "ThetaDev, Polaris_Light",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "continuity-3.0.0+1.21.neoforge.jar",
+          "sha256": "4cc0a4a09ae09c64bb567e42381652b700f9cade5067a75e83115662cc475f0a",
+          "origin": "override",
+          "id": "continuity",
+          "modIds": [
+            "continuity"
+          ],
+          "name": "Continuity",
+          "version": "3.0.0+1.21.neoforge",
+          "authors": "PepperCode1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Controlling-neoforge-1.21.1-19.0.5.jar",
+          "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+          "origin": "override",
+          "id": "controlling",
+          "modIds": [
+            "controlling"
+          ],
+          "name": "Controlling",
+          "version": "19.0.5",
+          "authors": "Jaredlll08",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "copycats-3.0.4+mc.1.21.1-neoforge.jar",
+          "sha256": "8480e2a62eaa625f75776831c1d8a9ef3d77d2d816fa2e67566c6ec25ba745d1",
+          "origin": "override",
+          "id": "copycats",
+          "modIds": [
+            "copycats"
+          ],
+          "name": "Create: Copycats+",
+          "version": "3.0.4+mc.1.21.1-neoforge",
+          "authors": "Lysine, Bennyboy1695, Redcat_XVIII",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+          "sha256": "6328049755735159c55f5918ac301cff53a8d8790c3fe63e32e7d8a0e37f123f",
+          "origin": "override",
+          "id": "cosmeticarmorreworked",
+          "modIds": [
+            "cosmeticarmorreworked"
+          ],
+          "name": "CosmeticArmorReworked",
+          "version": "1.21.1-v1-neoforge",
+          "authors": "zlainsama",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "cratedelight-25.09.22-1.21-neoforge.jar",
+          "sha256": "10ad1481e3613c92e942230c998a4bbfbd316ecfa5cfdce53f89113ce6d2784b",
+          "origin": "override",
+          "id": "cratedelight",
+          "modIds": [
+            "cratedelight"
+          ],
+          "name": "Crate Delight",
+          "version": "25.09.22-1.21-neoforge",
+          "authors": "Axperty",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-1.21.1-6.0.10.jar",
+          "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+          "origin": "override",
+          "id": "create",
+          "modIds": [
+            "create"
+          ],
+          "name": "Create",
+          "version": "6.0.10",
+          "authors": "simibubi",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-aeronautics-bundled-1.21.1-1.2.1.1.jar",
+          "sha256": "c49ef881581e91f42d8f6ad1a7e8967eb0d92a7d7551c483b5cd765be90648d7",
+          "origin": "override",
+          "id": "aeronautics_bundled",
+          "modIds": [
+            "aeronautics_bundled"
+          ],
+          "name": "Create Aeronautics",
+          "version": "1.2.1",
+          "authors": "Simulated Team",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-carriage-orientation-guard-1.0.0+neoforge.1.21.1-p0.2.jar",
+          "sha256": "805d6841bd30b514a059b21bee4b6c70e183cb379ca286032975dcb961d6d74e",
+          "origin": "override",
+          "id": "create_carriage_orientation_guard",
+          "modIds": [
+            "create_carriage_orientation_guard"
+          ],
+          "name": "Create Carriage Orientation Guard",
+          "version": "1.0.0+neoforge.1.21.1-p0.2",
+          "authors": "YU322142/Codex migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-central-kitchen-2.5.0.jar",
+          "sha256": "ef581fb9e62ffda6bf5e1c6854847f5e53fe7dd43adb4c1a318426481468afec",
+          "origin": "override",
+          "id": "create_central_kitchen",
+          "modIds": [
+            "create_central_kitchen"
+          ],
+          "name": "Create: Central Kitchen",
+          "version": "2.5.0",
+          "authors": "DragonsPlus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-chute-unload-guard-1.0.0+neoforge.1.21.1-equivalence.1.jar",
+          "sha256": "ac51aefdda8437d777b5c8b3e285e9036676d854f7958c6b882807c15be0910a",
+          "origin": "override",
+          "id": "create_chute_unload_guard",
+          "modIds": [
+            "create_chute_unload_guard"
+          ],
+          "name": "Create Chute Unload Guard",
+          "version": "1.0.0+neoforge.1.21.1-equivalence.1",
+          "authors": "YU322142/Codex migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-integrated-farming-1.2.6.jar",
+          "sha256": "6eef62f0a46d68e0fec18ce23c14104a0608ff9c66939c59e88c606fa268dd40",
+          "origin": "override",
+          "id": "create_integrated_farming",
+          "modIds": [
+            "create_integrated_farming"
+          ],
+          "name": "Create: Integrated Farming",
+          "version": "1.2.6",
+          "authors": "DragonsPlus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create-nerfad-1.2.3-neoforge+mc1.21.1.jar",
+          "sha256": "3aa4e8fc9db8babe4c4487e94b88e182a59656dca08bc3bde0a1b46e53d20422",
+          "origin": "override",
+          "id": "create_nerfad",
+          "modIds": [
+            "create_nerfad"
+          ],
+          "name": "Create: Not Enough Resources For A Dummy",
+          "version": "1.2.3-neoforge+mc1.21.1",
+          "authors": "Konitor",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_aeronautics_automated_logistics-0.4.2a.jar",
+          "sha256": "fa8a2363f6da9674fae97aac1fff7002747e13ed921c1c7a3dcc763184402898",
+          "origin": "override",
+          "id": "create_aeronautics_automated_logistics",
+          "modIds": [
+            "create_aeronautics_automated_logistics"
+          ],
+          "name": "Create Aeronautics: Automated Logistics",
+          "version": "0.4.2",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_aeronautics_toolgun-0.2.0.jar",
+          "sha256": "506a0db3f4f17f55ae32e09254ee7b201be784fca686cb749286b21ad024c995",
+          "origin": "override",
+          "id": "create_aeronautics_toolgun",
+          "modIds": [
+            "create_aeronautics_toolgun"
+          ],
+          "name": "Create Aeronautics: Toolgun",
+          "version": "0.2.0",
+          "authors": "enxv233",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_avionics-neoforge-1.21.1-0.5.1.jar",
+          "sha256": "0764b22558b639e675a12aee439b74f965277eac883a015c02191ce9e895cb95",
+          "origin": "override",
+          "id": "create_avionics",
+          "modIds": [
+            "create_avionics"
+          ],
+          "name": "Create: Avionics",
+          "version": "0.5.1",
+          "authors": "Sol Astrius PhÅnix",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_compressed-2.2.0-neoforge-1.21.1.jar",
+          "sha256": "b4ce8b8031ef9917835e71ee6bfe05dc8150ea27d78cd7c50f1873eb290a4880",
+          "origin": "override",
+          "id": "create_compressed",
+          "modIds": [
+            "create_compressed"
+          ],
+          "name": "Create Compressed",
+          "version": "2.2.0",
+          "authors": "NoCube",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_easy_structures-0.2a-neoforge-1.21.1.jar",
+          "sha256": "8d5949114e9dd506c4a8598f789e63678fdf6b2b90f40a8e6ef2babc6f56029f",
+          "origin": "override",
+          "id": "create_easy_structures",
+          "modIds": [
+            "create_easy_structures"
+          ],
+          "name": "Create: Easy Structures",
+          "version": "0.2",
+          "authors": "Ma_Do",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_ez_stock_ticker-1.0.4.jar",
+          "sha256": "e811f8b84608225e398b7fcc2e9ee8149aa71c2965fc760e101b9153ab611444",
+          "origin": "override",
+          "id": "create_ez_stock_ticker",
+          "modIds": [
+            "create_ez_stock_ticker"
+          ],
+          "name": "Create: Ez Stock Ticker",
+          "version": "1.0.4",
+          "authors": "Cake",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_hypertube-0.5.0-ALPHA-NEOFORGE.jar",
+          "sha256": "fdcf86646a75465dfe711123e2d98c32d582f8a60d7819295315bbc066f8099e",
+          "origin": "override",
+          "id": "create_hypertube",
+          "modIds": [
+            "create_hypertube"
+          ],
+          "name": "Create Hypertube",
+          "version": "0.5.0-ALPHA",
+          "authors": "Rok",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_mechanical_spawner-1.21.1-1.3.1-6.0.10.jar",
+          "sha256": "1733f4e1e0dc668a52da15ca1992a9f4f2508c5a8b709c33dd24b16d18708e7c",
+          "origin": "override",
+          "id": "create_mechanical_spawner",
+          "modIds": [
+            "create_mechanical_spawner"
+          ],
+          "name": "Create: Mechanical spawner",
+          "version": "1.3.1-6.0.10",
+          "authors": "oierbravo",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_pattern_schematics-2.0.10.jar",
+          "sha256": "d6525b9ab9914a194ca5aa00e6605f5977d8ac28722cdccce018da44f62bc5c5",
+          "origin": "override",
+          "id": "create_pattern_schematics",
+          "modIds": [
+            "create_pattern_schematics"
+          ],
+          "name": "Create: Pattern Schematics",
+          "version": "2.0.10",
+          "authors": "Cake",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_power_loader-2.0.5-mc1.21.1.jar",
+          "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7",
+          "origin": "override",
+          "id": "create_power_loader",
+          "modIds": [
+            "create_power_loader"
+          ],
+          "name": "Create: Power Loader",
+          "version": "2.0.5-mc1.21.1",
+          "authors": "Lysine",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "create_tweaked_controllers-1.21.1-1.2.7.jar",
+          "sha256": "eda56263fabfcf4064dbaa8950a7f469775d4457dc807ee84ba29169690fda34",
+          "origin": "override",
+          "id": "create_tweaked_controllers",
+          "modIds": [
+            "create_tweaked_controllers"
+          ],
+          "name": "Create Tweaked Controllers",
+          "version": "1.21.1-1.2.7",
+          "authors": "getItemFromBlock",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createadditionallogistics-1.21.1-1.4.5.jar",
+          "sha256": "6c06ff35a0bf8f0714026547f6587dc3bdc80199023e48c9b03af2652bbc95c0",
+          "origin": "override",
+          "id": "createadditionallogistics",
+          "modIds": [
+            "createadditionallogistics"
+          ],
+          "name": "Create: Additional Logistics",
+          "version": "1.4.5",
+          "authors": "Khloe Leclair",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createbetterfps-1.21.1-1.1.4.jar",
+          "sha256": "f0080f5cb186bf9f785dc5510babab94d97adc7918952cff780d2c5fadf2ac9a",
+          "origin": "override",
+          "id": "createbetterfps",
+          "modIds": [
+            "createbetterfps"
+          ],
+          "name": "CreateBetterFps",
+          "version": "1.1.4",
+          "authors": "MoePus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createbigcannons-5.11.5+mc.1.21.1.jar",
+          "sha256": "2c0576338ec400bef5ca373650e3e919eee602c002ce1b7b6eb0f69f3c67764a",
+          "origin": "override",
+          "id": "createbigcannons",
+          "modIds": [
+            "createbigcannons"
+          ],
+          "name": "Create Big Cannons",
+          "version": "5.11.5",
+          "authors": "rbasamoyai",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createdeco-2.1.3.jar",
+          "sha256": "508451f42357f3c61cb0a2fc1ae2db9465a6c7eb490d2effcaffbe465e0a1ca6",
+          "origin": "override",
+          "id": "createdeco",
+          "modIds": [
+            "createdeco"
+          ],
+          "name": "Create Deco",
+          "version": "2.1.3",
+          "authors": "Kayla, Talrey, Ordana, Cassian",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "CreateDragonsPlus-1.11.4.jar",
+          "sha256": "80687f22daa95fa6240631097688f1e0295a5d31473d9aa56a14d360d863e98b",
+          "origin": "override",
+          "id": "create_dragons_plus",
+          "modIds": [
+            "create_dragons_plus"
+          ],
+          "name": "Create: Dragons Plus",
+          "version": "1.11.4",
+          "authors": "DragonsPlus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "CreateFastSchematicCannon-1.4.1-neoforge-1.21.1.jar",
+          "sha256": "5dbc33a64c01e8fef09585fae9d09c9ae04b800e3c4315ace85901a68eb5fae3",
+          "origin": "override",
+          "id": "createfastschematiccannon",
+          "modIds": [
+            "createfastschematiccannon"
+          ],
+          "name": "Create: Fast Schematic Cannon",
+          "version": "1.4.1-neoforge",
+          "authors": "Pink_Cats",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "creategearsandtavern-1.1.6.jar",
+          "sha256": "cd58b8f99d6c8085a66b3ed17a6dc3f469a3c517d36a5c7571b83a76a0ffdcec",
+          "origin": "override",
+          "id": "creategearsandtavern",
+          "modIds": [
+            "creategearsandtavern"
+          ],
+          "name": "Create: Gears and Tavern",
+          "version": "1.1.6",
+          "authors": "yision",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createliquidfuel-2.1.1-1.21.1.jar",
+          "sha256": "ccd44b069962890352dfee442508880a37eecd3c5625d74d668dd6eb7d39ee3d",
+          "origin": "override",
+          "id": "createliquidfuel",
+          "modIds": [
+            "createliquidfuel"
+          ],
+          "name": "Create Liquid Fuel",
+          "version": "2.1.1-1.21.1",
+          "authors": "Forsteri",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createoreexcavation-1.21-1.6.8.jar",
+          "sha256": "d3a2e1a6e65de7e50ae9e279de399b6535da407abc8e6b4688a56f2e461aab99",
+          "origin": "override",
+          "id": "createoreexcavation",
+          "modIds": [
+            "createoreexcavation"
+          ],
+          "name": "Create Ore Excavation",
+          "version": "1.6.8",
+          "authors": "tom5454",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createphantom-1.0.0.jar",
+          "sha256": "c09c4d6600e32b5096d3ef7f6b5a1b8d8195013949053cb9a01b1e71f21bcba9",
+          "origin": "override",
+          "id": "createphantom",
+          "modIds": [
+            "createphantom"
+          ],
+          "name": "Create Phantom",
+          "version": "1.0.0",
+          "authors": "yision,gallium",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createprism-1.2.2.jar",
+          "sha256": "3b9c80f8a0104a2cee1af2b0a17b5a500f5600c55bccc441a34063154587a8fa",
+          "origin": "override",
+          "id": "createprism",
+          "modIds": [
+            "createprism"
+          ],
+          "name": "Create: Prismatic Shine",
+          "version": "1.2.2",
+          "authors": "Adonis",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createpropulsion-1.1.4.jar",
+          "sha256": "816329242ce595d0f8b8bd1a7ea00df48470d41f5b79240fab682bbfbe6f39a1",
+          "origin": "override",
+          "id": "createpropulsion",
+          "modIds": [
+            "createpropulsion"
+          ],
+          "name": "Create Propulsion: Simulated",
+          "version": "1.1.4",
+          "authors": "Sergey Feduk, Tronco_78, Bunting_chj, SSnowly, KyivSec",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createrailgrinding-1.2.1.jar",
+          "sha256": "3abcc381b044da297380cc2634dac4ddf4e9c30e24f60fcc751b26e0686b407c",
+          "origin": "override",
+          "id": "createrailgrinding",
+          "modIds": [
+            "createrailgrinding"
+          ],
+          "name": "Create: Rail Grinding",
+          "version": "1.2.1",
+          "authors": "Juni Knytt",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createredstonelinkgui-1.21.1-1.3.0.jar",
+          "sha256": "509a3e239e07a7b4b134d7b99baaf6f60f56c50bd3bb769554bd8cc0d40c2b56",
+          "origin": "override",
+          "id": "createredstonelinkgui",
+          "modIds": [
+            "createredstonelinkgui"
+          ],
+          "name": "Create: Redstone Link GUI",
+          "version": "1.21.1-1.3.0",
+          "authors": "ggrgg",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createspeedplus-0.1.0.jar",
+          "sha256": "80ff780e0784dcd242745ce00b64f87c66548108190ee3f5e1d3f6525feffe80",
+          "origin": "override",
+          "id": "createspeedplus",
+          "modIds": [
+            "createspeedplus"
+          ],
+          "name": "Create: SpeedPlus",
+          "version": "0.1.0",
+          "authors": "cxykevin",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "createultimine-1.21.1-neoforge-1.3.2.jar",
+          "sha256": "96feb5f37da16dd41e2f547576da72941c664aa5bae3a6618621404c783522fb",
+          "origin": "override",
+          "id": "createultimine",
+          "modIds": [
+            "createultimine"
+          ],
+          "name": "Create Ultimine",
+          "version": "1.3.2",
+          "authors": "ChAoS-UnItY",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "curios-neoforge-9.5.1+1.21.1.jar",
+          "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+          "origin": "override",
+          "id": "curios",
+          "modIds": [
+            "curios"
+          ],
+          "name": "Curios API",
+          "version": "9.5.1+1.21.1",
+          "authors": "C4",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "CustomSkinLoader_Universal-15.0.1.jar",
+          "sha256": "026d8b38ea93edccd647f60568193e79801a377b7bd4e916dcfc0d5482b767fc",
+          "origin": "override",
+          "id": "customskinloader-bootstrap",
+          "modIds": [
+            "customskinloader-bootstrap"
+          ],
+          "name": "CustomSkinLoader Bootstrap",
+          "version": "15.0.1",
+          "authors": "xfl03, JLChnToZ, ZekerZhayard",
+          "metadata": "fabric.mod.json"
+        },
+        {
+          "file": "cyclopscore-1.21.1-neoforge-1.29.2.jar",
+          "sha256": "c8a3fa04cd3c9e3efb903c0a7c79e8f4fec5cb6e30f5b858aba9236ed59021a6",
+          "origin": "override",
+          "id": "cyclopscore",
+          "modIds": [
+            "cyclopscore"
+          ],
+          "name": "Cyclops Core",
+          "version": "1.29.2",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "dawnoftimebuilder-neoforge-1.21.1-1.6.6.jar",
+          "sha256": "3b37504f81554f9965f1292005bd0da3bbdb09f367d1891a15c166ab0ba0e739",
+          "origin": "override",
+          "id": "dawnoftimebuilder",
+          "modIds": [
+            "dawnoftimebuilder"
+          ],
+          "name": "Dawn Of Time",
+          "version": "1.6.6",
+          "authors": "Poulpinou & TheGoldenWorld",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "deferred-content-protection-1.0.0+neoforge.1.21.1-first-release.1.jar",
+          "sha256": "1c7c4b2a76978c563c18ee05aba9292099e6b15ba920cf2699904068f0b1104b",
+          "origin": "override",
+          "id": "deferred_content_protection",
+          "modIds": [
+            "deferred_content_protection"
+          ],
+          "name": "Deferred Content Protection",
+          "version": "1.0.0+neoforge.1.21.1-first-release.1",
+          "authors": "YU322142/Codex migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "deployer-0.1.2.jar",
+          "sha256": "a6fc332b19b38a37a67be8285e837ddd172f51f8026eacb6c4037a0eeb331b76",
+          "origin": "override",
+          "id": "deployer",
+          "modIds": [
+            "deployer"
+          ],
+          "name": "Deployer",
+          "version": "0.1.2",
+          "authors": "Liukrast, SWZO",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "disconnect-packet-fix-neoforge-2.0.1.jar",
+          "sha256": "6254f47c73249108706860505f8261b0273aafdc53fe8008aadfca162f0cfd3b",
+          "origin": "override",
+          "id": "disconnect_packet_fix",
+          "modIds": [
+            "disconnect_packet_fix"
+          ],
+          "name": "Disconnect Packet Fix",
+          "version": "2.0.1",
+          "authors": "ascpixi",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "display_case-neoforge-1.21.1-1.2.jar",
+          "sha256": "3782905033b366c6f7383ef11102f381d85b5fe306446ec86527f043a8774ed8",
+          "origin": "override",
+          "id": "display_case",
+          "modIds": [
+            "display_case"
+          ],
+          "name": "DisplayCase",
+          "version": "1.2",
+          "authors": "Chappie",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "displaydelight-1.7.0.jar",
+          "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
+          "origin": "override",
+          "id": "displaydelight",
+          "modIds": [
+            "displaydelight"
+          ],
+          "name": "Display Delight",
+          "version": "1.7.0",
+          "authors": "jkvin114",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
+          "sha256": "d6a7a963f794501678113e2545d8b25c90e123ef6b9256bb5716907d059e1ef5",
+          "origin": "override",
+          "id": "distanthorizons",
+          "modIds": [
+            "distanthorizons"
+          ],
+          "name": "Distant Horizons",
+          "version": "3.2.0-b",
+          "authors": "James Seibel, Leonardo Amato, Cola, coolGi, Ran, Leetom, pshsh",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "DnT-ancient-city-overhaul-v2 [NeoForge].jar",
+          "sha256": "a7d3abb6c39fb50c791d52e596c9d14c22d0287eaf6ba055a687c31c0a4c8a7e",
+          "origin": "override",
+          "id": "mr_dungeons_andtavernsancientcityoverhaul",
+          "modIds": [
+            "mr_dungeons_andtavernsancientcityoverhaul"
+          ],
+          "name": "Dungeons and Taverns Ancient City Overhaul",
+          "version": "1-v2",
+          "authors": "NovaWostra, Konci, Walls",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "do_a_barrel_roll-neoforge-3.7.3+1.21.jar",
+          "sha256": "e56395ebb26318c11f3a9474bba14518f17f4f2028683eb0aa9cdc7dacf124e2",
+          "origin": "override",
+          "id": "do_a_barrel_roll",
+          "modIds": [
+            "do_a_barrel_roll"
+          ],
+          "name": "Do a Barrel Roll",
+          "version": "3.7.3",
+          "authors": "enjarai",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "drivebywire-0.2.9.jar",
+          "sha256": "5f8eaa10a6d61aa7330ed997c4f812509c55f02f7213afbebde77c4af17c23c3",
+          "origin": "override",
+          "id": "drivebywire",
+          "modIds": [
+            "drivebywire"
+          ],
+          "name": "Drive By Wire",
+          "version": "0.2.9",
+          "authors": "StratoDonut",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "efficient_hashing-neoforge-1.0.0+1.21.1-mod.jar",
+          "sha256": "76bb1bd93e211cffac01f2879e2e6b54bee2b5884bc06bedf0c21d89107af5ad",
+          "origin": "override",
+          "id": "efficient_hashing",
+          "modIds": [
+            "efficient_hashing"
+          ],
+          "name": "Efficient Hashing",
+          "version": "1.0.0",
+          "authors": "Zank",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "electroenergetics-1.21.1-1.1.1.jar",
+          "sha256": "ea5df2c5100a4aa178bd0054779015d85c63da221a782915240656601b51aefd",
+          "origin": "override",
+          "id": "electroenergetics",
+          "modIds": [
+            "electroenergetics"
+          ],
+          "name": "Create Electro Energetics",
+          "version": "1.21.1-1.1.1",
+          "authors": "George VI",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+          "sha256": "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f",
+          "origin": "override",
+          "id": "enchdesc",
+          "modIds": [
+            "enchdesc"
+          ],
+          "name": "EnchantmentDescriptions",
+          "version": "21.1.11",
+          "authors": "Darkhax",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ends_delight-2.6.1+neoforge.1.21.1.jar",
+          "sha256": "030593aa0957520b114c7ab36532cbf3c63c02d7d1bff86331b8bd9fc4145c4e",
+          "origin": "override",
+          "id": "ends_delight",
+          "modIds": [
+            "ends_delight"
+          ],
+          "name": "End's Delight",
+          "version": "2.6.1+neoforge.1.21.1",
+          "authors": "FoggyHillside",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Epic Villages 1.3.0 (1.21+).jar",
+          "sha256": "0a49c689131affe588f0eb168873169ded54ac9f10b337410969d836e3da32eb",
+          "origin": "override",
+          "id": "mr_epic_structuresvillages",
+          "modIds": [
+            "mr_epic_structuresvillages"
+          ],
+          "name": "Epic Structures: Villages",
+          "version": "1.2.0",
+          "authors": "ATi, HardWater",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "escalated-1.3.1-mc.1.21.1.jar",
+          "sha256": "cf2de1ac5439e72a7020ba7ad42ea5b0e225b0fbaaa4ca941913e74c77ea582b",
+          "origin": "override",
+          "id": "escalated",
+          "modIds": [
+            "escalated"
+          ],
+          "name": "Create: Escalated",
+          "version": "1.3.1",
+          "authors": "rbasamoyai",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "exposure-neoforge-1.21.1-1.9.18.jar",
+          "sha256": "674c537a99f69b2bae53521c95dae59bc5f4eb2eb15418eec0ecbaf36b53d888",
+          "origin": "override",
+          "id": "exposure",
+          "modIds": [
+            "exposure"
+          ],
+          "name": "Exposure",
+          "version": "1.9.18",
+          "authors": "mortuusars",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "extra_gauges-2.1.2.jar",
+          "sha256": "590a00b64d6aa4d347e848fdcc4824740987695ac899754d57036d62bee5bd2d",
+          "origin": "override",
+          "id": "extra_gauges",
+          "modIds": [
+            "extra_gauges"
+          ],
+          "name": "Create: Extra Gauges",
+          "version": "2.1.2",
+          "authors": "Liukrast, Francywott",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fabric-language-kotlin-1.13.13+kotlin.2.4.10.jar",
+          "sha256": "34ccdacf13bb9351fe43ce61912c2e09b72364e43e787d36ba3d2d04dec75a52",
+          "origin": "override",
+          "id": "fabric-language-kotlin",
+          "modIds": [
+            "fabric-language-kotlin"
+          ],
+          "name": "Fabric Language Kotlin",
+          "version": "1.13.13+kotlin.2.4.10",
+          "authors": "FabricMC",
+          "metadata": "fabric.mod.json"
+        },
+        {
+          "file": "FarmersDelight-1.21.1-1.3.2.jar",
+          "sha256": "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7",
+          "origin": "override",
+          "id": "farmersdelight",
+          "modIds": [
+            "farmersdelight"
+          ],
+          "name": "Farmer's Delight",
+          "version": "1.3.2",
+          "authors": "vectorwing",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fastleafdecay-35.jar",
+          "sha256": "0b90f259caef64c3aa09d05427859990a51adec072540a9c598370b86c966a98",
+          "origin": "override",
+          "id": "fastleafdecay",
+          "modIds": [
+            "fastleafdecay"
+          ],
+          "name": "FastLeafDecay",
+          "version": "35",
+          "authors": "Olafski",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fastrecipesearch-1.21.1-26.8.4-neoforge.jar",
+          "sha256": "f72bf936cadc3ab647b51fb7b662ab40ce635a5b4fb88fb83964376afa71f6e9",
+          "origin": "override",
+          "id": "fastrecipesearch",
+          "modIds": [
+            "fastrecipesearch"
+          ],
+          "name": "Fast Recipe Search",
+          "version": "1.21.1-26.8.4-neoforge",
+          "authors": "nutant233",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fasttag-1.21.1-26.1-neoforge.jar",
+          "sha256": "25c5ccb26f7666441a0d60b33ab88a97bfc7d0c5d858d951774308f0d44f706f",
+          "origin": "override",
+          "id": "fasttag",
+          "modIds": [
+            "fasttag"
+          ],
+          "name": "Fast Tag",
+          "version": "1.21.1-26.1-neoforge",
+          "authors": "nutant233",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ferritecore-7.0.3-neoforge.jar",
+          "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+          "origin": "override",
+          "id": "ferritecore",
+          "modIds": [
+            "ferritecore"
+          ],
+          "name": "Ferrite Core",
+          "version": "7.0.3",
+          "authors": "malte0811",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "flatbedrock-neoforge-87.0.0.jar",
+          "sha256": "0a7dc68a9d0c943bc9451a7ee476cb7f17c5c2facd3c9af188d2d06ea6a7bbbf",
+          "origin": "override",
+          "id": "flatbedrock",
+          "modIds": [
+            "flatbedrock"
+          ],
+          "name": "Flat Bedrock",
+          "version": "87.0.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "flerovium-neoforge-1.21.1-1.1.2-all.jar",
+          "sha256": "2274b5c3e66cda6958b17a968ef8e6ef8710ff8a0a8bb99050fb5a167ba07928",
+          "origin": "override",
+          "id": "flerovium",
+          "modIds": [
+            "flerovium"
+          ],
+          "name": "Flerovium",
+          "version": "1.1.2",
+          "authors": "MoePus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fluidlogistics-1.3.1-mc1.21.1.jar",
+          "sha256": "61fd28b3a22a9d4a9330fedbec00ccb1a24a680a04e8a5a3b94bda032d6f43ca",
+          "origin": "override",
+          "id": "fluidlogistics",
+          "modIds": [
+            "fluidlogistics"
+          ],
+          "name": "Create FluidLogistics ",
+          "version": "1.3.1",
+          "authors": "Yision",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+          "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+          "origin": "override",
+          "id": "forgeconfigapiport",
+          "modIds": [
+            "forgeconfigapiport"
+          ],
+          "name": "Forge Config API Port",
+          "version": "21.1.6",
+          "authors": "Fuzs",
+          "metadata": "fabric.mod.json"
+        },
+        {
+          "file": "forgified-fabric-api-0.116.15+2.3.1+1.21.1.jar",
+          "sha256": "b152376a89cf790ca7966df220f3fa85fb8ecb603225a6a9bdb6684c94944f1e",
+          "origin": "override",
+          "id": "fabric_api",
+          "modIds": [
+            "fabric_api",
+            "forgified_fabric_api"
+          ],
+          "name": "Forgified Fabric API",
+          "version": "0.116.15+2.3.1+1.21.1",
+          "authors": "Sinytra, FabricMC",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fragmentum-neoforge-1.21.1-2.1.1.jar",
+          "sha256": "c554eda617578647b98e3849940f957cd67d501e8eaf1023fab4b739ee5e7090",
+          "origin": "override",
+          "id": "fragmentum",
+          "modIds": [
+            "fragmentum"
+          ],
+          "name": "Fragmentum",
+          "version": "2.1.1",
+          "authors": "Obscuria",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "framework-neoforge-1.21.1-0.13.10.jar",
+          "sha256": "24cfe608bb62f4c46fde6ab75639a28d835458c8132d874ab5bb8cfe39c78b06",
+          "origin": "override",
+          "id": "framework",
+          "modIds": [
+            "framework"
+          ],
+          "name": "Framework",
+          "version": "0.13.10",
+          "authors": "MrCrayfish",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "freecam-neoforge-1.3.0+mc1.21.jar",
+          "sha256": "09b865a3987a0f1c87bcc9430550ccc4107729f29bff53a1cd5ab1e9c3d82376",
+          "origin": "override",
+          "id": "freecam",
+          "modIds": [
+            "freecam"
+          ],
+          "name": "Freecam",
+          "version": "1.3.0+mc1.21",
+          "authors": "hashalite,Matt Sturgeon",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "frequency-1.21.1-neoforge-0.1.5.jar",
+          "sha256": "7ddd91917db166e3230e429cdb4c794c134c999f32348561f0aaf1dea76f0f54",
+          "origin": "override",
+          "id": "frequency",
+          "modIds": [
+            "frequency"
+          ],
+          "name": "Frequency for Create",
+          "version": "0.1.5",
+          "authors": "MaZe",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ftb-library-neoforge-2101.1.34.jar",
+          "sha256": "603e7c9fc8e7020642f2ff6d3a904ef5cb12f7cf8b683c5ff8b08f120d083cff",
+          "origin": "override",
+          "id": "ftblibrary",
+          "modIds": [
+            "ftblibrary"
+          ],
+          "name": "FTB Library",
+          "version": "2101.1.34",
+          "authors": "FTB Team",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ftb-teams-neoforge-2101.1.9.jar",
+          "sha256": "c0e4fcb2e349dd24dd3bddb1bcda6c61dad3c1db38e3bf1100e5da9c2753e571",
+          "origin": "override",
+          "id": "ftbteams",
+          "modIds": [
+            "ftbteams"
+          ],
+          "name": "FTB Teams",
+          "version": "2101.1.9",
+          "authors": "FTB Team",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ftb-ultimine-neoforge-2101.1.15.jar",
+          "sha256": "1393a85ceb6e4794450d5f06043e3a033278e31b86de8e03950d8b87604b2213",
+          "origin": "override",
+          "id": "ftbultimine",
+          "modIds": [
+            "ftbultimine"
+          ],
+          "name": "FTB Ultimine",
+          "version": "2101.1.15",
+          "authors": "FTB Team",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ftb-xmod-compat-neoforge-21.1.7.jar",
+          "sha256": "3d175d859068628024f18dab7f993e63b21d37cb767cbed850fd9ba63fbd0830",
+          "origin": "override",
+          "id": "ftbxmodcompat",
+          "modIds": [
+            "ftbxmodcompat"
+          ],
+          "name": "FTB XMod Compat",
+          "version": "21.1.7",
+          "authors": "FTB Team",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fusion-1.2.11b-neoforge-mc1.21.jar",
+          "sha256": "626340f7a4ff1cf406d73da3d7e328c17818e8f41b983912333da47287143b56",
+          "origin": "override",
+          "id": "fusion",
+          "modIds": [
+            "fusion"
+          ],
+          "name": "Fusion",
+          "version": "1.2.11+b",
+          "authors": "SuperMartijn642",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fxntstorage-1.3.0+mc-1.21.1-neoforge.jar",
+          "sha256": "77bc10cba0602373da09de5884122b67e6116dc2db9e7ea9ed54aaac15148d50",
+          "origin": "override",
+          "id": "fxntstorage",
+          "modIds": [
+            "fxntstorage"
+          ],
+          "name": "Create: Storage",
+          "version": "1.3.0",
+          "authors": "FoxyNoTail (Fabric), ausmez (NeoForge)",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "fzzy_config-0.7.6+1.21+neoforge.jar",
+          "sha256": "4e5cc1438087b0bc0276969e88b9ad0bdf2bcc60d6caf5fe79e18947d7a29050",
+          "origin": "override",
+          "id": "fzzy_config",
+          "modIds": [
+            "fzzy_config"
+          ],
+          "name": "Fzzy Config",
+          "version": "0.7.6+1.21+neoforge",
+          "authors": "fzzyhmstrs",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "gd656killicon-1.1.0.020-1.21.1-neoforge.jar",
+          "sha256": "4dda31eb7ad0768ad3dda874c4f1ab36a88830442e7c4282c86d2e2268f544c2",
+          "origin": "override",
+          "id": "gd656killicon",
+          "modIds": [
+            "gd656killicon"
+          ],
+          "name": "GD656Killicon",
+          "version": "1.1.0.020-1.21.1-neoforge",
+          "authors": "Minecraft_GD656",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "geckolib-neoforge-1.21.1-4.9.1.jar",
+          "sha256": "38c73035d1e8c143610fa76550b0472ea46f8b75fcaf2a14574ebf47517b8d02",
+          "origin": "override",
+          "id": "geckolib",
+          "modIds": [
+            "geckolib"
+          ],
+          "name": "GeckoLib 4",
+          "version": "4.9.1",
+          "authors": "Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "goblintraders-neoforge-1.21.1-1.11.2.jar",
+          "sha256": "523aebc80baab377072fe26c5ff9d1c3649764f185131e7849acd99833d406dd",
+          "origin": "override",
+          "id": "goblintraders",
+          "modIds": [
+            "goblintraders"
+          ],
+          "name": "Goblin Traders",
+          "version": "1.11.2",
+          "authors": "MrCrayfish",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "happyghast-equivalence-1.0.0-equivalence.2+mc1.21.1.jar",
+          "sha256": "36c1ce14ee18b81c04654f1a6956f2257b7deac07746e960475aaf5c6f25a579",
+          "origin": "override",
+          "id": "happyghast_equivalence",
+          "modIds": [
+            "happyghast_equivalence"
+          ],
+          "name": "Happy Ghast Equivalence",
+          "version": "1.0.0-equivalence.2+mc1.21.1",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "heightmap-384-to-544-compat-1.0.0+neoforge.1.21.1.jar",
+          "sha256": "ad26b1f429f0e39fcd19d6efd151df93a62f3b0f7262312c7ba1d8340e13efbf",
+          "origin": "override",
+          "id": "heightmap_384_to_544_compat",
+          "modIds": [
+            "heightmap_384_to_544_compat"
+          ],
+          "name": "Heightmap 384 to 544 Compatibility",
+          "version": "1.0.0+neoforge.1.21.1",
+          "authors": "YU322142/Codex migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "HopoBetterRuinedPortals-[1.21.1-1.21.3]-1.4.4b.jar",
+          "sha256": "c1e68c98ea538167ca7d4ac530c254e9d5dd400bee408b0d72574b3c7f29e14b",
+          "origin": "override",
+          "id": "hoporp",
+          "modIds": [
+            "hoporp"
+          ],
+          "name": "HopoBetterRuinedPortals",
+          "version": "1.4.4",
+          "authors": "Hoponopono",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "horseman-neoforge-1.21.1-1.5.9.jar",
+          "sha256": "6ead0d129ee4a40acec31d569572ec18db3f08a15ce73df66ce7694e2b251266",
+          "origin": "override",
+          "id": "horseman",
+          "modIds": [
+            "horseman"
+          ],
+          "name": "Horseman",
+          "version": "1.5.9",
+          "authors": "mortuusars",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "hotbath-1.21.1-3.0.0-registry-fix.1.jar",
+          "sha256": "1b53a2b7b2c6476bbad3ace344316da7abe62854967de322e9a25ca1d5c7681a",
+          "origin": "override",
+          "id": "hotbath",
+          "modIds": [
+            "hotbath"
+          ],
+          "name": "Hot Bath",
+          "version": "1.21.1-3.0.0-registry-fix.1",
+          "authors": "CrabMods",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "IMBlocker-5.5.4-neoforge+1.20.6-1.21.8.jar",
+          "sha256": "08c5581bda0ab0fbfdbb10c51102685b403f64b0e712517c4b2d918b2c83cea3",
+          "origin": "override",
+          "id": "imblocker",
+          "modIds": [
+            "imblocker"
+          ],
+          "name": "IMBlocker",
+          "version": "5.5.4",
+          "authors": "reserveword, LitnhJacuzzi",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ImmediatelyFast-NeoForge-1.6.12+1.21.1.jar",
+          "sha256": "bfdf88bbb930f0d934f33253357b53840462fd7fa01779606b7e62eb6a471914",
+          "origin": "override",
+          "id": "immediatelyfast",
+          "modIds": [
+            "immediatelyfast"
+          ],
+          "name": "ImmediatelyFast",
+          "version": "1.6.12+1.21.1",
+          "authors": "RK_01",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "immersive_paintings-neoforge-1.21.1-0.7.15-original-colors-isolated.jar",
+          "sha256": "f0bd9e6eb3ee53cc64aed43a0fbf0a4c863ba9312e904d1c6b6664a1b957636d",
+          "origin": "override",
+          "id": "immersive_paintings",
+          "modIds": [
+            "immersive_paintings"
+          ],
+          "name": "Immersive Paintings",
+          "version": "0.7.15",
+          "authors": "Luke100000",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "iris-neoforge-1.8.13-snapshot+mc1.21.1-local.jar",
+          "sha256": "b90dbbe951f074df7a299d61f0aebe6a897924e56250e94c80231c6ae117b254",
+          "origin": "override",
+          "id": "iris",
+          "modIds": [
+            "iris"
+          ],
+          "name": "Iris",
+          "version": "1.8.13-snapshot+mc1.21.1-local",
+          "authors": "coderbot, IMS212",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "irons_jewelry-1.21.1-1.6.0.jar",
+          "sha256": "6b3578dff5cd2389b397ea66b9f40fef7587e36b459ca8e5f8c715c7befd2388",
+          "origin": "override",
+          "id": "irons_jewelry",
+          "modIds": [
+            "irons_jewelry"
+          ],
+          "name": "Iron's Gems 'n Jewelry",
+          "version": "1.21.1-1.6.0",
+          "authors": "Iron431",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "irons_lib-1.21.1-2.1.1.jar",
+          "sha256": "2c5f9abc3f785d90d870b64b9d3c5020cedacaf8f26d3a92784ceef32b8677f8",
+          "origin": "override",
+          "id": "irons_lib",
+          "modIds": [
+            "irons_lib"
+          ],
+          "name": "Iron's Lib",
+          "version": "1.21.1-2.1.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "irons_spellbooks-1.21.1-3.16.3.jar",
+          "sha256": "13d644474ddba4f8478b4ce68294687fd509c994b3f344a224142b102dbe6f73",
+          "origin": "override",
+          "id": "irons_spellbooks",
+          "modIds": [
+            "irons_spellbooks"
+          ],
+          "name": "Iron's Spells 'n Spellbooks",
+          "version": "1.21.1-3.16.3",
+          "authors": "Iron431, Lab3",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ironssablecompat-1.0.4.jar",
+          "sha256": "8bfae20bdd87c457ff6b0922cf97f690205f1828c4f942b1cd615bf762171edf",
+          "origin": "override",
+          "id": "ironssablecompat",
+          "modIds": [
+            "ironssablecompat"
+          ],
+          "name": "Iron's Spells x Sable Compat",
+          "version": "1.0.4",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
+          "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+          "origin": "override",
+          "id": "jade",
+          "modIds": [
+            "jade"
+          ],
+          "name": "Jade",
+          "version": "15.10.6+neoforge",
+          "authors": "Snownee",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "JadeAddons-1.21.1-NeoForge-6.1.0.jar",
+          "sha256": "5f242668ad710092964d4d9afda8a94fa2401665ea13eea67d55d07e4dff8a64",
+          "origin": "override",
+          "id": "jadeaddons",
+          "modIds": [
+            "jadeaddons"
+          ],
+          "name": "Jade Addons",
+          "version": "6.1.0+neoforge",
+          "authors": "Snownee",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "jecharacters-1.21.1-neoforge-4.5.27.jar",
+          "sha256": "5bbaa5d3cda81e3b3ffe8e86a11208db2037daf25c7cb4ac976c304158341454",
+          "origin": "override",
+          "id": "jecharacters",
+          "modIds": [
+            "jecharacters"
+          ],
+          "name": "Just Enough Characters",
+          "version": "4.5.27",
+          "authors": "Towdium, yzl210, Death-123, vfyjxf_",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "jei-1.21.1-neoforge-19.44.0.403.jar",
+          "sha256": "31890ccbaf93cf90e2816b8f7cfb5a1340fe20bd8a1680a84e0050f7e07769bd",
+          "origin": "override",
+          "id": "jei",
+          "modIds": [
+            "jei"
+          ],
+          "name": "Just Enough Items",
+          "version": "19.44.0.403",
+          "authors": "mezz",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "jei-list-renderer-texture-fix-neoforge-1.21.1-1.0.0.jar",
+          "sha256": "d499ae4ce586c474ffb3edc4010695c6f72aa8b8a93e184c8f85a020094f534e",
+          "origin": "override",
+          "id": "jei_list_renderer_fix",
+          "modIds": [
+            "jei_list_renderer_fix"
+          ],
+          "name": "JEI List Renderer Texture Fix",
+          "version": "1.0.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
+          "sha256": "b34d6bb434d507874a6ebe49d40169c26f7cad8f51c9ffea615eedb153746696",
+          "origin": "override",
+          "id": "justenoughprofessions",
+          "modIds": [
+            "justenoughprofessions"
+          ],
+          "name": "Just Enough Professions (JEP)",
+          "version": "4.0.5",
+          "authors": "Mrbysco, ShyNieke",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscope-cookery-scarecrow-compat-1.0.0+neoforge.1.21.1-candidate13.1.jar",
+          "sha256": "e06fcfea1ff76fb22ead50964c18f22657971e42b6e82f0a2fe844c2f048b463",
+          "origin": "override",
+          "id": "kaleidoscope_cookery_scarecrow_compat",
+          "modIds": [
+            "kaleidoscope_cookery_scarecrow_compat"
+          ],
+          "name": "Kaleidoscope Cookery Scarecrow Legacy NBT Compatibility",
+          "version": "1.0.0+neoforge.1.21.1-candidate13.1",
+          "authors": "YU322142/Codex migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscope-nether-equivalence-backport-1.1.9-equivalence.3+mc1.21.1.jar",
+          "sha256": "ad022124989ba50fb1b95d58ba7ad2f9fc525a356108307eace169f2850e2e34",
+          "origin": "override",
+          "id": "kaleidoscope_nether_equivalence",
+          "modIds": [
+            "kaleidoscope_nether_equivalence"
+          ],
+          "name": "Kaleidoscope Nether 1.21.11 Equivalence Backport",
+          "version": "1.1.9-equivalence.3+mc1.21.1",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscope_end-1.0.14-migration.7-neoforge+mc1.21.1.jar",
+          "sha256": "e03a7dba3a67768c35f3ca1c0b47892caf4a972f8362d27ff62675c7555a11bc",
+          "origin": "override",
+          "id": "kaleidoscope_end",
+          "modIds": [
+            "kaleidoscope_end"
+          ],
+          "name": "Kaleidoscope End",
+          "version": "1.0.14-migration.7-neoforge+mc1.21.1",
+          "authors": "BmtUltra",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscope_nether-1.1.2-neoforge+mc1.21.1.jar",
+          "sha256": "4698b09f9a3edd84ab37a9506c3b88c7b59e947b21ae894c477998421335ffb6",
+          "origin": "override",
+          "id": "kaleidoscope_nether",
+          "modIds": [
+            "kaleidoscope_nether"
+          ],
+          "name": "Kaleidoscope Nether",
+          "version": "1.1.2-neoforge+mc1.21.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscopecookery-1.4.1.7-migration.3-neoforge+mc1.21.1.jar",
+          "sha256": "ac0d269f395a5d8cbcfedc747898d1a16171ab0c0c0e94681605f682feedaef0",
+          "origin": "override",
+          "id": "kaleidoscope_cookery",
+          "modIds": [
+            "kaleidoscope_cookery"
+          ],
+          "name": "Kaleidoscope Cookery",
+          "version": "1.4.1.7-migration.3-neoforge+mc1.21.1",
+          "authors": "ysbbbbbb, tartaric_acid, Azumic",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscopedoll-1.4.1-neoforge+mc1.21.1.jar",
+          "sha256": "ad63142cae3b561d9badce1d8348268d85b8d4bc68084307810e22a48c7554eb",
+          "origin": "override",
+          "id": "kaleidoscope_doll",
+          "modIds": [
+            "kaleidoscope_doll"
+          ],
+          "name": "Kaleidoscope Doll",
+          "version": "1.4.1-neoforge+mc1.21.1",
+          "authors": "ysbbbbbb",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+          "sha256": "90d08d87ea9ff6341eeb371cb95bd82cd613fbc34326bc8d1723f598ca9b957b",
+          "origin": "override",
+          "id": "kaleidoscope_tavern",
+          "modIds": [
+            "kaleidoscope_tavern"
+          ],
+          "name": "Kaleidoscope Tavern",
+          "version": "1.2.0-neoforge+mc1.21.1",
+          "authors": "ysbbbbbb, tartaric_acid",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+          "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+          "origin": "override",
+          "id": "konkrete",
+          "modIds": [
+            "konkrete"
+          ],
+          "name": "Konkrete",
+          "version": "1.9.9",
+          "authors": "Keksuccino",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kotlinforforge-5.12.0-all.jar",
+          "sha256": "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139",
+          "origin": "override",
+          "id": "kotlinforforge",
+          "modIds": [
+            "kotlinforforge"
+          ],
+          "name": "Kotlin For Forge",
+          "version": "5.12.0",
+          "authors": "thedarkcolour",
+          "metadata": "META-INF/jarjar/thedarkcolour.kffmod-5.12.0.jar!/neoforge.mods.toml"
+        },
+        {
+          "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1-framefix.1.jar",
+          "sha256": "316a3214f78da1778bf1602279fcd0d7ea442ebda67955f547db01d0136831f4",
+          "origin": "override",
+          "id": "krypton_fnp",
+          "modIds": [
+            "krypton_fnp"
+          ],
+          "name": "Krypton FNP",
+          "version": "0.2.28.1-1.21.1-framefix.1",
+          "authors": "404, tuxed",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kubejs-neoforge-2101.7.2-build.368.jar",
+          "sha256": "28867299e7a9f02cfd74e34745fdbbb073fe4887fddbc98fd6c1ed2e87b01482",
+          "origin": "override",
+          "id": "kubejs",
+          "modIds": [
+            "kubejs"
+          ],
+          "name": "KubeJS",
+          "version": "2101.7.2-build.368",
+          "authors": "latvian.dev",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kubejs_curios_neoforge_1.21.1-1.0.4.jar",
+          "sha256": "a1ea50b512aabae8859951ea6ac94f03e425e33446b4a3c507ed5e8c3f3739ab",
+          "origin": "override",
+          "id": "kubejs_curios",
+          "modIds": [
+            "kubejs_curios"
+          ],
+          "name": "KubeJSCurios",
+          "version": "1.0.4",
+          "authors": "zhaiji",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "kubejstweaks-1.0.6.jar",
+          "sha256": "2a444fb6e0931f30acc4d5880b164cc7bc8fe24801973a75bde384996c827e8f",
+          "origin": "override",
+          "id": "kubejstweaks",
+          "modIds": [
+            "kubejstweaks"
+          ],
+          "name": "KubeJS Tweaks",
+          "version": "1.0.6",
+          "authors": "Uncandango",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "l2complements-3.1.3.jar",
+          "sha256": "94e34372f6c0ee1d36fd18eeda5f2c6676800d32d63aa250c194472c7196b8a7",
+          "origin": "override",
+          "id": "l2complements",
+          "modIds": [
+            "l2complements"
+          ],
+          "name": "L2Complements",
+          "version": "3.1.3",
+          "authors": "lcy0x1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "l2hostility-3.0.18.jar",
+          "sha256": "8821952b49c5e9b1980b4d7ccecbcfa8e957204d39ac62d8d40dff34faaaf780",
+          "origin": "override",
+          "id": "l2hostility",
+          "modIds": [
+            "l2hostility"
+          ],
+          "name": "L2Hostility",
+          "version": "3.0.18",
+          "authors": "lcy0x1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "l2library-3.0.8.jar",
+          "sha256": "26038e30873cf505bc289e28f9dcf084561b8a4929b294dd0552ba5e52505dd6",
+          "origin": "override",
+          "id": "l2library",
+          "modIds": [
+            "l2library"
+          ],
+          "name": "L2Library",
+          "version": "3.0.8",
+          "authors": "lcy0x1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "L_Ender's Cataclysm 1.21.1-3.31-optimaztion2.jar",
+          "sha256": "c6556b0686167a2b4bf66163f0871986737ed51301d38ccf3fc9d1751bd578ac",
+          "origin": "override",
+          "id": "cataclysm",
+          "modIds": [
+            "cataclysm"
+          ],
+          "name": "L_Ender's Cataclysm 1.21.1",
+          "version": "3.31-optimaztion2",
+          "authors": "L_Ender",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ldlib2-neoforge-1.21.1-2.2.17-all.jar",
+          "sha256": "858b9fdaa792aabf9bf7cb622634fdfba6a3ea80019443abbd127d5e2bfe85eb",
+          "origin": "override",
+          "id": "ldlib2",
+          "modIds": [
+            "ldlib2"
+          ],
+          "name": "LowDragLib2",
+          "version": "2.2.17",
+          "authors": "KilaBash",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "libIPN-neoforge-1.21.1-6.6.3.jar",
+          "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
+          "origin": "override",
+          "id": "libipn",
+          "modIds": [
+            "libipn"
+          ],
+          "name": "libIPN",
+          "version": "6.6.3",
+          "authors": "Mirinimi\n",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "libjf-3.17.7+forge.jar",
+          "sha256": "1617ee79d44d04596d79522e339a6001f9f0478229594473d23900f1f8411da4",
+          "origin": "override",
+          "id": "libjf",
+          "modIds": [
+            "libjf"
+          ],
+          "name": "LibJF",
+          "version": "3.17.7+forge",
+          "authors": "JFronny",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "lionfishapi-3.1.jar",
+          "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6",
+          "origin": "override",
+          "id": "lionfishapi",
+          "modIds": [
+            "lionfishapi"
+          ],
+          "name": "lionfishapi",
+          "version": "3.1",
+          "authors": "L_Ender",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+          "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+          "origin": "override",
+          "id": "lithium",
+          "modIds": [
+            "lithium"
+          ],
+          "name": "Lithium",
+          "version": "0.15.4+mc1.21.1",
+          "authors": "2No2Name, JellySquid",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "lootjs-neoforge-1.21.1-3.7.0.jar",
+          "sha256": "d168fd80f45e5f23dced8a54fdee87347a4c7fc6ccd9c76d30ae4d067ba9c60a",
+          "origin": "override",
+          "id": "lootjs",
+          "modIds": [
+            "lootjs"
+          ],
+          "name": "LootJS",
+          "version": "1.21.1-3.7.0",
+          "authors": "AlmostReliable",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "lootr-neoforge-1.21.1-1.11.37.121.jar",
+          "sha256": "ba02303c6dfec4658a17d1cdc743c8f5335799ed8b2f2103dc95f896745b1262",
+          "origin": "override",
+          "id": "lootr",
+          "modIds": [
+            "lootr"
+          ],
+          "name": "Lootr",
+          "version": "1.21.1-1.11.37.121",
+          "authors": "Noobanidus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "lukis-crazy-chambers-1.0.2.jar",
+          "sha256": "59dde0047528843664309b546a9fbd7afa8a065472f6fefd457fe6a40fad23ef",
+          "origin": "override",
+          "id": "mr_lukis_crazychambers",
+          "modIds": [
+            "mr_lukis_crazychambers"
+          ],
+          "name": "Luki's Crazy Chambers",
+          "version": "1.0.2",
+          "authors": "lukidonu",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mafglib-0.4.3+mc1.21.1.jar",
+          "sha256": "d40789ad40e5643ae232a07b4535135fe56585c12538bc30158076f956aab081",
+          "origin": "override",
+          "id": "mafglib",
+          "modIds": [
+            "mafglib",
+            "malilib"
+          ],
+          "name": "MaFgLib",
+          "version": "0.4.3+mc1.21.1",
+          "authors": "TexTrue, CagayakeGirls",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "maid_restaurant-0.2.9+motiquies-metadata.1.jar",
+          "sha256": "abe85b3883185827d18a55e666692a19eb4f9d39ea899407bc61c84190176e36",
+          "origin": "override",
+          "id": "maid_restaurant",
+          "modIds": [
+            "maid_restaurant"
+          ],
+          "name": "Maid Restaurant",
+          "version": "0.2.9+motiquies.metadata.1",
+          "authors": "摸里傻",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "maidsoulkitchen-1.21.1-beta-v0.2.0.jar",
+          "sha256": "cb61df253f8c4170e9ac99ce2729ec0fbf949f64d080a569c7fe9fb49ec68087",
+          "origin": "override",
+          "id": "maidsoulkitchen",
+          "modIds": [
+            "maidsoulkitchen"
+          ],
+          "name": "Maidsoul Kitchen",
+          "version": "0.2.0",
+          "authors": "Azumic, DemSum",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.jar",
+          "sha256": "7b24ce1007c57aefd9e444c4470c5064feaf4e16e7198ae5049e98f103fb5049",
+          "origin": "override",
+          "id": "muhc",
+          "modIds": [
+            "muhc"
+          ],
+          "name": "MaidUseHandCrank",
+          "version": "1.6.2",
+          "authors": "sch246",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mapsyncer-motiquies-snapshot-neoforge-1.21.1.jar",
+          "sha256": "b6a32c555f103ea4aab6163ea008da730296ace74cc8cabd26456fb32582a540",
+          "origin": "override",
+          "id": "mapsyncer",
+          "modIds": [
+            "mapsyncer"
+          ],
+          "name": "MapSyncer",
+          "version": "1.0.4-neoforge-1.21",
+          "authors": "Ruo_Chen",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "maxhealthfix-neoforge-1.21.1-21.1.4.jar",
+          "sha256": "762f7ecc02070781119ba50d82c79a5d8c512bb8c78f6dfae0bcc667f7430105",
+          "origin": "override",
+          "id": "maxhealthfix",
+          "modIds": [
+            "maxhealthfix"
+          ],
+          "name": "MaxHealthFix",
+          "version": "21.1.4",
+          "authors": "Darkhax",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mechanicals-1.21.1-1.1.4.jar",
+          "sha256": "0a988cab2340c867b500cf3daf689cd2f375549ebff0c2e0b6d9134c901bffc9",
+          "origin": "override",
+          "id": "mechanicals",
+          "modIds": [
+            "mechanicals"
+          ],
+          "name": "Mechanicals Lib",
+          "version": "1.1.4",
+          "authors": "oierbravo",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "medieval_buildings_end_edition-1.21.1-1.0.4-neoforge.jar",
+          "sha256": "d11b62c633c739426c6b5812f6b1162265323e981a75ee2517b51ff78e7c20d4",
+          "origin": "override",
+          "id": "medievalend",
+          "modIds": [
+            "medievalend"
+          ],
+          "name": "Medieval Buildings [The End Edition]",
+          "version": "1.0.4",
+          "authors": "Lupin, Craft1x",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "melody_neoforge_1.0.10_MC_1.21.jar",
+          "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+          "origin": "override",
+          "id": "melody",
+          "modIds": [
+            "melody"
+          ],
+          "name": "Melody",
+          "version": "1.0.10",
+          "authors": "Keksuccino",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mes-1.3.5-1.21.jar",
+          "sha256": "7e30f4bda5cdf2d1f1d824434cb0587e79928f9c2e0a5c777364e7e52ddb430b",
+          "origin": "override",
+          "id": "mes",
+          "modIds": [
+            "mes"
+          ],
+          "name": "Moog's End Structures",
+          "version": "1.3.5-1.21",
+          "authors": "FinnDog",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mighty_mail-neoforge-1.21.1-1.1.4.jar",
+          "sha256": "ce5ea21cb6348769953ec68a9adb4288f033cbdfe720aa6cf7b9d78cc76526f5",
+          "origin": "override",
+          "id": "mighty_mail",
+          "modIds": [
+            "mighty_mail"
+          ],
+          "name": "Mighty Mail",
+          "version": "1.1.4",
+          "authors": "MrCrayfish",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "migration-resource-overlay-1.2.0+mc1.21.1-candidate13.jar",
+          "sha256": "bccb7d7cf8019d8895a081d563e578712d7cdf93da0ad9eafb31067439c62862",
+          "origin": "override",
+          "id": "migration_resource_overlay",
+          "modIds": [
+            "migration_resource_overlay"
+          ],
+          "name": "Migration Resource Error Overlay",
+          "version": "1.2.0+mc1.21.1-candidate13",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mineastr-neoforge-1.21.1-0.8.jar",
+          "sha256": "9afc77d550f31f99a7513a57777fb8623f29c4c4f9015496e2aa439e4aff08ec",
+          "origin": "override",
+          "id": "mineastr",
+          "modIds": [
+            "mineastr"
+          ],
+          "name": "MineAstr",
+          "version": "0.8",
+          "authors": "Hgit-1,(editor：Guliac_Chenut, YU322142)",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mishanguc-1.6.1-1.21.1-migration.1.jar",
+          "sha256": "4fe5146ccc01dbb30bfd1d2ffe4caeaf590e7f24f5d8159028e1865eaa8625dd",
+          "origin": "override",
+          "id": "mishanguc",
+          "modIds": [
+            "mishanguc"
+          ],
+          "name": "Mishang Urban Construction",
+          "version": "1.6.1",
+          "authors": "SolidBlock",
+          "metadata": "fabric.mod.json"
+        },
+        {
+          "file": "mishanguc-pale-oak-equivalence-backport-1.6.3-beta.5-equivalence.1+mc1.21.1.jar",
+          "sha256": "1e378d0dd82f7858eca36ae28fbb26b8a9a93b77dda31ead5a48bceb043ff6c4",
+          "origin": "override",
+          "id": "mishanguc_pale_oak_equivalence",
+          "modIds": [
+            "mishanguc_pale_oak_equivalence"
+          ],
+          "name": "Mishang UC Pale Oak Equivalence Backport",
+          "version": "1.6.3-beta.5-equivalence.1+mc1.21.1",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "modernfix-neoforge-5.27.20+mc1.21.1.jar",
+          "sha256": "6f367ea4002c39e3cfe27e0a0be1008880a4b35a8482a78a437cfb9d8ee38273",
+          "origin": "override",
+          "id": "modernfix",
+          "modIds": [
+            "modernfix"
+          ],
+          "name": "ModernFix",
+          "version": "5.27.20+mc1.21.1",
+          "authors": "embeddedt",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "modulargolems-3.1.40.jar",
+          "sha256": "252db0d3ccfc99e9dc2c4d26078f1e3c1437117e5601a8b54f6881bd480e4771",
+          "origin": "override",
+          "id": "modulargolems",
+          "modIds": [
+            "modulargolems"
+          ],
+          "name": "Modular Golems",
+          "version": "3.1.40",
+          "authors": "lcy0x1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "moti-fluid-cardboard-compat-0.1.0-localtest.jar",
+          "sha256": "bc3bc410ce1fd553d6a7f48241131f32903a26b6cb867c57465fc9ebbdcfb8c1",
+          "origin": "override",
+          "id": "moti_fluid_cardboard_compat",
+          "modIds": [
+            "moti_fluid_cardboard_compat"
+          ],
+          "name": "Motiquies Waterproof Cardboard Save Compatibility",
+          "version": "0.1.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-android-client-compat-0.1.4.jar",
+          "sha256": "de40311988c432c6d7f19728fd8bbed3646ae23fb6681bcafa30cec395814895",
+          "origin": "override",
+          "id": "motiquies_android_client_compat",
+          "modIds": [
+            "motiquies_android_client_compat"
+          ],
+          "name": "Motiquies Android Client Compatibility",
+          "version": "0.1.4",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-android-lowmemory-0.1.0.jar",
+          "sha256": "dd7651ca2a108474ef8802570ae8094012b5ea8b0b726f68f466a9923bf19830",
+          "origin": "override",
+          "id": "motiquies_android_lowmemory",
+          "modIds": [
+            "motiquies_android_lowmemory"
+          ],
+          "name": "Motiquies Android Low Memory",
+          "version": "0.1.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-client-migration-0.3.25.jar",
+          "sha256": "459ae2ccf8638ca56cc4ce37fd4ac4d95a1b8bb34c40231157edecbfe053b0f9",
+          "origin": "override",
+          "id": "motiquies_client_migration",
+          "modIds": [
+            "motiquies_client_migration"
+          ],
+          "name": "Motiquies Client Migration",
+          "version": "0.3.25",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-compat-e31-0.0.1.jar",
+          "sha256": "6c1c0e88cd1cf496cca45a890f2beb37935e6ca68842f0df5768c09f22778b61",
+          "origin": "override",
+          "id": "motiquies_compat_e31",
+          "modIds": [
+            "motiquies_compat_e31"
+          ],
+          "name": "Motiquies E31 Compatibility Candidate",
+          "version": "0.0.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-dh-android-native-0.1.3.jar",
+          "sha256": "17ff7d7eac7f94546c839cf1478ec83752c53fb498d0f6485a34f6f2c9a675c8",
+          "origin": "override",
+          "id": "motiquies_dh_android",
+          "modIds": [
+            "motiquies_dh_android"
+          ],
+          "name": "Motiquies Android DH Zstd",
+          "version": "0.1.3",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-gd656-online-count-0.2.0.jar",
+          "sha256": "e1d0a77353ee54eb8b07881725fdb7fbd45032bd8287054ffbc502fc733a466d",
+          "origin": "override",
+          "id": "motiquies_tab_count",
+          "modIds": [
+            "motiquies_tab_count"
+          ],
+          "name": "Motiquies GD656 Online Count",
+          "version": "0.2.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-map-facing-0.1.0-isolated.jar",
+          "sha256": "0be23b3d261db8386892442314f72bfbc68fd4baf8431bb09c3e51e18f7fd214",
+          "origin": "override",
+          "id": "motiquies_map_facing",
+          "modIds": [
+            "motiquies_map_facing"
+          ],
+          "name": "Motiquies Map Facing",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-menus-0.2.4.jar",
+          "sha256": "f083fa1db69fe41af8ccd7c0b19d1e06830dda0f1fcbee29958085fb23dcad69",
+          "origin": "override",
+          "id": "motiquies_menus",
+          "modIds": [
+            "motiquies_menus"
+          ],
+          "name": "Motiquies Menus",
+          "version": "0.2.4",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-patchouli-flagged-icons-1.0.0.jar",
+          "sha256": "d607d69389dd76f4f5b7bf7548495fab7248f4c77e58841a8bac3f33921b1ef1",
+          "origin": "override",
+          "id": "motiquies_patchouli_flagged_icons",
+          "modIds": [
+            "motiquies_patchouli_flagged_icons"
+          ],
+          "name": "Motiquies Patchouli Flagged Icons",
+          "version": "1.0.0",
+          "authors": "Motiquies maintainers",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-patchouli-jei-keys-1.0.0.jar",
+          "sha256": "cccbf3491c74178cc643012b5b1ea6a714b3ad967915d01f190306e634356ed1",
+          "origin": "override",
+          "id": "motiquies_patchouli_jei_keys",
+          "modIds": [
+            "motiquies_patchouli_jei_keys"
+          ],
+          "name": "Motiquies Patchouli JEI Keys",
+          "version": "1.0.0",
+          "authors": "Motiquies maintainers",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-pattern-schematics-disconnect-fix-0.0.1.jar",
+          "sha256": "e833b8368a350b0522988fa03d98377edff805243cf49e5d229de724fc910318",
+          "origin": "override",
+          "id": "motiquies_pattern_disconnect",
+          "modIds": [
+            "motiquies_pattern_disconnect"
+          ],
+          "name": "Motiquies Pattern Schematics Disconnect Fix",
+          "version": "0.0.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-phantom-fluid-compat-0.2.1-PROTOTYPE.jar",
+          "sha256": "6b7bfa681f2ab60cd3e6360ded015dfd2a325beda804fd3ad626efa971ca86aa",
+          "origin": "override",
+          "id": "motiquies_phantom_fluid_compat",
+          "modIds": [
+            "motiquies_phantom_fluid_compat"
+          ],
+          "name": "Motiquies Phantom Fluid 1.3.1 Compatibility",
+          "version": "0.2.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-punchy-tacz-lookup-0.1.0-isolated.jar",
+          "sha256": "a8ae05f6d12fbd43fd2f29fd206ec870036b8bb939f669d245100feb6a63c54e",
+          "origin": "override",
+          "id": "motiquies_punchy_tacz_lookup",
+          "modIds": [
+            "motiquies_punchy_tacz_lookup"
+          ],
+          "name": "Motiquies Punchy TaCZ Lookup",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-railways-atlas-0.1.0-isolated.jar",
+          "sha256": "f294af3ae3b2bfe00fd37371d6cd9f88627c75983e3dd1174a5cdcb0ec0b35a6",
+          "origin": "override",
+          "id": "motiquies_railways_atlas",
+          "modIds": [
+            "motiquies_railways_atlas"
+          ],
+          "name": "Motiquies Railways Atlas Compatibility",
+          "version": "0.1.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-restaurant-workpoint-1.1.0-test.jar",
+          "sha256": "3335abba919c19c9edf1d2b6829a9f2d72fc8f4421abfc11ddac9a6808a3efe0",
+          "origin": "override",
+          "id": "motiquies_restaurant_workpoint",
+          "modIds": [
+            "motiquies_restaurant_workpoint"
+          ],
+          "name": "Motiquies Restaurant Workpoint Compatibility",
+          "version": "1.1.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-sable-android-qa-0.0.1.jar",
+          "sha256": "0a854ddfcc7c7ea692ffa6a9ec0f228a413e9142ede343dea4484e8a4ad5e43a",
+          "origin": "override",
+          "id": "motiquies_sable_android_qa",
+          "modIds": [
+            "motiquies_sable_android_qa"
+          ],
+          "name": "Motiquies Sable Android QA",
+          "version": "0.0.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-sable-portal-compat-0.1.0-isolated.jar",
+          "sha256": "c5fc95b8bb220f01394d421aed4b3d899626f3cbffc3c5ebc0dfe30827fbcf02",
+          "origin": "override",
+          "id": "motiquies_sable_portal_compat",
+          "modIds": [
+            "motiquies_sable_portal_compat"
+          ],
+          "name": "Motiquies Sable Portal Compatibility",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-shader-compat-b10-0.0.1.jar",
+          "sha256": "459e2458375265c961f4414240537f7afcf35c9adbe763f16e8c1bf17f18ffc8",
+          "origin": "override",
+          "id": "motiquies_shader_compat",
+          "modIds": [
+            "motiquies_shader_compat"
+          ],
+          "name": "Motiquies DH Pass Synchronization Candidate",
+          "version": "0.0.1",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-tom-jei-isolation-1.0.3-production.jar",
+          "sha256": "9514bd39d0641ee3ead5f4abf00d34b2b5e12d67a95bfe14f9a1fa9f53208b37",
+          "origin": "override",
+          "id": "motiquies_tom_jei_isolation",
+          "modIds": [
+            "motiquies_tom_jei_isolation"
+          ],
+          "name": "Motiquies Tom / JEI Search Isolation",
+          "version": "1.0.3-production",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-wilderness-26.3-parity-0.1.1-ui-qa.jar",
+          "sha256": "ce0daedc0f55d2cd63e9c3c319caebdde3ca1d0bc03497a0801f069383251029",
+          "origin": "override",
+          "id": "motiquies_wilderness",
+          "modIds": [
+            "motiquies_wilderness"
+          ],
+          "name": "Motiquies Wilderness",
+          "version": "0.1.1-ui-qa",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies-wilderness-jei-0.1.0-isolated.jar",
+          "sha256": "450aaf6dbc73c167b3f7253c217cf929d37416690b30dfe37eb0e49431aa0f46",
+          "origin": "override",
+          "id": "motiquies_wilderness_jei",
+          "modIds": [
+            "motiquies_wilderness_jei"
+          ],
+          "name": "Motiquies Wilderness JEI",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "motiquies_pottery_compat-0.3.0-isolated.jar",
+          "sha256": "2510a34f049e030a6dd6a62f949e175cdf3ac9fa50ea260ad56bf23cbcd8f147",
+          "origin": "override",
+          "id": "motiquies_pottery_compat",
+          "modIds": [
+            "motiquies_pottery_compat"
+          ],
+          "name": "Motiquies Pottery Compatibility",
+          "version": "0.3.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+          "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+          "origin": "override",
+          "id": "mousetweaks",
+          "modIds": [
+            "mousetweaks"
+          ],
+          "name": "Mouse Tweaks",
+          "version": "2.26.1",
+          "authors": "Ivan Molodetskikh (YaLTeR)",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "MyNethersDelight-1.21.1-1.10.2.jar",
+          "sha256": "002678f15ae0e61805d3bbd0bc8c7d7f683d63e6ab479ff8fb2518514134c4c2",
+          "origin": "override",
+          "id": "mynethersdelight",
+          "modIds": [
+            "mynethersdelight"
+          ],
+          "name": "My Nether's Delight",
+          "version": "1.10.2",
+          "authors": "SoyTutta",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "mysterious_mountain_lib-1.2.15-1.21.1.jar",
+          "sha256": "d750a23aac696222984935263baeec96e95901bbeca134d8a1018d66e6e9e2d6",
+          "origin": "override",
+          "id": "mysterious_mountain_lib",
+          "modIds": [
+            "mysterious_mountain_lib"
+          ],
+          "name": "Mysterious Mountain Lib",
+          "version": "1.2.15-1.21.1",
+          "authors": "Syameimaru Zheng",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "NaturesCompass-1.21.1-3.0.3-neoforge.jar",
+          "sha256": "6dd24f37f5d69a6f9803c00b7722f9f103647131c29415511fa01c6feced0848",
+          "origin": "override",
+          "id": "naturescompass",
+          "modIds": [
+            "naturescompass"
+          ],
+          "name": "Nature's Compass",
+          "version": "1.21.1-3.0.2-neoforge",
+          "authors": "ChaosTheDude",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "nautilus-equivalence-0.1.0-equivalence.2+mc1.21.1.jar",
+          "sha256": "01ebd831ac5d12d60965168ee10887fb9de81ce660341f420d0c51e9a1e33415",
+          "origin": "override",
+          "id": "nautilus_equivalence",
+          "modIds": [
+            "nautilus_equivalence"
+          ],
+          "name": "Nautilus Equivalence",
+          "version": "0.1.0-equivalence.2+mc1.21.1",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "netmusic-1.5.1-neoforge+mc1.21.1.jar",
+          "sha256": "54d5bd0a82af2d4e2b1cbe03d45fb2962d242ec6deca0e5b016d3092ce74dcdb",
+          "origin": "override",
+          "id": "netmusic",
+          "modIds": [
+            "netmusic"
+          ],
+          "name": "Net Music Mod",
+          "version": "1.5.1-neoforge+mc1.21.1",
+          "authors": "TartaricAcid, IMG, 郝南村, 琥珀酸, 帕金伊, SQwatermark",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+          "sha256": "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c",
+          "origin": "override",
+          "id": "noisium",
+          "modIds": [
+            "noisium"
+          ],
+          "name": "Noisium",
+          "version": "2.3.0+mc1.21-1.21.1",
+          "authors": "Steveplays28",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "nostalgia-dh-bridge-0.2.2.jar",
+          "sha256": "dc4e62b52c6f0457dd832531ce9b0797b9abad7ee81d42f1a687980ccf1712b0",
+          "origin": "override",
+          "id": "nostalgia_dh_bridge",
+          "modIds": [
+            "nostalgia_dh_bridge"
+          ],
+          "name": "Nostalgia DH Bridge",
+          "version": "0.2.2",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "obscure_tooltips-neoforge-1.21.1-4.2.2.jar",
+          "sha256": "42f0876d0c4a7d8e83231c542c00c80d6f3e0b3a12197dd94b695f8749d938d2",
+          "origin": "override",
+          "id": "obscure_tooltips",
+          "modIds": [
+            "obscure_tooltips"
+          ],
+          "name": "Obscure Tooltips",
+          "version": "4.2.2",
+          "authors": "Obscuria",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+          "sha256": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f",
+          "origin": "override",
+          "id": "packetfixer",
+          "modIds": [
+            "packetfixer"
+          ],
+          "name": "PacketFixer",
+          "version": "3.3.1",
+          "authors": "TonimatasDEV",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "particular-1.21.1-NeoForge-1.5.5.jar",
+          "sha256": "9911906ae0d883a617ce950ff4f1833bd9e379c5b221df18a2b3e09556f84b2a",
+          "origin": "override",
+          "id": "particular",
+          "modIds": [
+            "particular"
+          ],
+          "name": "Particular Reforged",
+          "version": "1.5.5",
+          "authors": "Leclowndu93150",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Patchouli-1.21.1-92-NEOFORGE.jar",
+          "sha256": "579f23933f1db9569f35f7770b9f2b0b6592a9389d7b3411272487bf5c77c98d",
+          "origin": "override",
+          "id": "patchouli",
+          "modIds": [
+            "patchouli"
+          ],
+          "name": "Patchouli",
+          "version": "1.21.1-92-NEOFORGE",
+          "authors": "Vazkii",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Placebo-1.21.1-9.9.1.jar",
+          "sha256": "42c90bc43800558b9322bd60faa9011d6694e66a87b7e6b3b9f51fa735b527ea",
+          "origin": "override",
+          "id": "placebo",
+          "modIds": [
+            "placebo"
+          ],
+          "name": "Placebo",
+          "version": "9.9.1",
+          "authors": "Shadows_of_Fire",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+          "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+          "origin": "override",
+          "id": "playeranimator",
+          "modIds": [
+            "playeranimator"
+          ],
+          "name": "Player Animator",
+          "version": "2.0.4+1.21.1",
+          "authors": "KosmX",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "polymorph-neoforge-1.1.0+1.21.1.jar",
+          "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+          "origin": "override",
+          "id": "polymorph",
+          "modIds": [
+            "polymorph"
+          ],
+          "name": "Polymorph",
+          "version": "1.1.0+1.21.1",
+          "authors": "Illusive Soulworks",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "potted-farms-1.1.1-equivalence3.jar",
+          "sha256": "3e58a5c5cf33de59da08b175867c482cad6d0bebfaf5b07f6d5653646d74ba41",
+          "origin": "override",
+          "id": "mr_potted_farms",
+          "modIds": [
+            "mr_potted_farms"
+          ],
+          "name": "Potted Farms",
+          "version": "1.1.1",
+          "authors": "Pepsied",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "powerful_dummy-21-0.0.9-hotfix.jar",
+          "sha256": "5e273464b3bce2a177aaebefe2600b64f2e04846373451db38ed6ca90b2bca6f",
+          "origin": "override",
+          "id": "powerful_dummy",
+          "modIds": [
+            "powerful_dummy"
+          ],
+          "name": "Powerful Dummy",
+          "version": "21-0.0.9-hotfix",
+          "authors": "WhiseNT",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "prickle-neoforge-1.21.1-21.1.11.jar",
+          "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
+          "origin": "override",
+          "id": "prickle",
+          "modIds": [
+            "prickle"
+          ],
+          "name": "PrickleMC",
+          "version": "21.1.11",
+          "authors": "Darkhax",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "punchy-3.2b-neoforge-1.21.1.jar",
+          "sha256": "05c8258943d9cbd9aec4c929b78d00a4d42eb6126fbed761dc2f4bef3affdbbd",
+          "origin": "override",
+          "id": "punchy",
+          "modIds": [
+            "punchy"
+          ],
+          "name": "Punchy",
+          "version": "3.2b",
+          "authors": "Punchy",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar",
+          "sha256": "00069866c4c6bb67ee5192d1b425d46e6a1601dc598e61bd10b67ba5fa8b029c",
+          "origin": "override",
+          "id": "puzzleslib",
+          "modIds": [
+            "puzzleslib"
+          ],
+          "name": "Puzzles Lib",
+          "version": "21.1.52",
+          "authors": "Fuzs",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "railways-0.2.1+neoforge-mc1.21.1.jar",
+          "sha256": "beb9032a5377cfcee27d79e2dd6dfa2de7abcf049abe4817c3adf618b44ed671",
+          "origin": "override",
+          "id": "railways",
+          "modIds": [
+            "railways"
+          ],
+          "name": "Create: Steam 'n' Rails 1.21.1",
+          "version": "0.2.1+neoforge-mc1.21.1",
+          "authors": "PoppyBlossom, Chameleon538, gblfxt",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "reddensstonelantern-1.0.4-neoforge-1.21.1.jar",
+          "sha256": "401bc898c2d11de178a8cdd1225874940e5a3a3baa9a2cc1137f817b6a8ed53e",
+          "origin": "override",
+          "id": "reddensstonelantern",
+          "modIds": [
+            "reddensstonelantern"
+          ],
+          "name": "Redden's Stone Lanterns",
+          "version": "1.0.4",
+          "authors": "ReddenFish, MCreator",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "repurposed_structures-7.5.17+1.21.1-neoforge.jar",
+          "sha256": "8299ac9bedb488d65bae351d529caad6a9072dc59f46bc50d599525efa882a34",
+          "origin": "override",
+          "id": "repurposed_structures",
+          "modIds": [
+            "repurposed_structures"
+          ],
+          "name": "Repurposed Structures",
+          "version": "7.5.17+1.21.1-neoforge",
+          "authors": "TelepathicGrunt",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+          "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+          "origin": "override",
+          "id": "resourcefulconfig",
+          "modIds": [
+            "resourcefulconfig"
+          ],
+          "name": "Resourcefulconfig",
+          "version": "3.0.11",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "resourcefullib-neoforge-1.21-3.0.12.jar",
+          "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+          "origin": "override",
+          "id": "resourcefullib",
+          "modIds": [
+            "resourcefullib"
+          ],
+          "name": "Resourceful Lib",
+          "version": "3.0.12",
+          "authors": "ThatGravyBoat, Epic_Oreo",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "respackopts-4.14.0+1.21.1.forge.4.jar",
+          "sha256": "e5c505097ddac82abf351808473f8fb4c8eb24f3a7cf1e6333644f708b4dbc65",
+          "origin": "override",
+          "id": "respackopts",
+          "modIds": [
+            "respackopts"
+          ],
+          "name": "Resource Pack Options",
+          "version": "4.14.0+1.21.1.forge.4",
+          "authors": "JFronny",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "respawn-pitch-compat-1.0.0+mc1.21.1.jar",
+          "sha256": "fd71d70cefac0d4068df854d856d612e1103aecd38c0321f195d729d4042a5a9",
+          "origin": "override",
+          "id": "respawn_pitch_compat",
+          "modIds": [
+            "respawn_pitch_compat"
+          ],
+          "name": "Respawn Pitch Compatibility",
+          "version": "1.0.0+mc1.21.1",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Retraining-neoforge-1.21-2.0.0.jar",
+          "sha256": "5af5827a3035daab71b7a534face245c64237e5521c6c8125628ca116fe8aa26",
+          "origin": "override",
+          "id": "retraining",
+          "modIds": [
+            "retraining"
+          ],
+          "name": "Retraining",
+          "version": "2.0.0",
+          "authors": "Mrbysco, ShyNieke",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "rhino-2101.2.7-build.85.jar",
+          "sha256": "95df92ce578b2504cb16d8c9fc285303bf062eb15452246a18e57b7cf091c19a",
+          "origin": "override",
+          "id": "rhino",
+          "modIds": [
+            "rhino"
+          ],
+          "name": "Rhino",
+          "version": "2101.2.7-build.85",
+          "authors": "latvian.dev, Mozilla",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+          "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+          "origin": "override",
+          "id": "ritchiesprojectilelib",
+          "modIds": [
+            "ritchiesprojectilelib"
+          ],
+          "name": "Ritchie's Projectile Library",
+          "version": "2.1.2",
+          "authors": "rbasamoyai",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "sable-neoforge-1.21.1-1.2.2.1.jar",
+          "sha256": "591fc29f21095c1a7d69c88674b21e49f781a8cb1abd0a430905c0874e1ea7dd",
+          "origin": "override",
+          "id": "sable",
+          "modIds": [
+            "sable"
+          ],
+          "name": "Sable",
+          "version": "1.2.2",
+          "authors": "RyanHCode",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "sable-schematic-api-0.2.6.jar",
+          "sha256": "7694e38d73249defa9d6e1aa7d35a0e1e106c0cbedc460efe40441196f0635a9",
+          "origin": "override",
+          "id": "sable_schematic_api",
+          "modIds": [
+            "sable_schematic_api"
+          ],
+          "name": "Sable Schematic API",
+          "version": "0.2.6",
+          "authors": "Rew1nd",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
+          "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+          "origin": "override",
+          "id": "searchables",
+          "modIds": [
+            "searchables"
+          ],
+          "name": "Searchables",
+          "version": "1.0.2",
+          "authors": "Jaredlll08",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "serverwarashi-1.0.2.jar",
+          "sha256": "fc27b5a0876d6f6a2cd230efd57bc5b31c2fba92709662d03575b1a20e122875",
+          "origin": "override",
+          "id": "serverwarashi",
+          "modIds": [
+            "serverwarashi"
+          ],
+          "name": "ServerWarashi",
+          "version": "1.0.2",
+          "authors": "MoePus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "showcaseitem-1.21.1-1.1.0.jar",
+          "sha256": "384d87e7dfb6c36c73ec264f7c0d20758d45ab9eb1eee00ecaa3bc06b2340e63",
+          "origin": "override",
+          "id": "showcaseitem",
+          "modIds": [
+            "showcaseitem"
+          ],
+          "name": "Showcase Item",
+          "version": "1.21.1-1.1.0",
+          "authors": "Ultramega",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "SimpleBackups-1.21-4.0.18.jar",
+          "sha256": "6ca9a590a8607263379c334a1f516396b5e28122ed00c13771d1e1669541e8d6",
+          "origin": "override",
+          "id": "simplebackups",
+          "modIds": [
+            "simplebackups"
+          ],
+          "name": "Simple Backups",
+          "version": "1.21-4.0.18",
+          "authors": "MelanX",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "simpletomb-1.21.1-1.4.4.jar",
+          "sha256": "bb9f1ccf10d88648534ac6fa8d688c2b56713b2bc5e3475b7a5f3b527b7e1c76",
+          "origin": "override",
+          "id": "simpletomb",
+          "modIds": [
+            "simpletomb"
+          ],
+          "name": "Simple Tombstone",
+          "version": "1.21.1-1.4.4",
+          "authors": "Lothrazar, Corail31",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "simulated_gauges-1.1.0.jar",
+          "sha256": "20295fda5d87bcbb32a8a566570383d5f1e68464953f151ac060e0b6f8907006",
+          "origin": "override",
+          "id": "simulated_gauges",
+          "modIds": [
+            "simulated_gauges"
+          ],
+          "name": "Simulated Gauges",
+          "version": "1.1.0",
+          "authors": "TechTastic",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "smart_bounds-1.0.0.jar",
+          "sha256": "0240f90b62401ef6edf30714cb0eefbbc104be629a9e595383ddf3ac898718b5",
+          "origin": "override",
+          "id": "smart_bounds",
+          "modIds": [
+            "smart_bounds"
+          ],
+          "name": "Create: Smart Bounds",
+          "version": "1.0.0",
+          "authors": "LiukRast",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "smrb-1.0.0.jar",
+          "sha256": "91642737aad509ba39d66ed62eec56e7df47d76853913e4c862dca4421cf0dc1",
+          "origin": "override",
+          "id": "smrb",
+          "modIds": [
+            "smrb"
+          ],
+          "name": "SaveMyRecipeBook",
+          "version": "1.0.0",
+          "authors": "MoePus",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "smsn-neoforge-1.4.3-1.21.1.jar",
+          "sha256": "52af12f26e469759aa073a1d9d0badab4ae54b2994441f914d29fdb04e3fe4e6",
+          "origin": "override",
+          "id": "smsn",
+          "modIds": [
+            "smsn"
+          ],
+          "name": "Save My Shit Network",
+          "version": "1.4.3-1.21.1",
+          "authors": "Gizmo",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "sootychimneys-neoforge-1.3.5.jar",
+          "sha256": "e492f89c632b423c60f2a6f91386133f3a31e6e02ea9970f9ef30ece5fce41d4",
+          "origin": "override",
+          "id": "sootychimneys",
+          "modIds": [
+            "sootychimneys"
+          ],
+          "name": "Sooty Chimneys",
+          "version": "1.3.5",
+          "authors": "mortuusars",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "spark-1.10.124-neoforge.jar",
+          "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+          "origin": "override",
+          "id": "spark",
+          "modIds": [
+            "spark"
+          ],
+          "name": "spark",
+          "version": "1.10.124",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "structure_layout_optimizer-neoforge-1.0.12.jar",
+          "sha256": "ef8eb29c5c4f111c74a49d379843e4c2f51d11b28c8116a49be13636c83f4385",
+          "origin": "override",
+          "id": "structure_layout_optimizer",
+          "modIds": [
+            "structure_layout_optimizer"
+          ],
+          "name": "Structure Layout Optimizer",
+          "version": "1.0.12",
+          "authors": "TelepathicGrunt",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "StructureCompass-1.21-4.0.0.jar",
+          "sha256": "d5409479af7220ae86425a3d6244b3f7b7b794fb1cf66e5f4434e9204686af7d",
+          "origin": "override",
+          "id": "structurecompass",
+          "modIds": [
+            "structurecompass"
+          ],
+          "name": "Structure Compass Mod",
+          "version": "4.0.0",
+          "authors": "Mrbysco",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "struts-1.3.0.jar",
+          "sha256": "0d14b832cc0ba05eb1311e6195a98684fc03b16be1ee65f47cc916716eeb650a",
+          "origin": "override",
+          "id": "struts",
+          "modIds": [
+            "struts"
+          ],
+          "name": "Strut Your Stuff",
+          "version": "1.3.0",
+          "authors": "Cake",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+          "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+          "origin": "override",
+          "id": "supermartijn642configlib",
+          "modIds": [
+            "supermartijn642configlib"
+          ],
+          "name": "SuperMartijn642's Config Library",
+          "version": "1.1.8",
+          "authors": "SuperMartijn642",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "synaxis-1.2.1.jar",
+          "sha256": "3cc00f2aa6d59a230467198b33b68db9b0b6ada4855998231485299bfceafa9c",
+          "origin": "override",
+          "id": "synaxis",
+          "modIds": [
+            "synaxis"
+          ],
+          "name": "Synaxis",
+          "version": "1.2.1",
+          "authors": "Rew1nd",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+          "sha256": "f07dc9cab8c3baa27bbbb740e38c30512cae38972d5d4792a3c0d21bc82ad601",
+          "origin": "override",
+          "id": "tacz",
+          "modIds": [
+            "tacz"
+          ],
+          "name": "Timeless & Classics Guns: Zero",
+          "version": "1.2.0-hotfix",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "takesapillage-neoforge-1.0.12+mc1.21.1.jar",
+          "sha256": "4b44199db0a965d6cdb420025544e18d35d81fa70ee75f564f3b705ff550cf98",
+          "origin": "override",
+          "id": "takesapillage",
+          "modIds": [
+            "takesapillage"
+          ],
+          "name": "It Takes a Pillage Continuation",
+          "version": "1.0.12",
+          "authors": "izofar, Faboslav",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+          "origin": "override",
+          "id": "terrablender",
+          "modIds": [
+            "terrablender"
+          ],
+          "name": "TerraBlender",
+          "version": "4.1.0.8",
+          "authors": "Adubbz",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "TinySkeletons-v21.1.0-1.21.1-NeoForge.jar",
+          "sha256": "cf3b5094c2619bd7e7951a3d4a2c553b9ead3932ebdb4ac577f9599461261da9",
+          "origin": "override",
+          "id": "tinyskeletons",
+          "modIds": [
+            "tinyskeletons"
+          ],
+          "name": "Tiny Skeletons",
+          "version": "21.1.0",
+          "authors": "Fuzs",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "toms_storage-neoforge-1.21.1-2.4.1-perf5.2.jar",
+          "sha256": "35851f83707f11afa52113f8424e3c99c1d67ebc1e2f76b8ea938dc7be6ab740",
+          "origin": "override",
+          "id": "toms_storage",
+          "modIds": [
+            "toms_storage"
+          ],
+          "name": "Tom's Simple Storage Mod - Unofficial Stability Fork",
+          "version": "2.4.1-perf5.2",
+          "authors": "tom5454; YU322142 (fork maintainer)",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "torchmaster-neoforge-1.21.1-21.1.5-beta.jar",
+          "sha256": "d4ad13d09031d42857edfad83ef31303007a659e75486871ecdcd27efdd0fedd",
+          "origin": "override",
+          "id": "torchmaster",
+          "modIds": [
+            "torchmaster"
+          ],
+          "name": "Torchmaster",
+          "version": "21.1.5-beta",
+          "authors": "Xalcon",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar",
+          "sha256": "32be64dd058b7a91f90107972d104bdc0946d858e690d4c72032f64873f9b15b",
+          "origin": "override",
+          "id": "touhou_little_maid",
+          "modIds": [
+            "touhou_little_maid"
+          ],
+          "name": "Touhou Little Maid",
+          "version": "1.5.3-neoforge+mc1.21.1",
+          "authors": "TartaricAcid, Snownee, Succinum, Pajinyi, Zhi_Ban, CrystalizedSun, Foky, ZeniCrow, Paulzzh, Yuriscat, Lappland162",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "tracks-neoforge-1.21.1-1.0.1.jar",
+          "sha256": "3119fa84955907fd734ef77f2296ec2e546f4442bc3ae13b04046c5d71f61ccf",
+          "origin": "override",
+          "id": "tracks",
+          "modIds": [
+            "tracks"
+          ],
+          "name": "Create Tracks",
+          "version": "1.0.1",
+          "authors": "qwxon",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "tradeworks-1.0.7.jar",
+          "sha256": "661c1849e68ae5cb38c6e1871222067dc21858e9a966e3c61365596d3c9374da",
+          "origin": "override",
+          "id": "tradeworks",
+          "modIds": [
+            "tradeworks"
+          ],
+          "name": "Create: Tradeworks",
+          "version": "1.0.7",
+          "authors": "LiukRast",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "trading_floor-3.0.12.jar",
+          "sha256": "baf8f23ccddb8da5b674fe309e8007ddb5042ebab2fdeb4d2663448db53a5f3a",
+          "origin": "override",
+          "id": "trading_floor",
+          "modIds": [
+            "trading_floor"
+          ],
+          "name": "Create: Trading Floor",
+          "version": "3.0.12",
+          "authors": "Cake, Tazer",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "trueuuid-1.2.1-neoforge-1.21.1.jar",
+          "sha256": "a3de790bafff4d96313c4db6b06fe87f1cd3fbd94f5cb79208ad104419852550",
+          "origin": "override",
+          "id": "trueuuid",
+          "modIds": [
+            "trueuuid"
+          ],
+          "name": "TrueUUID",
+          "version": "1.2.1",
+          "authors": "F1xGOD, Wish, YuWan",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "tt20-0.8.4+mc1.21.1-neoforge.jar",
+          "sha256": "a6b05d9d890d4b77d8ffa593708d20f4e778a365e4cf9612c78dfd0266bea3d8",
+          "origin": "override",
+          "id": "tt20",
+          "modIds": [
+            "tt20"
+          ],
+          "name": "TT20",
+          "version": "0.8.4",
+          "authors": "JX_Snack, Lemonnik",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "ultramarine-1.21.1-0.7.jar",
+          "sha256": "91537fe70699f6c44eea9d86c1b4ea0e1883dd38855b1d55e17018e7275f3d03",
+          "origin": "override",
+          "id": "ultramarine",
+          "modIds": [
+            "ultramarine"
+          ],
+          "name": "Ultramarine",
+          "version": "0.7",
+          "authors": "Soul_Shadow, LocusAzzurro",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "umapyoi-1.4.12-1.21.1.jar",
+          "sha256": "b116cc06eb8144af264b50ad378864915343f0f6a8fee29277ba616f009f4c2d",
+          "origin": "override",
+          "id": "umapyoi",
+          "modIds": [
+            "umapyoi"
+          ],
+          "name": "Umapyoi",
+          "version": "1.4.12-1.21.1",
+          "authors": "Tracen Academy Minecraft Group",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "untitledduckmod-1.1.5-neoforge-1.21.1.jar",
+          "sha256": "11eaba6a2909aced5c413619a81b93fb42e385eb36e3d754d701e83aaec33863",
+          "origin": "override",
+          "id": "untitledduckmod",
+          "modIds": [
+            "untitledduckmod"
+          ],
+          "name": "Untitled Duck Mod",
+          "version": "1.1.5",
+          "authors": "Suel_ki, Okabintaro, ArtistMonster24",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "UsefulSlime-neoforge-1.21-1.12.1.jar",
+          "sha256": "c853d3372c4a6a9f3cfb79940efb63c833b1bdd087f56530a82824bd6b01ad06",
+          "origin": "override",
+          "id": "usefulslime",
+          "modIds": [
+            "usefulslime"
+          ],
+          "name": "UsefulSlime",
+          "version": "1.12.1",
+          "authors": "MincraftEinstein",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "vanillin-neoforge-1.21.1-1.1.3-local.jar",
+          "sha256": "88eadd068f6d81787721a0db3b6127ba28f9f60971dfbdde401f467c9c2c7905",
+          "origin": "override",
+          "id": "vanillin",
+          "modIds": [
+            "vanillin"
+          ],
+          "name": "Vanillin",
+          "version": "1.1.3",
+          "authors": "Jozufozu, PepperCode1",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "veil-neoforge-1.21.1-4.1.3.jar",
+          "sha256": "d4e93828164e0c6d2dff913d0217faa3d8427f712c93b24da5f5230f52979b5a",
+          "origin": "override",
+          "id": "veil",
+          "modIds": [
+            "veil"
+          ],
+          "name": "Veil",
+          "version": "4.1.3",
+          "authors": "amo, Cappin, Ocelot",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "waypoint-fire-equivalence-0.1.1+mc1.21.1.jar",
+          "sha256": "86a85c0447315ac17d373e3708425ceb8450d9d0cb1fd9c7abdc82ce8d8e5b92",
+          "origin": "override",
+          "id": "waypoint_fire_equivalence",
+          "modIds": [
+            "waypoint_fire_equivalence"
+          ],
+          "name": "Waypoint and Fire Rule Equivalence",
+          "version": "0.1.1+mc1.21.1",
+          "authors": "Migration compatibility build",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "WoolToString-NeoForge-1.21.1.jar",
+          "sha256": "8895a0ce6754c0b74527c356e1c93c0423dfd72ff7644beb59f7bd3f02d46ef1",
+          "origin": "override",
+          "id": "wool_to_string",
+          "modIds": [
+            "wool_to_string"
+          ],
+          "name": "Wool To String",
+          "version": "3.0.0",
+          "authors": "Tia",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "worldedit-mod-7.3.8-direction-property-fix.1.jar",
+          "sha256": "8eb5e39aa914eb1b09307b6c004478bd1263655fcca880580673481ebfef9283",
+          "origin": "override",
+          "id": "worldedit",
+          "modIds": [
+            "worldedit"
+          ],
+          "name": "WorldEdit",
+          "version": "7.3.8+6939-7d32b45",
+          "authors": "EngineHub",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "wwoo-2.3.4.jar",
+          "sha256": "de4ef02f438b5dc680ed90ae14ef003da295f774e58c34390d19552cee0d25b9",
+          "origin": "override",
+          "id": "wwoo",
+          "modIds": [
+            "wwoo"
+          ],
+          "name": "William Wythers' Overhauled Overworld",
+          "version": "2.3.4",
+          "authors": "William Wythers, Cristelknight",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "xaerominimap-neoforge-1.21.1-26.4.2.jar",
+          "sha256": "b722bcf794288f0ed51165cd1f057fc4505e20abbc723b2e17e900426e443603",
+          "origin": "override",
+          "id": "xaerominimap",
+          "modIds": [
+            "xaerominimap"
+          ],
+          "name": "Xaero's Minimap",
+          "version": "26.4.2",
+          "authors": "xaero96",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "xaeroworldmap-neoforge-1.21.1-1.45.0.jar",
+          "sha256": "d60899112e84616ba52a993c1722fd891872acc4779bfac34d9b170001451c6f",
+          "origin": "override",
+          "id": "xaeroworldmap",
+          "modIds": [
+            "xaeroworldmap"
+          ],
+          "name": "Xaero's World Map",
+          "version": "1.45.0",
+          "authors": "xaero96",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "xiyuslogin-1.4-migration6.jar",
+          "sha256": "46bbf450d6790b2e6f20c6b272096e6b410cde00dd9deb16e50bae3a037da795",
+          "origin": "override",
+          "id": "xiyuslogin",
+          "modIds": [
+            "xiyuslogin"
+          ],
+          "name": "XiyusLogin",
+          "version": "1.4-migration6",
+          "authors": "mai_xiyu",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "yet_another_config_lib_v3-3.7.1+1.21.1-neoforge.jar",
+          "sha256": "673fecbffad26bb6d025fb5f60560cf6340e542bdf091d8d66074490515292f3",
+          "origin": "override",
+          "id": "yet_another_config_lib_v3",
+          "modIds": [
+            "yet_another_config_lib_v3"
+          ],
+          "name": "YetAnotherConfigLib",
+          "version": "3.7.1+1.21.1-neoforge",
+          "authors": "isXander",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "yuushya-1.21.0-neoforge-2.3.0-patchouli-safe.1.jar",
+          "sha256": "d941bd7ca6fe3af59f5982fa6d3452c633ae4ad0951fbfaf10164e1b11f093ab",
+          "origin": "override",
+          "id": "yuushya",
+          "modIds": [
+            "yuushya"
+          ],
+          "name": "Yuushya",
+          "version": "2.3.0",
+          "authors": "Coco, Xiao2 or XiLaiTL, SQwatermark, XieZai, Hikari, LD_Anvil, Little Panda",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "zfastnoise-1.0.13+1.21.1+neoforge.jar",
+          "sha256": "36ee58475c46c56e76c199eebe48dc95aacaa1133512617dcc46053339c2fb5d",
+          "origin": "override",
+          "id": "zfastnoise",
+          "modIds": [
+            "zfastnoise"
+          ],
+          "name": "Fast Noise Mod",
+          "version": "1.0.13+1.21.1+neoforge",
+          "authors": "ZenXArch",
+          "metadata": "neoforge.mods.toml"
+        },
+        {
+          "file": "zstdnet-1.21.1-neoforge-1.4.9-framefix.2.jar",
+          "sha256": "e9588d6736c761b30ee1e6e796a4cf6e89de695a6072c4425aa3d7027b907110",
+          "origin": "override",
+          "id": "zstdnet",
+          "modIds": [
+            "zstdnet"
+          ],
+          "name": "ZstdNet",
+          "version": "1.4.9-framefix.2",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      ]
     }
   ],
   "transitionSummary": {
@@ -39817,6 +43692,10 @@
       "jar_replaced": 4,
       "removed": 1,
       "version_changed": 6
+    },
+    "3.4.0-Beta1 -> 3.4.0-RC1": {
+      "added": 10,
+      "jar_replaced": 2
     }
   },
   "changes": [
@@ -41112,6 +44991,258 @@
         "name": "Motiquies Restaurant Workpoint Compatibility",
         "version": "1.1.0",
         "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "createspeedplus-0.1.0.jar",
+        "sha256": "80ff780e0784dcd242745ce00b64f87c66548108190ee3f5e1d3f6525feffe80",
+        "origin": "override",
+        "id": "createspeedplus",
+        "modIds": [
+          "createspeedplus"
+        ],
+        "name": "Create: SpeedPlus",
+        "version": "0.1.0",
+        "authors": "cxykevin",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "jar_replaced",
+      "old": {
+        "file": "immersive_paintings-neoforge-1.21.1-0.7.15.jar",
+        "sha256": "85f150180f5d8b8a08e5e076d328db3e8a0d275571172d8531d9db16e061506b",
+        "origin": "override",
+        "id": "immersive_paintings",
+        "modIds": [
+          "immersive_paintings"
+        ],
+        "name": "Immersive Paintings",
+        "version": "0.7.15",
+        "authors": "Luke100000",
+        "metadata": "neoforge.mods.toml"
+      },
+      "new": {
+        "file": "immersive_paintings-neoforge-1.21.1-0.7.15-original-colors-isolated.jar",
+        "sha256": "f0bd9e6eb3ee53cc64aed43a0fbf0a4c863ba9312e904d1c6b6664a1b957636d",
+        "origin": "override",
+        "id": "immersive_paintings",
+        "modIds": [
+          "immersive_paintings"
+        ],
+        "name": "Immersive Paintings",
+        "version": "0.7.15",
+        "authors": "Luke100000",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "jar_replaced",
+      "old": {
+        "file": "mapsyncer-motiquies-snapshot-neoforge-1.21.1.jar",
+        "sha256": "7cc91a38f549e4eb411210cf02ff65ee08f80251e0d434d83da68a2657ddfbfe",
+        "origin": "override",
+        "id": "mapsyncer",
+        "modIds": [
+          "mapsyncer"
+        ],
+        "name": "MapSyncer",
+        "version": "1.0.4-neoforge-1.21",
+        "authors": "Ruo_Chen",
+        "metadata": "neoforge.mods.toml"
+      },
+      "new": {
+        "file": "mapsyncer-motiquies-snapshot-neoforge-1.21.1.jar",
+        "sha256": "b6a32c555f103ea4aab6163ea008da730296ace74cc8cabd26456fb32582a540",
+        "origin": "override",
+        "id": "mapsyncer",
+        "modIds": [
+          "mapsyncer"
+        ],
+        "name": "MapSyncer",
+        "version": "1.0.4-neoforge-1.21",
+        "authors": "Ruo_Chen",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-map-facing-0.1.0-isolated.jar",
+        "sha256": "0be23b3d261db8386892442314f72bfbc68fd4baf8431bb09c3e51e18f7fd214",
+        "origin": "override",
+        "id": "motiquies_map_facing",
+        "modIds": [
+          "motiquies_map_facing"
+        ],
+        "name": "Motiquies Map Facing",
+        "version": "0.1.0-isolated",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-menus-0.2.4.jar",
+        "sha256": "f083fa1db69fe41af8ccd7c0b19d1e06830dda0f1fcbee29958085fb23dcad69",
+        "origin": "override",
+        "id": "motiquies_menus",
+        "modIds": [
+          "motiquies_menus"
+        ],
+        "name": "Motiquies Menus",
+        "version": "0.2.4",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies_pottery_compat-0.3.0-isolated.jar",
+        "sha256": "2510a34f049e030a6dd6a62f949e175cdf3ac9fa50ea260ad56bf23cbcd8f147",
+        "origin": "override",
+        "id": "motiquies_pottery_compat",
+        "modIds": [
+          "motiquies_pottery_compat"
+        ],
+        "name": "Motiquies Pottery Compatibility",
+        "version": "0.3.0-isolated",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-punchy-tacz-lookup-0.1.0-isolated.jar",
+        "sha256": "a8ae05f6d12fbd43fd2f29fd206ec870036b8bb939f669d245100feb6a63c54e",
+        "origin": "override",
+        "id": "motiquies_punchy_tacz_lookup",
+        "modIds": [
+          "motiquies_punchy_tacz_lookup"
+        ],
+        "name": "Motiquies Punchy TaCZ Lookup",
+        "version": "0.1.0-isolated",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-railways-atlas-0.1.0-isolated.jar",
+        "sha256": "f294af3ae3b2bfe00fd37371d6cd9f88627c75983e3dd1174a5cdcb0ec0b35a6",
+        "origin": "override",
+        "id": "motiquies_railways_atlas",
+        "modIds": [
+          "motiquies_railways_atlas"
+        ],
+        "name": "Motiquies Railways Atlas Compatibility",
+        "version": "0.1.0",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-sable-portal-compat-0.1.0-isolated.jar",
+        "sha256": "c5fc95b8bb220f01394d421aed4b3d899626f3cbffc3c5ebc0dfe30827fbcf02",
+        "origin": "override",
+        "id": "motiquies_sable_portal_compat",
+        "modIds": [
+          "motiquies_sable_portal_compat"
+        ],
+        "name": "Motiquies Sable Portal Compatibility",
+        "version": "0.1.0-isolated",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-wilderness-26.3-parity-0.1.1-ui-qa.jar",
+        "sha256": "ce0daedc0f55d2cd63e9c3c319caebdde3ca1d0bc03497a0801f069383251029",
+        "origin": "override",
+        "id": "motiquies_wilderness",
+        "modIds": [
+          "motiquies_wilderness"
+        ],
+        "name": "Motiquies Wilderness",
+        "version": "0.1.1-ui-qa",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "motiquies-wilderness-jei-0.1.0-isolated.jar",
+        "sha256": "450aaf6dbc73c167b3f7253c217cf929d37416690b30dfe37eb0e49431aa0f46",
+        "origin": "override",
+        "id": "motiquies_wilderness_jei",
+        "modIds": [
+          "motiquies_wilderness_jei"
+        ],
+        "name": "Motiquies Wilderness JEI",
+        "version": "0.1.0-isolated",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "added",
+      "old": null,
+      "new": {
+        "file": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+        "origin": "override",
+        "id": "terrablender",
+        "modIds": [
+          "terrablender"
+        ],
+        "name": "TerraBlender",
+        "version": "4.1.0.8",
+        "authors": "Adubbz",
         "metadata": "neoforge.mods.toml"
       }
     }
@@ -42426,6 +46557,236 @@
           "name": "Motiquies Restaurant Workpoint Compatibility",
           "version": "1.1.0",
           "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      }
+    ],
+    "3.4.0-Beta1 -> 3.4.0-RC1": [
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "createspeedplus-0.1.0.jar",
+          "sha256": "80ff780e0784dcd242745ce00b64f87c66548108190ee3f5e1d3f6525feffe80",
+          "origin": "override",
+          "id": "createspeedplus",
+          "modIds": [
+            "createspeedplus"
+          ],
+          "name": "Create: SpeedPlus",
+          "version": "0.1.0",
+          "authors": "cxykevin",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "jar_replaced",
+        "old": {
+          "file": "immersive_paintings-neoforge-1.21.1-0.7.15.jar",
+          "sha256": "85f150180f5d8b8a08e5e076d328db3e8a0d275571172d8531d9db16e061506b",
+          "origin": "override",
+          "id": "immersive_paintings",
+          "modIds": [
+            "immersive_paintings"
+          ],
+          "name": "Immersive Paintings",
+          "version": "0.7.15",
+          "authors": "Luke100000",
+          "metadata": "neoforge.mods.toml"
+        },
+        "new": {
+          "file": "immersive_paintings-neoforge-1.21.1-0.7.15-original-colors-isolated.jar",
+          "sha256": "f0bd9e6eb3ee53cc64aed43a0fbf0a4c863ba9312e904d1c6b6664a1b957636d",
+          "origin": "override",
+          "id": "immersive_paintings",
+          "modIds": [
+            "immersive_paintings"
+          ],
+          "name": "Immersive Paintings",
+          "version": "0.7.15",
+          "authors": "Luke100000",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "jar_replaced",
+        "old": {
+          "file": "mapsyncer-motiquies-snapshot-neoforge-1.21.1.jar",
+          "sha256": "7cc91a38f549e4eb411210cf02ff65ee08f80251e0d434d83da68a2657ddfbfe",
+          "origin": "override",
+          "id": "mapsyncer",
+          "modIds": [
+            "mapsyncer"
+          ],
+          "name": "MapSyncer",
+          "version": "1.0.4-neoforge-1.21",
+          "authors": "Ruo_Chen",
+          "metadata": "neoforge.mods.toml"
+        },
+        "new": {
+          "file": "mapsyncer-motiquies-snapshot-neoforge-1.21.1.jar",
+          "sha256": "b6a32c555f103ea4aab6163ea008da730296ace74cc8cabd26456fb32582a540",
+          "origin": "override",
+          "id": "mapsyncer",
+          "modIds": [
+            "mapsyncer"
+          ],
+          "name": "MapSyncer",
+          "version": "1.0.4-neoforge-1.21",
+          "authors": "Ruo_Chen",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-map-facing-0.1.0-isolated.jar",
+          "sha256": "0be23b3d261db8386892442314f72bfbc68fd4baf8431bb09c3e51e18f7fd214",
+          "origin": "override",
+          "id": "motiquies_map_facing",
+          "modIds": [
+            "motiquies_map_facing"
+          ],
+          "name": "Motiquies Map Facing",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-menus-0.2.4.jar",
+          "sha256": "f083fa1db69fe41af8ccd7c0b19d1e06830dda0f1fcbee29958085fb23dcad69",
+          "origin": "override",
+          "id": "motiquies_menus",
+          "modIds": [
+            "motiquies_menus"
+          ],
+          "name": "Motiquies Menus",
+          "version": "0.2.4",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies_pottery_compat-0.3.0-isolated.jar",
+          "sha256": "2510a34f049e030a6dd6a62f949e175cdf3ac9fa50ea260ad56bf23cbcd8f147",
+          "origin": "override",
+          "id": "motiquies_pottery_compat",
+          "modIds": [
+            "motiquies_pottery_compat"
+          ],
+          "name": "Motiquies Pottery Compatibility",
+          "version": "0.3.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-punchy-tacz-lookup-0.1.0-isolated.jar",
+          "sha256": "a8ae05f6d12fbd43fd2f29fd206ec870036b8bb939f669d245100feb6a63c54e",
+          "origin": "override",
+          "id": "motiquies_punchy_tacz_lookup",
+          "modIds": [
+            "motiquies_punchy_tacz_lookup"
+          ],
+          "name": "Motiquies Punchy TaCZ Lookup",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-railways-atlas-0.1.0-isolated.jar",
+          "sha256": "f294af3ae3b2bfe00fd37371d6cd9f88627c75983e3dd1174a5cdcb0ec0b35a6",
+          "origin": "override",
+          "id": "motiquies_railways_atlas",
+          "modIds": [
+            "motiquies_railways_atlas"
+          ],
+          "name": "Motiquies Railways Atlas Compatibility",
+          "version": "0.1.0",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-sable-portal-compat-0.1.0-isolated.jar",
+          "sha256": "c5fc95b8bb220f01394d421aed4b3d899626f3cbffc3c5ebc0dfe30827fbcf02",
+          "origin": "override",
+          "id": "motiquies_sable_portal_compat",
+          "modIds": [
+            "motiquies_sable_portal_compat"
+          ],
+          "name": "Motiquies Sable Portal Compatibility",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-wilderness-26.3-parity-0.1.1-ui-qa.jar",
+          "sha256": "ce0daedc0f55d2cd63e9c3c319caebdde3ca1d0bc03497a0801f069383251029",
+          "origin": "override",
+          "id": "motiquies_wilderness",
+          "modIds": [
+            "motiquies_wilderness"
+          ],
+          "name": "Motiquies Wilderness",
+          "version": "0.1.1-ui-qa",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "motiquies-wilderness-jei-0.1.0-isolated.jar",
+          "sha256": "450aaf6dbc73c167b3f7253c217cf929d37416690b30dfe37eb0e49431aa0f46",
+          "origin": "override",
+          "id": "motiquies_wilderness_jei",
+          "modIds": [
+            "motiquies_wilderness_jei"
+          ],
+          "name": "Motiquies Wilderness JEI",
+          "version": "0.1.0-isolated",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "added",
+        "old": null,
+        "new": {
+          "file": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+          "origin": "override",
+          "id": "terrablender",
+          "modIds": [
+            "terrablender"
+          ],
+          "name": "TerraBlender",
+          "version": "4.1.0.8",
+          "authors": "Adubbz",
           "metadata": "neoforge.mods.toml"
         }
       }
