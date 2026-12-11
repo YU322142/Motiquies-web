@@ -39779,8 +39779,8 @@
       "date": "2026-12-11",
       "status": "release_candidate",
       "archive": "Motiquies-3.4.0-RC1-CurseForge.zip",
-      "archiveSha256": "4177038f95176165fdd679f7e03704c6e1f3cd25c4b609db90d5c5ff2abe023e",
-      "archiveBytes": 735678182,
+      "archiveSha256": "23cb80f7395bb1565dad5147770198959211c728ecd17d27e6a1e5914a097e5f",
+      "archiveBytes": 735679400,
       "jarCount": 297,
       "duplicateModIds": {},
       "mods": [
@@ -42387,15 +42387,15 @@
           "metadata": "neoforge.mods.toml"
         },
         {
-          "file": "motiquies-client-migration-0.3.25.jar",
-          "sha256": "459ae2ccf8638ca56cc4ce37fd4ac4d95a1b8bb34c40231157edecbfe053b0f9",
+          "file": "motiquies-client-migration-0.3.26.jar",
+          "sha256": "0a14274c552106f5186cc6a95214553585055bb3530d7736ebef51c272a9dacc",
           "origin": "override",
           "id": "motiquies_client_migration",
           "modIds": [
             "motiquies_client_migration"
           ],
           "name": "Motiquies Client Migration",
-          "version": "0.3.25",
+          "version": "0.3.26",
           "authors": "",
           "metadata": "neoforge.mods.toml"
         },
@@ -43695,7 +43695,8 @@
     },
     "3.4.0-Beta1 -> 3.4.0-RC1": {
       "added": 10,
-      "jar_replaced": 2
+      "jar_replaced": 2,
+      "version_changed": 1
     }
   },
   "changes": [
@@ -45072,6 +45073,37 @@
         "name": "MapSyncer",
         "version": "1.0.4-neoforge-1.21",
         "authors": "Ruo_Chen",
+        "metadata": "neoforge.mods.toml"
+      }
+    },
+    {
+      "from": "3.4.0-Beta1",
+      "to": "3.4.0-RC1",
+      "change": "version_changed",
+      "old": {
+        "file": "motiquies-client-migration-0.3.25.jar",
+        "sha256": "459ae2ccf8638ca56cc4ce37fd4ac4d95a1b8bb34c40231157edecbfe053b0f9",
+        "origin": "override",
+        "id": "motiquies_client_migration",
+        "modIds": [
+          "motiquies_client_migration"
+        ],
+        "name": "Motiquies Client Migration",
+        "version": "0.3.25",
+        "authors": "",
+        "metadata": "neoforge.mods.toml"
+      },
+      "new": {
+        "file": "motiquies-client-migration-0.3.26.jar",
+        "sha256": "0a14274c552106f5186cc6a95214553585055bb3530d7736ebef51c272a9dacc",
+        "origin": "override",
+        "id": "motiquies_client_migration",
+        "modIds": [
+          "motiquies_client_migration"
+        ],
+        "name": "Motiquies Client Migration",
+        "version": "0.3.26",
+        "authors": "",
         "metadata": "neoforge.mods.toml"
       }
     },
@@ -46634,6 +46666,35 @@
           "name": "MapSyncer",
           "version": "1.0.4-neoforge-1.21",
           "authors": "Ruo_Chen",
+          "metadata": "neoforge.mods.toml"
+        }
+      },
+      {
+        "change": "version_changed",
+        "old": {
+          "file": "motiquies-client-migration-0.3.25.jar",
+          "sha256": "459ae2ccf8638ca56cc4ce37fd4ac4d95a1b8bb34c40231157edecbfe053b0f9",
+          "origin": "override",
+          "id": "motiquies_client_migration",
+          "modIds": [
+            "motiquies_client_migration"
+          ],
+          "name": "Motiquies Client Migration",
+          "version": "0.3.25",
+          "authors": "",
+          "metadata": "neoforge.mods.toml"
+        },
+        "new": {
+          "file": "motiquies-client-migration-0.3.26.jar",
+          "sha256": "0a14274c552106f5186cc6a95214553585055bb3530d7736ebef51c272a9dacc",
+          "origin": "override",
+          "id": "motiquies_client_migration",
+          "modIds": [
+            "motiquies_client_migration"
+          ],
+          "name": "Motiquies Client Migration",
+          "version": "0.3.26",
+          "authors": "",
           "metadata": "neoforge.mods.toml"
         }
       },
