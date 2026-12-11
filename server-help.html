@@ -15,7 +15,7 @@
   </script>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261201e">
   <link rel="stylesheet" href="assets/pages/help-recipes.css?v=20261130a">
-  <link rel="stylesheet" href="assets/pages/help-faq.css?v=20261202b">
+  <link rel="stylesheet" href="assets/pages/help-faq.css?v=20261211a">
   <link rel="stylesheet" href="assets/content-system.css?v=20261202a">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261201d">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261201e">
@@ -99,7 +99,7 @@
 
           <article class="help-topic-card" data-help-card data-search="常见问题 解答 排查 入服 白名单 账号 未绑定 绑定 验证码 机器人 注册 登录 QQ Discord MineAstr 下载 慢 镜像 安装 HMCL ZL2 TaCZ NeoForge 超时 证书 DNS 安卓 Zalith Pojav 启动 闪退 Krypton SFPEW Sable 分辨率 帧率 探针 卡顿 地图 暂停 自动同步 MapSyncer 远景 DH FAQ troubleshooting binding link verification code login register certificate mismatch timeout slow mirror crash maps pause distant horizons">
             <h3><span class="text-zh">常见问题解答</span><span class="text-en" lang="en">Common questions</span></h3>
-            <p><span class="text-zh">查看入服绑定流程图，按症状排查下载失败、安卓闪退和远景空白。</span><span class="text-en" lang="en">See where to link your account and find fixes for failed downloads, Android crashes and missing distant terrain.</span></p>
+            <p><span class="text-zh">查看入服绑定流程与截图，按症状排查下载失败、安卓闪退和远景空白。</span><span class="text-en" lang="en">See linking steps with screenshots and find fixes for failed downloads, Android crashes and missing distant terrain.</span></p>
             <a class="action-link" href="server-help.html?article=common-questions"><span class="text-zh">查看问题解答</span><span class="text-en" lang="en">Read common questions</span></a>
           </article>
 
@@ -298,7 +298,7 @@
               <span class="auth-screen"><span class="text-zh">QQ 正式群聊或 Discord 的 <code>#bot-calls</code></span><span class="text-en" lang="en">Official QQ server group chat or Discord <code>#bot-calls</code></span></span>
               <h3><span class="text-zh">绑定群账号</span><span class="text-en" lang="en">Link your community account</span></h3>
               <p><span class="text-zh">从 QQ 入群时，先在门户群填写问卷，确认同意服务器规则后进入正式群。Minecraft 游玩信息选填。</span><span class="text-en" lang="en">If you join through QQ, complete the portal group’s questionnaire and confirm that you agree to the server rules to enter the official group. Questions about your Minecraft play are optional.</span></p>
-              <p><span class="text-zh">连接后如果断开画面给了绑定验证码，按置顶公告把 <code>/mc bind &lt;验证码&gt;</code> 发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code> 频道，等待机器人回复。</span><span class="text-en" lang="en">If the disconnect screen gives you a verification code, follow the pinned notice and send <code>/mc bind &lt;code&gt;</code> in the official QQ server group chat or the <code>#bot-calls</code> channel on Discord. Wait for the bot’s reply.</span></p>
+              <p><span class="text-zh">看到绑定提示时，点画面下方的「复制绑定指令」。按置顶公告，把复制的整条指令发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code> 频道，等待机器人回复。</span><span class="text-en" lang="en">When the linking screen appears, select Copy linking command at the bottom. Follow the pinned notice and paste the full command into the official QQ server group chat or the <code>#bot-calls</code> channel on Discord. Wait for the bot’s reply.</span></p>
               <p><span class="text-zh">如果公告要求用玩家名绑定，则发送 <code>/mc bind &lt;玩家名&gt;</code>。收到绑定成功回复并核对玩家名后，再连接。</span><span class="text-en" lang="en">If the pinned notice calls for linking by name, send <code>/mc bind &lt;player name&gt;</code>. Check the name in the bot’s confirmation, then reconnect.</span></p>
             </li>
             <li>
@@ -308,6 +308,22 @@
               <p><span class="text-zh">请在 5 分钟内操作，超时可重连。电脑按 <kbd>T</kbd>，安卓点聊天键。密码仅在游戏内的注册或登录指令中输入。</span><span class="text-en" lang="en">You have five minutes. Reconnect if you run out of time. Press <kbd>T</kbd> on desktop or tap chat on Android. Enter the password only in these Minecraft commands.</span></p>
             </li>
           </ol>
+          <div class="binding-captures" id="binding-screenshots">
+            <div class="media-grid">
+              <figure class="media-frame">
+                <a class="binding-shot" href="assets/help/20261211/binding-by-name.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-by-name.webp" width="1280" height="720" loading="lazy" decoding="async" alt="按玩家名绑定的游戏提示，下方有复制绑定指令按钮" data-alt-zh="按玩家名绑定的游戏提示，下方有复制绑定指令按钮" data-alt-en="The in-game name-based linking screen with a button to copy the linking command"></a>
+                <figcaption class="media-caption"><span class="text-zh">按玩家名绑定。点「复制绑定指令」，发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code>。图里是示例玩家名。</span><span class="text-en" lang="en">Linking by player name. Copy the command and send it in the official QQ group chat or Discord <code>#bot-calls</code>. The player name shown is an example.</span></figcaption>
+              </figure>
+              <figure class="media-frame">
+                <a class="binding-shot" href="assets/help/20261211/binding-by-code.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-by-code.webp" width="1280" height="720" loading="lazy" decoding="async" alt="按验证码绑定的游戏提示，命令中显示示例验证码" data-alt-zh="按验证码绑定的游戏提示，命令中显示示例验证码" data-alt-en="The in-game code-based linking screen with an example verification code"></a>
+                <figcaption class="media-caption"><span class="text-zh">按验证码绑定。复制自己画面里的完整指令，等机器人确认后再连一次。图中的号码仅作示例。</span><span class="text-en" lang="en">Linking by verification code. Copy the full command from your own screen and reconnect after the bot confirms it. The number shown is an example.</span></figcaption>
+              </figure>
+            </div>
+            <figure class="media-frame binding-chat">
+              <a class="binding-shot" href="assets/help/20261211/binding-minecraft-chat.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-minecraft-chat.webp" width="896" height="178" loading="lazy" decoding="async" alt="游戏内左下角显示注册提示，底部聊天输入栏已打开" data-alt-zh="游戏内左下角显示注册提示，底部聊天输入栏已打开" data-alt-en="Minecraft displays the registration prompt above the open chat input at the bottom"></a>
+              <figcaption class="media-caption"><span class="text-zh">绑定后重连，注册提示出现在 Minecraft 聊天区。将 <code>/register</code> 或 <code>/login</code> 和密码输在画面底部的游戏聊天框。图中没有填写密码。</span><span class="text-en" lang="en">After linking and reconnecting, look for the registration prompt in Minecraft chat. Enter <code>/register</code> or <code>/login</code> with your password in the chat input at the bottom. No password is shown.</span></figcaption>
+            </figure>
+          </div>
           <div class="auth-outcomes">
             <div>
               <h3><span class="text-zh">哪些提示按流程处理？</span><span class="text-en" lang="en">Which prompts are expected?</span></h3>

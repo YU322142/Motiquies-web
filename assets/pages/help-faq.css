@@ -48,6 +48,32 @@
   max-width: 100%;
 }
 
+#common-questions .binding-captures > .binding-chat {
+  margin-block-start: 20px;
+}
+
+#common-questions .binding-chat img {
+  aspect-ratio: auto;
+}
+
+.binding-captures .binding-shot {
+  display: block;
+  position: relative;
+}
+
+.binding-captures .binding-shot::after {
+  content: "";
+  position: absolute;
+  inset: 90% 50% 3% 33%;
+  border: 2px solid #e8a42b;
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.binding-captures .binding-chat .binding-shot::after {
+  inset: 83% 48% 0 0;
+}
+
 .auth-outcomes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
