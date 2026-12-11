@@ -61,6 +61,10 @@
   position: relative;
 }
 
+.binding-captures .binding-shot img {
+  max-height: none;
+}
+
 .binding-captures .binding-shot::after {
   content: "";
   position: absolute;

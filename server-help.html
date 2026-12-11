@@ -15,7 +15,7 @@
   </script>
   <link rel="stylesheet" href="assets/site-tokens.css?v=20261201e">
   <link rel="stylesheet" href="assets/pages/help-recipes.css?v=20261130a">
-  <link rel="stylesheet" href="assets/pages/help-faq.css?v=20261211a">
+  <link rel="stylesheet" href="assets/pages/help-faq.css?v=20261211b">
   <link rel="stylesheet" href="assets/content-system.css?v=20261202a">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261201d">
   <link rel="stylesheet" href="assets/site-unified.css?v=20261201e">
@@ -298,8 +298,7 @@
               <span class="auth-screen"><span class="text-zh">QQ 正式群聊或 Discord 的 <code>#bot-calls</code></span><span class="text-en" lang="en">Official QQ server group chat or Discord <code>#bot-calls</code></span></span>
               <h3><span class="text-zh">绑定群账号</span><span class="text-en" lang="en">Link your community account</span></h3>
               <p><span class="text-zh">从 QQ 入群时，先在门户群填写问卷，确认同意服务器规则后进入正式群。Minecraft 游玩信息选填。</span><span class="text-en" lang="en">If you join through QQ, complete the portal group’s questionnaire and confirm that you agree to the server rules to enter the official group. Questions about your Minecraft play are optional.</span></p>
-              <p><span class="text-zh">看到绑定提示时，点画面下方的「复制绑定指令」。按置顶公告，把复制的整条指令发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code> 频道，等待机器人回复。</span><span class="text-en" lang="en">When the linking screen appears, select Copy linking command at the bottom. Follow the pinned notice and paste the full command into the official QQ server group chat or the <code>#bot-calls</code> channel on Discord. Wait for the bot’s reply.</span></p>
-              <p><span class="text-zh">如果公告要求用玩家名绑定，则发送 <code>/mc bind &lt;玩家名&gt;</code>。收到绑定成功回复并核对玩家名后，再连接。</span><span class="text-en" lang="en">If the pinned notice calls for linking by name, send <code>/mc bind &lt;player name&gt;</code>. Check the name in the bot’s confirmation, then reconnect.</span></p>
+              <p><span class="text-zh">看到绑定提示时，点画面下方的「复制绑定指令」。把带有验证码的整条 <code>/mc bind &lt;验证码&gt;</code> 指令发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code> 频道。收到机器人确认后，用同一个 Minecraft 玩家名重新连接。</span><span class="text-en" lang="en">When the linking screen appears, select Copy linking command at the bottom. Paste the full <code>/mc bind &lt;code&gt;</code> command into the official QQ server group chat or the <code>#bot-calls</code> channel on Discord. After the bot confirms the link, reconnect with the same Minecraft player name.</span></p>
             </li>
             <li>
               <span class="auth-screen"><span class="text-zh">Minecraft 游戏内聊天框</span><span class="text-en" lang="en">Minecraft in-game chat</span></span>
@@ -309,16 +308,10 @@
             </li>
           </ol>
           <div class="binding-captures" id="binding-screenshots">
-            <div class="media-grid">
-              <figure class="media-frame">
-                <a class="binding-shot" href="assets/help/20261211/binding-by-name.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-by-name.webp" width="1280" height="720" loading="lazy" decoding="async" alt="按玩家名绑定的游戏提示，下方有复制绑定指令按钮" data-alt-zh="按玩家名绑定的游戏提示，下方有复制绑定指令按钮" data-alt-en="The in-game name-based linking screen with a button to copy the linking command"></a>
-                <figcaption class="media-caption"><span class="text-zh">按玩家名绑定。点「复制绑定指令」，发到 QQ 正式群聊或 Discord 的 <code>#bot-calls</code>。图里是示例玩家名。</span><span class="text-en" lang="en">Linking by player name. Copy the command and send it in the official QQ group chat or Discord <code>#bot-calls</code>. The player name shown is an example.</span></figcaption>
-              </figure>
-              <figure class="media-frame">
-                <a class="binding-shot" href="assets/help/20261211/binding-by-code.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-by-code.webp" width="1280" height="720" loading="lazy" decoding="async" alt="按验证码绑定的游戏提示，命令中显示示例验证码" data-alt-zh="按验证码绑定的游戏提示，命令中显示示例验证码" data-alt-en="The in-game code-based linking screen with an example verification code"></a>
-                <figcaption class="media-caption"><span class="text-zh">按验证码绑定。复制自己画面里的完整指令，等机器人确认后再连一次。图中的号码仅作示例。</span><span class="text-en" lang="en">Linking by verification code. Copy the full command from your own screen and reconnect after the bot confirms it. The number shown is an example.</span></figcaption>
-              </figure>
-            </div>
+            <figure class="media-frame">
+              <a class="binding-shot" href="assets/help/20261211/binding-by-code.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-by-code.webp" width="1280" height="720" loading="lazy" decoding="async" alt="按验证码绑定的游戏提示，命令中显示示例验证码" data-alt-zh="按验证码绑定的游戏提示，命令中显示示例验证码" data-alt-en="The in-game code-based linking screen with an example verification code"></a>
+              <figcaption class="media-caption"><span class="text-zh">按验证码绑定。复制自己画面里的完整指令，等机器人确认后再连一次。图中的号码仅作示例。</span><span class="text-en" lang="en">Linking by verification code. Copy the full command from your own screen and reconnect after the bot confirms it. The number shown is an example.</span></figcaption>
+            </figure>
             <figure class="media-frame binding-chat">
               <a class="binding-shot" href="assets/help/20261211/binding-minecraft-chat.webp" target="_blank" rel="noreferrer"><img src="assets/help/20261211/binding-minecraft-chat.webp" width="896" height="178" loading="lazy" decoding="async" alt="游戏内左下角显示注册提示，底部聊天输入栏已打开" data-alt-zh="游戏内左下角显示注册提示，底部聊天输入栏已打开" data-alt-en="Minecraft displays the registration prompt above the open chat input at the bottom"></a>
               <figcaption class="media-caption"><span class="text-zh">绑定后重连，注册提示出现在 Minecraft 聊天区。将 <code>/register</code> 或 <code>/login</code> 和密码输在画面底部的游戏聊天框。图中没有填写密码。</span><span class="text-en" lang="en">After linking and reconnecting, look for the registration prompt in Minecraft chat. Enter <code>/register</code> or <code>/login</code> with your password in the chat input at the bottom. No password is shown.</span></figcaption>
